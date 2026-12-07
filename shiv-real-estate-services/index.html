@@ -2,195 +2,174 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Shiv Real Estate Services — Real Estate Agent in Gurgaon</title>
-<meta name="description" content="Shiv Real Estate Services — property buying, selling and renting support in Gurgaon. Enquire on WhatsApp.">
-<style>
-/* --- logo + header icons --- */
-.rlg-badge{display:inline-flex;align-items:center;justify-content:center;width:38px;height:38px;border-radius:10px;color:#fff;font-weight:800;font-size:15px;flex:0 0 auto}
-.brand{display:inline-flex;align-items:center;gap:10px;text-decoration:none;color:inherit}
-.rlg-word{display:flex;flex-direction:column;line-height:1.15}
-.rlg-name{font-weight:800;font-size:17px}
-.rlg-sub{font-size:12px;color:#6b7280}
-.hdr-icons{display:inline-flex;gap:8px;margin-left:auto}
-.hdr-ic{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:50%;color:#fff;text-decoration:none;flex:0 0 auto}
-.hdr-ic svg{width:15px;height:15px;display:block}
-.hdr-call{background:#1e3a5f}
-.hdr-wa{background:#25D366}
-header{display:flex;align-items:center;gap:10px;padding:12px 16px;border-bottom:1px solid #e5e7eb}
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{font-family:system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;color:#1f2937;line-height:1.6;background:#fff;overflow-x:clip}
-a{color:#1e3a5f}
-nav{display:flex;gap:2px;flex-wrap:wrap;padding:8px 20px;background:#f9fafb;border-bottom:1px solid #e5e7eb}
-nav a{font-size:14px;font-weight:600;text-decoration:none;color:#374151;padding:6px 10px;border-radius:6px}
-nav a:hover{background:#eef2f7}
-.hero{background:linear-gradient(135deg,#1e3a5f 0%,#12263f 100%);color:#fff;padding:56px 20px;text-align:center}
-.hero h1{font-size:32px;line-height:1.2;margin-bottom:10px}
-.hero p{font-size:17px;opacity:.95;max-width:640px;margin:0 auto}
-.hero .rating{margin-top:12px;font-size:14px;font-weight:600;opacity:1}
-.hero .btn{display:inline-block;margin-top:22px;background:#fff;color:#1e3a5f;font-weight:700;text-decoration:none;padding:12px 24px;border-radius:8px}
-.wrap{max-width:960px;margin:0 auto;padding:0 20px}
-section{padding:44px 0}
-section h2{font-size:24px;color:#111827;margin-bottom:14px}
-section p{margin-bottom:12px;color:#374151}
-.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-.card{background:#f9fafb;border:1px solid #e5e7eb;border-radius:12px;padding:20px}
-.card h3{font-size:18px;color:#111827;margin-bottom:8px}
-.card p{font-size:15px;margin:0}
-.tag{display:inline-block;background:#1e3a5f;color:#fff;font-size:11px;font-weight:700;letter-spacing:.06em;padding:4px 8px;border-radius:999px;margin-bottom:10px}
-.chips{display:flex;flex-wrap:wrap;gap:8px}
-.chip{background:#eef2f7;border:1px solid #e5e7eb;border-radius:999px;padding:6px 14px;font-size:14px}
-.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;counter-reset:step}
-.step{background:#f9fafb;border:1px solid #e5e7eb;border-radius:12px;padding:18px}
-.step .n{width:30px;height:30px;border-radius:50%;background:#1e3a5f;color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center;margin-bottom:10px}
-.step h3{font-size:16px;margin-bottom:6px}
-.step p{font-size:14px;margin:0}
-form{max-width:520px}
-label{display:block;font-weight:600;font-size:14px;margin:14px 0 4px}
-input,textarea{width:100%;padding:11px 12px;border:1px solid #d1d5db;border-radius:8px;font:inherit;font-size:15px}
-textarea{min-height:110px;resize:vertical}
-button[type=submit]{margin-top:18px;background:#1e3a5f;color:#fff;border:0;border-radius:8px;padding:13px 26px;font:inherit;font-weight:700;cursor:pointer}
-.note{font-size:13px;color:#6b7280;margin-top:10px}
-footer{background:#111827;color:#d1d5db;padding:28px 20px;text-align:center;font-size:14px}
-footer .fn{color:#fff;font-weight:700;margin-bottom:6px}
-@media(max-width:760px){.grid3{grid-template-columns:1fr}.steps{grid-template-columns:1fr 1fr}}
-@media(max-width:520px){.hero h1{font-size:25px}.steps{grid-template-columns:1fr}header{padding:12px 14px}.rlg-name{font-size:15px}}
-
-.blog-sec{padding:56px 0}
-.blog-eyebrow{font-size:12px;letter-spacing:.14em;text-transform:uppercase;opacity:.6;font-weight:700}
-.blog-sec h2{font-size:30px;margin:8px 0 6px}
-.blog-sub{opacity:.75;margin:0 0 22px;max-width:640px}
-.blog-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-@media(max-width:760px){.blog-grid{grid-template-columns:1fr}}
-.blog-card{display:block;border:1px solid var(--line,#e5e7eb);border-radius:14px;overflow:hidden;text-decoration:none;color:inherit;background:var(--card,#fff)}
-.blog-thumb{position:relative;height:132px;overflow:hidden;background:linear-gradient(135deg,#1e3a5f 0%,#152944 100%)}
-.blog-thumb img{width:100%;height:100%;object-fit:cover;display:block}
-.blog-chip{position:absolute;left:12px;bottom:12px;display:inline-block;background:rgba(255,255,255,.94);color:#111827;font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:5px 9px;border-radius:999px}
-.blog-body{padding:16px 16px 18px}
-.blog-body h3{font-size:17px;line-height:1.35;margin:0 0 8px}
-.blog-body p{font-size:14px;line-height:1.55;opacity:.78;margin:0 0 12px}
-.blog-meta{font-size:12px;opacity:.6}
-.blog-more{font-size:13px;font-weight:700;color:#1e3a5f}
-
-.news-block{margin-top:30px;border-top:1px solid var(--line,#e5e7eb);padding-top:22px}
-.news-head{font-size:15px;font-weight:800;margin:0 0 4px}
-.news-head span{font-weight:600;opacity:.55}
-.news-row{display:block;text-decoration:none;color:inherit;padding:12px 2px;border-bottom:1px solid var(--line,#e5e7eb)}
-.news-row:last-of-type{border-bottom:0}
-.news-title{display:block;font-size:15px;line-height:1.45;font-weight:600}
-.news-meta{display:block;font-size:12px;opacity:.6;margin-top:3px}
-.news-note{font-size:12px;opacity:.55;margin:10px 0 0}
-
-.card-link{display:block;text-decoration:none!important;color:inherit!important}
-.card-more{display:block;margin-top:10px;font-size:13px;font-weight:700;color:#1e3a5f}
-/* --- hero dark premium (variant A) --- */
-.hero.hero-a{position:relative;overflow:hidden;padding:64px 20px 132px;
- background:radial-gradient(560px 300px at 88% -10%,rgba(255,255,255,.20),transparent 60%),
- linear-gradient(160deg,#0d1a2a 0%,#1e3a5f 58%,#1e3a5f 100%);color:#fff}
-.hero.hero-a .hero-sky{position:absolute;left:0;right:0;bottom:0;width:100%;height:96px}
-.hero.hero-a .hero-in{position:relative;max-width:680px;margin:0 auto;text-align:left}
-.hero.hero-a .hero-pill{display:inline-block;font-size:12px;font-weight:800;letter-spacing:.12em;
- text-transform:uppercase;color:#fff;background:rgba(255,255,255,.14);
- border:1px solid rgba(255,255,255,.35);padding:8px 14px;border-radius:999px;margin:0 0 18px}
-.hero.hero-a h1{color:#fff;font-size:clamp(32px,8.5vw,46px);line-height:1.08;margin:0 0 14px}
-.hero.hero-a .hero-lede{color:rgba(255,255,255,.88);font-size:17px;line-height:1.55;margin:0 0 22px;max-width:56ch}
-.hero.hero-a .hero-chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 22px}
-.hero.hero-a .hero-chips a{color:#fff;text-decoration:none;font-size:13.5px;font-weight:700;
- background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.35);
- padding:9px 14px;border-radius:999px}
-.hero.hero-a .hero-cta{display:inline-block;background:#fff;color:#1e3a5f;font-weight:800;
- font-size:15px;text-decoration:none;padding:13px 22px;border-radius:12px}
-@media(max-width:480px){.hero.hero-a{padding:48px 18px 118px}}
-/* --- named logo image --- */
-.rlg-logo-img{height:44px;width:auto;max-width:240px;object-fit:contain;display:block}
-@media(max-width:480px){.rlg-logo-img{height:38px;max-width:200px}}</style>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"RealEstateAgent","name":"Shiv Real Estate Services","telephone":"+918744017959","address":"House No 589, Gurugram, 122007","areaServed":"Gurgaon"}</script>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shiv Real Estate Services — Homes in Gurgaon</title>
+<meta name="description" content="Shiv Real Estate Services, Gurgaon. Gurgaon homes — bungalows, floors and apartments.">
+<link rel="stylesheet" href="style.css">
 </head>
-<body id="top">
-<header><a class="brand" href="#top"><img class="rlg-logo-img" src="data:image/webp;base64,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" alt="Shiv Real Estate Services logo"></a><span class="hdr-icons"><a class="hdr-ic hdr-call" href="tel:+918744017959" aria-label="Call"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.02-.24 11.4 11.4 0 0 0 3.57.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1 11.4 11.4 0 0 0 .57 3.57 1 1 0 0 1-.25 1.02z"/></svg></a><a class="hdr-ic hdr-wa" href="https://wa.me/918744017959" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg></a></span></header>
-<nav><a href="#top">Home</a><a href="#about">About</a><a href="#services">Services</a><a href="#contact">Contact</a><a href="#insights">Insights</a></nav>
-<div class="hero hero-a"><svg class="hero-sky" viewBox="0 0 1200 120" preserveAspectRatio="none" aria-hidden="true" fill="#ffffff" opacity="0.10"><rect x="0" y="73" width="54" height="47"/><rect x="64" y="83" width="37" height="37"/><rect x="118" y="80" width="68" height="40"/><rect x="195" y="85" width="71" height="35"/><rect x="284" y="65" width="66" height="55"/><rect x="354" y="37" width="39" height="83"/><rect x="403" y="62" width="38" height="58"/><rect x="446" y="38" width="69" height="82"/><rect x="519" y="77" width="70" height="43"/><rect x="596" y="85" width="71" height="35"/><rect x="680" y="42" width="71" height="78"/><rect x="755" y="87" width="48" height="33"/><rect x="815" y="55" width="42" height="65"/><rect x="867" y="77" width="43" height="43"/><rect x="923" y="69" width="53" height="51"/><rect x="981" y="68" width="71" height="52"/><rect x="1061" y="84" width="40" height="36"/><rect x="1114" y="66" width="37" height="54"/><rect x="1162" y="38" width="68" height="82"/></svg><div class="hero-in"><h1>Shiv Real Estate Services</h1><p class="hero-lede">Property buying, selling and renting support in Gurgaon.</p><div class="hero-chips"><a href="#services">Buy a Property</a><a href="#services">Sell Your Property</a><a href="#services">Rent &amp; Lease</a></div><a class="hero-cta" href="#contact">Send an enquiry &rarr;</a></div></div>
-<div class="wrap">
-<section id="about">
-  <h2>About Shiv Real Estate Services</h2>
-  <p>Shiv Real Estate Services is a real estate agent serving Gurgaon. We help buyers find a home that fits their budget and needs, support owners in selling their property, and assist tenants and landlords with rentals.</p>
-  <p>Our office is at House No 589, Gurugram, 122007. Every requirement is handled personally — tell us what you are looking for and we will shortlist options that genuinely fit.</p>
-</section>
-<section id="services">
-  <h2>Services</h2>
-  <div class="grid3">
-    <a class="card-link" href="buy.html"><div class="card"><span class="tag">BUY</span><h3>Buy a Property</h3><p>Flats, builder floors, houses and plots in Gurgaon — shortlisted to your budget and location, with site visits and paperwork guidance.</p><span class="card-more">Learn more &rarr;</span></div></a>
-    <a class="card-link" href="sell.html"><div class="card"><span class="tag">SELL</span><h3>Sell Your Property</h3><p>Present your property well, reach genuine buyers, and get support through negotiation and paperwork until the sale is complete.</p><span class="card-more">Learn more &rarr;</span></div></a>
-    <a class="card-link" href="rent.html"><div class="card"><span class="tag">RENT</span><h3>Rent &amp; Lease</h3><p>Rental homes and commercial spaces for tenants and owners — visits arranged and terms agreed clearly before you move in.</p><span class="card-more">Learn more &rarr;</span></div></a>
+<body>
+
+<header>
+  <div class="head-in">
+    <a class="brand" href="#top"><span class="site-logo" role="img" aria-label="Shiv Real Estate Services logo"></span></a>
+    <nav>
+      <a href="#top">Home</a>
+      <a href="#listings">Listings</a>
+      <a href="#areas">Areas</a>
+      <a href="#insights">Insights</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <span class="hdr-icons">
+      <a class="hdr-ic hdr-call" href="tel:+918744017959" aria-label="Phone"></a>
+      <a class="hdr-ic hdr-wa" href="https://wa.me/918744017959?text=Hello%20Shiv%20Real%20Estate%20Services%2C%20I%20am%20looking%20for%20a%20property.%20Please%20help%20me%20with%20options." target="_blank" rel="noopener" aria-label="WhatsApp"></a>
+    </span>
   </div>
-</section>
-<section id="areas">
-  <h2>Areas Served</h2>
-  <div class="chips"><span class="chip">Gurgaon</span><span class="chip">Gurugram</span></div>
-</section>
-<section id="process">
-  <h2>How It Works</h2>
-  <div class="steps">
-    <div class="step"><span class="n">1</span><h3>Share your requirement</h3><p>Tell us your budget, location and what you need — buying, selling or renting.</p></div>
-    <div class="step"><span class="n">2</span><h3>Get shortlisted options</h3><p>We share options that actually fit, not just whatever is available.</p></div>
-    <div class="step"><span class="n">3</span><h3>Visit &amp; decide</h3><p>Visit the shortlisted properties and compare them in person.</p></div>
-    <div class="step"><span class="n">4</span><h3>Close with support</h3><p>We help with negotiation and paperwork through to completion.</p></div>
+</header>
+
+<section class="hero" id="top" style="padding:0">
+  <img class="hero-bg" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Gurgaon_skyline.jpg/1280px-Gurgaon_skyline.jpg" alt="Gurgaon skyline" onerror="this.remove()">
+  <div class="hero-shade"></div>
+  <div class="hero-in">
+    <span class="pill">Gurgaon</span>
+    <h1>Find your home in Gurgaon</h1>
+    <p class="lede">Bungalows, floors and apartments in Gurgaon&rsquo;s best neighbourhoods &mdash; handpicked, visited and verified before we show them to you.</p>
+    <div class="search">
+      <div class="togs">
+        <button type="button" class="tog on" data-mode="sale" onclick="setMode('sale')">Buy</button>
+        <button type="button" class="tog" data-mode="rent" onclick="setMode('rent')">Rent</button>
+      </div>
+      <div class="srow">
+        <input id="q" type="text" placeholder="Search an area &mdash; Gurgaon, Gurugram&hellip;" oninput="applyFilter()">
+        <button type="button" class="btn" onclick="goSearch()">Search</button>
+      </div>
+    </div>
   </div>
 </section>
 
-<section class="blog-sec" id="insights"><div class="wrap">
-<div class="blog-eyebrow">Insights &amp; News</div>
-<h2>Insights &amp; News</h2>
-<p class="blog-sub">Practical guides and market updates from Shiv Real Estate Services — written for buyers and sellers in Gurgaon.</p>
-<div class="blog-grid">
-<a class="blog-card" href="blog/renting-vs-buying-delhi-ncr.html">
-<div class="blog-thumb"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Abay_130_residential_complex_facade_at_Abay_Avenue_130k3_in_Almaty.jpg/1280px-Abay_130_residential_complex_facade_at_Abay_Avenue_130k3_in_Almaty.jpg" alt="A modern residential apartment complex" loading="lazy" onerror="this.remove()"><span class="blog-chip">Buying Guide</span></div>
-<div class="blog-body"><h3>Renting vs Buying in Gurgaon NCR: How to Decide</h3>
-<p>There is no universal right answer. Here is how to think about renting versus buying for your own situation.</p>
-<div class="blog-meta">1 Dec 2026 &middot; 5 min read</div>
-<div class="blog-more">Read article &rarr;</div></div></a><a class="blog-card" href="blog/buying-first-home-area.html">
-<div class="blog-thumb"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Mid-century_modern_house_in_Palm_Springs.jpg/1280px-Mid-century_modern_house_in_Palm_Springs.jpg" alt="A modern house exterior" loading="lazy" onerror="this.remove()"><span class="blog-chip">Buying Guide</span></div>
-<div class="blog-body"><h3>Buying Your First Home in Gurgaon: A Simple Guide</h3>
-<p>A first home is a big decision. Here is a calm, step-by-step way to approach it — from budget to site visit to paperwork.</p>
-<div class="blog-meta">5 Dec 2026 &middot; 5 min read</div>
-<div class="blog-more">Read article &rarr;</div></div></a><a class="blog-card" href="blog/selling-property-checklist.html">
-<div class="blog-thumb"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/This_house_is_sold%21.jpg/1280px-This_house_is_sold%21.jpg" alt="A house with a sold sign in front" loading="lazy" onerror="this.remove()"><span class="blog-chip">Selling Guide</span></div>
-<div class="blog-body"><h3>Selling a Property in Gurgaon? A Practical Checklist</h3>
-<p>Selling well is mostly preparation: the right price, clean papers, and a home that shows well. Here is the checklist.</p>
-<div class="blog-meta">2 Dec 2026 &middot; 5 min read</div>
-<div class="blog-more">Read article &rarr;</div></div></a>
-</div><div class="news-block"><div class="news-head">Latest News <span>&middot; Real estate, Gurgaon</span></div><a class="news-row" href="https://news.google.com/rss/articles/CBMi2gFBVV95cUxNVzc5M2xldWR5Q3B5bTZYaG5uOU1jNThOTTF0dTFpa1YxTVBCRkx2XzJDYkFiSXhndXJuT0ZNRWRPSXp6Rmg0bll1ZUF0ZHI1eEI5anpyeExKbnNLQXZnNjlIZlF3WjJrWTlaTHBYRWw0dThuQVFSSjlnclpYdW9nTVdubmh0ZU9CWE8wWmNpRG84WEt4eWJuMEMxWUFyLVdqb29QZ05uY2hDVWw0Rm15WXROTWFoMzJFRXV3RV9ha0Rpb3Vpa2RmTDMzSUJrdXZvZ2o1cW5DVU5rUQ?oc=5" target="_blank" rel="noopener"><span class="news-title">Luxury Housing Takes Centre Stage as NCR Developers Focus on Premium and Luxury Residential Supply</span><span class="news-meta">indiagazette.com &middot; 25 Nov 2026</span></a><a class="news-row" href="https://news.google.com/rss/articles/CBMi2AFBVV95cUxOMTl4TzlqcWFDMXplZTlIRVJUMWY2OGxsYlMyai11Z2w3bnRNM0lUdVFTWFpzM2EweWdneUljajdkdGJydVFqdk4xaktaWTRab2puUFFqQ2oxLVJob3hHMG5XTmdlU0xTRzc5N3Q5ZU5wNExyUFhQMnE3MXFaUVBlZDVfMlRPbllseVQwOTRqRW00VUIydTZpRVd4N1dsenE5MWFSckE3Vk13S0dQQmpkTVlEdmUybzFRQ1dXNnJMcGpwZm9rUGlaVy1OQTNCWVcxMUpkQzh5UmnSAd4BQVVfeXFMT1hydVl0b0dBZURFcU5YelNGWmw2NFY0bjJaS01MWTAwa0tuQmRqQ2t1U2NRQ3FiRTc5VW1VWkdyU0xUNTBWc0pKRFZPVUcwTHY4QlBib213MVhrRUpzb0x6dTIxSWRYQXhuT21vUXgwWDBxVUxBZ1N5OWxUaGJYNWxpOGJEaUxOZDN0dFJiSF9xbU9USzZ1NkdpLThlVjE4RTdSUWVpcGtsOEtVTndGM2VfYmctREJHTEtaM05fUjIyLTVORTdxeTBWRTNYSVBKS28wZ0F5SU5YN3ZGS253?oc=5" target="_blank" rel="noopener"><span class="news-title">Signature Global secures development rights over 10.18-acre land in Sohna</span><span class="news-meta">ET Realty &middot; 20 Nov 2026</span></a><a class="news-row" href="https://news.google.com/rss/articles/CBMi1gFBVV95cUxNTWlQelVlVG9EaGZIZU9WcnFFLUpXdjktY3NOdDg4a1ZTZzdqVlcybERmZkI3QVpHOE1veWdJZ0hPalFTSk52dWFkLVg3Q1Azem9wTDN0TWU0cGZuSG1kQ05IOVhtN1hBVU9ZZ1NDdmoxcVNQSVRGaEhzYUhRaDd0eU1pOW1sdXN5NEpfX0MxclFRLUU3amZxbmw2VnFvZjJuM0FvTTJZTUJ2RzJBY1BnMTM3SzdMX2ttR2JqRGpGR3MzWGdwc0NXM09fLUo1VjNaVkppUGt3?oc=5" target="_blank" rel="noopener"><span class="news-title">Hines and Conscient to invest INR 1,000 crore in Gurugram housing project Elevate Vista</span><span class="news-meta">PropNewsTime &middot; 5 Dec 2026</span></a><p class="news-note">News from leading publications &mdash; tap any story to read the full article.</p></div></div></section>
-<section id="contact">
-  <h2>Contact</h2>
-  <p>Office: House No 589, Gurugram, 122007</p>
-  <p>Phone: +918744017959</p>
-  <form id="enquiryForm">
-    <label for="fName">Your name</label>
-    <input id="fName" name="name" type="text" required placeholder="Your full name">
-    <label for="fPhone">Your phone</label>
-    <input id="fPhone" name="phone" type="tel" required placeholder="Your mobile number">
-    <label for="fMsg">Your requirement</label>
-    <textarea id="fMsg" name="message" required placeholder="e.g. Looking for a 3 BHK in Gurgaon within my budget"></textarea>
-    <button type="submit">Send via WhatsApp</button>
-    <p class="note">Your enquiry opens ready to send in WhatsApp. No details are stored on this website.</p>
-  </form>
-</section>
+<div class="trust">
+  <div class="trust-in">
+    <span><b>Gurgaon</b> specialist</span>
+    <span><b>2 areas</b> served</span>
 </div>
-<footer>
-  <div class="fn">Shiv Real Estate Services</div>
-  <div>House No 589, Gurugram, 122007</div>
-  <div>Phone: +918744017959 &middot; Gurgaon</div>
-</footer>
+</div>
+
+<div class="bsr"><a href="buy.html">Buy a Property</a><a href="sell.html">Sell Your Property</a><a href="rent.html">Rent &amp; Lease</a></div>
+
+<section id="listings">
+  <div class="wrap">
+    <h2>Featured Listings</h2>
+    <p class="sub">Demo listings shown to preview the design &mdash; your real properties will replace these after you share them.</p>
+    <div class="grid">
+      <article class="lcard" data-type="sale" data-area="Gurgaon" onclick="location.href='listings/l1.html'">
+        <a class="thumb" href="listings/l1.html"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Mid-century_modern_house_in_Palm_Springs.jpg/1280px-Mid-century_modern_house_in_Palm_Springs.jpg" alt="Sample photo: modern house exterior" loading="lazy" onerror="this.remove()"><span class="badge">For Sale</span><span class="badge demo">Demo</span></a>
+        <div class="lbody"><h3><a href="listings/l1.html">3 BHK Independent House — Gurgaon</a></h3><p class="specs">3 beds · 3 baths · 240 sq yd</p><p class="price">Price on request</p><a class="wa-btn" href="https://wa.me/918744017959?text=Hello%20Shiv%20Real%20Estate%20Services%2C%20I%27m%20interested%20in%20the%203%20BHK%20Independent%20House%20in%20Gurgaon%20%28For%20Sale%29.%20Please%20share%20details." onclick="event.stopPropagation()" target="_blank" rel="noopener">Enquire on WhatsApp</a></div>
+      </article>
+      <article class="lcard" data-type="sale" data-area="Gurugram" onclick="location.href='listings/l2.html'">
+        <a class="thumb" href="listings/l2.html"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/This_house_is_sold%21.jpg/1280px-This_house_is_sold%21.jpg" alt="Sample photo: house with sold sign" loading="lazy" onerror="this.remove()"><span class="badge">For Sale</span><span class="badge demo">Demo</span></a>
+        <div class="lbody"><h3><a href="listings/l2.html">4 BHK Bungalow — Gurugram</a></h3><p class="specs">4 beds · 4 baths · 400 sq yd</p><p class="price">Price on request</p><a class="wa-btn" href="https://wa.me/918744017959?text=Hello%20Shiv%20Real%20Estate%20Services%2C%20I%27m%20interested%20in%20the%204%20BHK%20Bungalow%20in%20Gurugram%20%28For%20Sale%29.%20Please%20share%20details." onclick="event.stopPropagation()" target="_blank" rel="noopener">Enquire on WhatsApp</a></div>
+      </article>
+      <article class="lcard" data-type="rent" data-area="Gurgaon" onclick="location.href='listings/l3.html'">
+        <a class="thumb" href="listings/l3.html"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Abay_130_residential_complex_facade_at_Abay_Avenue_130k3_in_Almaty.jpg/1280px-Abay_130_residential_complex_facade_at_Abay_Avenue_130k3_in_Almaty.jpg" alt="Sample photo: residential complex facade" loading="lazy" onerror="this.remove()"><span class="badge rent">For Rent</span><span class="badge demo">Demo</span></a>
+        <div class="lbody"><h3><a href="listings/l3.html">2 BHK Apartment — Gurgaon</a></h3><p class="specs">2 beds · 2 baths · 1,450 sq ft</p><p class="price">Price on request</p><a class="wa-btn" href="https://wa.me/918744017959?text=Hello%20Shiv%20Real%20Estate%20Services%2C%20I%27m%20interested%20in%20the%202%20BHK%20Apartment%20in%20Gurgaon%20%28For%20Rent%29.%20Please%20share%20details." onclick="event.stopPropagation()" target="_blank" rel="noopener">Enquire on WhatsApp</a></div>
+      </article>
+      <article class="lcard" data-type="sale" data-area="Gurugram" onclick="location.href='listings/l4.html'">
+        <a class="thumb" href="listings/l4.html"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/House_facade_in_%C3%8Ele_d%27Orl%C3%A9ans%2C_Quebec_city%2C_Quebec%2C_Canada202204-23.jpg/1280px-House_facade_in_%C3%8Ele_d%27Orl%C3%A9ans%2C_Quebec_city%2C_Quebec%2C_Canada202204-23.jpg" alt="Sample photo: house facade" loading="lazy" onerror="this.remove()"><span class="badge">For Sale</span><span class="badge demo">Demo</span></a>
+        <div class="lbody"><h3><a href="listings/l4.html">3 BHK Independent Floor — Gurugram</a></h3><p class="specs">3 beds · 3 baths · 210 sq yd</p><p class="price">Price on request</p><a class="wa-btn" href="https://wa.me/918744017959?text=Hello%20Shiv%20Real%20Estate%20Services%2C%20I%27m%20interested%20in%20the%203%20BHK%20Independent%20Floor%20in%20Gurugram%20%28For%20Sale%29.%20Please%20share%20details." onclick="event.stopPropagation()" target="_blank" rel="noopener">Enquire on WhatsApp</a></div>
+      </article>
+      <article class="lcard" data-type="rent" data-area="Gurgaon" onclick="location.href='listings/l5.html'">
+        <a class="thumb" href="listings/l5.html"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/New_Delhi_skyline_at_dusk.jpg/1280px-New_Delhi_skyline_at_dusk.jpg" alt="Sample photo: New Delhi skyline at dusk" loading="lazy" onerror="this.remove()"><span class="badge rent">For Rent</span><span class="badge demo">Demo</span></a>
+        <div class="lbody"><h3><a href="listings/l5.html">3 BHK Apartment — Gurgaon</a></h3><p class="specs">3 beds · 2 baths · 2,100 sq ft</p><p class="price">Price on request</p><a class="wa-btn" href="https://wa.me/918744017959?text=Hello%20Shiv%20Real%20Estate%20Services%2C%20I%27m%20interested%20in%20the%203%20BHK%20Apartment%20in%20Gurgaon%20%28For%20Rent%29.%20Please%20share%20details." onclick="event.stopPropagation()" target="_blank" rel="noopener">Enquire on WhatsApp</a></div>
+      </article>
+      <article class="lcard" data-type="sale" data-area="Gurugram" onclick="location.href='listings/l6.html'">
+        <a class="thumb" href="listings/l6.html"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Marine_House_Facade%2C_Fremantle%2C_May_2026_01.jpg/1280px-Marine_House_Facade%2C_Fremantle%2C_May_2026_01.jpg" alt="Sample photo: modern house facade" loading="lazy" onerror="this.remove()"><span class="badge">For Sale</span><span class="badge demo">Demo</span></a>
+        <div class="lbody"><h3><a href="listings/l6.html">4 BHK Builder Floor — Gurugram</a></h3><p class="specs">4 beds · 3 baths · 350 sq yd</p><p class="price">Price on request</p><a class="wa-btn" href="https://wa.me/918744017959?text=Hello%20Shiv%20Real%20Estate%20Services%2C%20I%27m%20interested%20in%20the%204%20BHK%20Builder%20Floor%20in%20Gurugram%20%28For%20Sale%29.%20Please%20share%20details." onclick="event.stopPropagation()" target="_blank" rel="noopener">Enquire on WhatsApp</a></div>
+      </article>
+</div>
+    <p id="nores">No homes match that search yet &mdash; send an enquiry and we will find options for you.</p>
+  </div>
+</section>
+
+<section class="how">
+  <div class="wrap">
+    <div class="how-grid">
+      <div>
+        <h2>How it works</h2>
+        <p class="sub">Three simple steps from first message to keys in hand.</p>
+        <div class="step"><span class="num">1</span><div><h3>Share your requirement</h3><p>Budget, area, bedrooms &mdash; tell us on WhatsApp or through the form below.</p></div></div>
+        <div class="step"><span class="num">2</span><div><h3>Visit handpicked homes</h3><p>We shortlist only homes that match, and walk you through them ourselves.</p></div></div>
+        <div class="step"><span class="num">3</span><div><h3>Close with clear paperwork</h3><p>Sale deed, registration and payments &mdash; explained in plain words, nothing hidden.</p></div></div>
+      </div>
+      <figure class="how-img">
+        <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Legal_Contract_%26_Signature_-_Warm_Tones.jpg/1280px-Legal_Contract_%26_Signature_-_Warm_Tones.jpg" alt="Signing property documents" loading="lazy" onerror="this.remove()">
+        <figcaption>Clear paperwork, every time.</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section id="areas">
+  <div class="wrap">
+    <h2>Areas we cover</h2>
+    <p class="sub">Gurgaon&rsquo;s best neighbourhoods, street by street.</p>
+    <div class="chips">
+      <span class="chip"><b>Gurgaon</b></span>
+      <span class="chip"><b>Gurugram</b></span>
+</div>
+  </div>
+</section>
+
+<section class="ins" id="insights">
+  <div class="wrap">
+    <h2>Insights &amp; guides</h2>
+    <p class="sub">Practical reading for buyers and sellers in Gurgaon.</p>
+    <div class="grid">
+      <a class="icard" href="blog/renting-vs-buying-delhi-ncr.html"><span class="cat">Buying Guide</span><h3>Renting vs Buying in Gurgaon NCR: How to Decide</h3><p>There is no universal right answer. Here is how to think about renting versus buying for your own situation.</p><span class="more">Read article &rarr;</span></a>
+      <a class="icard" href="blog/buying-first-home-area.html"><span class="cat">Buying Guide</span><h3>Buying Your First Home in Gurgaon: A Simple Guide</h3><p>A first home is a big decision. Here is a calm, step-by-step way to approach it — from budget to site visit to paperwork.</p><span class="more">Read article &rarr;</span></a>
+      <a class="icard" href="blog/selling-property-checklist.html"><span class="cat">Selling Guide</span><h3>Selling a Property in Gurgaon? A Practical Checklist</h3><p>Selling well is mostly preparation: the right price, clean papers, and a home that shows well. Here is the checklist.</p><span class="more">Read article &rarr;</span></a>
+</div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <h2>Get in touch</h2>
+    <p class="sub">Tell us what you are looking for and we will build your shortlist.</p>
+    <div class="contact-grid">
+      <form onsubmit="return sendEnquiry(event)">
+        <label for="fname">Your name</label>
+        <input id="fname" type="text" required placeholder="Full name">
+        <label for="fphone">Phone number</label>
+        <input id="fphone" type="tel" required placeholder="+91">
+        <label>Interested in</label>
+        <div class="ipills">
+          <button type="button" class="ipill on" data-v="Buying a home" onclick="setInt(this)">Buying a home</button>
+          <button type="button" class="ipill" data-v="Selling a property" onclick="setInt(this)">Selling a property</button>
+          <button type="button" class="ipill" data-v="Renting a home" onclick="setInt(this)">Renting a home</button>
+        </div>
+        <label for="fmsg">Message</label>
+        <textarea id="fmsg" rows="4" placeholder="Area, budget, bedrooms&hellip;"></textarea>
+        <button class="btn" type="submit">Send enquiry on WhatsApp</button>
+      </form>
+      <div class="cinfo">
+        <h3>Visit or reach us</h3>
+        <p><b>Office:</b> House No 589, Gurugram, 122007</p>
+        <p><b>Phone:</b> +91 87440 17959</p>
+</div>
+    </div>
+  </div>
+</section>
+
+<footer><b>Shiv Real Estate Services</b> &middot; Gurgaon &middot; +91 87440 17959</footer>
+
+<a class="fab" href="https://wa.me/918744017959?text=Hello%20Shiv%20Real%20Estate%20Services%2C%20I%20am%20looking%20for%20a%20property.%20Please%20help%20me%20with%20options." target="_blank" rel="noopener" aria-label="Chat on WhatsApp"></a>
+
 <script>
-document.getElementById('enquiryForm').addEventListener('submit', function(e) {
-  e.preventDefault();
-  var name = document.getElementById('fName').value.trim();
-  var ph = document.getElementById('fPhone').value.trim();
-  var msg = document.getElementById('fMsg').value.trim();
-  var text = 'Hello Shiv Real Estate Services, my name is ' + name + '. ' + msg + ' My phone: ' + ph + '.';
-  window.open('https://wa.me/918744017959?text=' + encodeURIComponent(text), '_blank');
-});
+var mode='sale', interest='Buying a home';
+function setMode(m){mode=m;document.querySelectorAll('.tog').forEach(function(b){b.classList.toggle('on',b.dataset.mode===m)});applyFilter();}
+function applyFilter(){var q=document.getElementById('q').value.toLowerCase().trim(),n=0;document.querySelectorAll('.lcard').forEach(function(c){var ok=c.dataset.type===mode&&(!q||c.dataset.area.toLowerCase().indexOf(q)>-1);c.style.display=ok?'':'none';if(ok)n++;});document.getElementById('nores').style.display=n?'none':'block';}
+function goSearch(){applyFilter();document.getElementById('listings').scrollIntoView({behavior:'smooth'});}
+function setInt(b){interest=b.dataset.v;document.querySelectorAll('.ipill').forEach(function(p){p.classList.toggle('on',p===b)});}
+function sendEnquiry(e){e.preventDefault();var t='Hello Shiv Real Estate Services, I am '+document.getElementById('fname').value+' ('+document.getElementById('fphone').value+'). I am interested in '+interest+'. '+document.getElementById('fmsg').value;window.open('https://wa.me/918744017959?text='+encodeURIComponent(t),'_blank');return false;}
 </script>
 </body>
 </html>

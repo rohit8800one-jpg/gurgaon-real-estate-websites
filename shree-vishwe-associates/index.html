@@ -2,195 +2,174 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Shree Vishwe Associates — Real Estate Agent in Gurgaon</title>
-<meta name="description" content="Shree Vishwe Associates — property buying, selling and renting support in Gurgaon. Enquire on WhatsApp.">
-<style>
-/* --- logo + header icons --- */
-.rlg-badge{display:inline-flex;align-items:center;justify-content:center;width:38px;height:38px;border-radius:10px;color:#fff;font-weight:800;font-size:15px;flex:0 0 auto}
-.brand{display:inline-flex;align-items:center;gap:10px;text-decoration:none;color:inherit}
-.rlg-word{display:flex;flex-direction:column;line-height:1.15}
-.rlg-name{font-weight:800;font-size:17px}
-.rlg-sub{font-size:12px;color:#6b7280}
-.hdr-icons{display:inline-flex;gap:8px;margin-left:auto}
-.hdr-ic{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:50%;color:#fff;text-decoration:none;flex:0 0 auto}
-.hdr-ic svg{width:15px;height:15px;display:block}
-.hdr-call{background:#7f1d1d}
-.hdr-wa{background:#25D366}
-header{display:flex;align-items:center;gap:10px;padding:12px 16px;border-bottom:1px solid #e5e7eb}
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{font-family:system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;color:#1f2937;line-height:1.6;background:#fff;overflow-x:clip}
-a{color:#7f1d1d}
-nav{display:flex;gap:2px;flex-wrap:wrap;padding:8px 20px;background:#f9fafb;border-bottom:1px solid #e5e7eb}
-nav a{font-size:14px;font-weight:600;text-decoration:none;color:#374151;padding:6px 10px;border-radius:6px}
-nav a:hover{background:#eef2f7}
-.hero{background:linear-gradient(135deg,#7f1d1d 0%,#571111 100%);color:#fff;padding:56px 20px;text-align:center}
-.hero h1{font-size:32px;line-height:1.2;margin-bottom:10px}
-.hero p{font-size:17px;opacity:.95;max-width:640px;margin:0 auto}
-.hero .rating{margin-top:12px;font-size:14px;font-weight:600;opacity:1}
-.hero .btn{display:inline-block;margin-top:22px;background:#fff;color:#7f1d1d;font-weight:700;text-decoration:none;padding:12px 24px;border-radius:8px}
-.wrap{max-width:960px;margin:0 auto;padding:0 20px}
-section{padding:44px 0}
-section h2{font-size:24px;color:#111827;margin-bottom:14px}
-section p{margin-bottom:12px;color:#374151}
-.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-.card{background:#f9fafb;border:1px solid #e5e7eb;border-radius:12px;padding:20px}
-.card h3{font-size:18px;color:#111827;margin-bottom:8px}
-.card p{font-size:15px;margin:0}
-.tag{display:inline-block;background:#7f1d1d;color:#fff;font-size:11px;font-weight:700;letter-spacing:.06em;padding:4px 8px;border-radius:999px;margin-bottom:10px}
-.chips{display:flex;flex-wrap:wrap;gap:8px}
-.chip{background:#eef2f7;border:1px solid #e5e7eb;border-radius:999px;padding:6px 14px;font-size:14px}
-.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;counter-reset:step}
-.step{background:#f9fafb;border:1px solid #e5e7eb;border-radius:12px;padding:18px}
-.step .n{width:30px;height:30px;border-radius:50%;background:#7f1d1d;color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center;margin-bottom:10px}
-.step h3{font-size:16px;margin-bottom:6px}
-.step p{font-size:14px;margin:0}
-form{max-width:520px}
-label{display:block;font-weight:600;font-size:14px;margin:14px 0 4px}
-input,textarea{width:100%;padding:11px 12px;border:1px solid #d1d5db;border-radius:8px;font:inherit;font-size:15px}
-textarea{min-height:110px;resize:vertical}
-button[type=submit]{margin-top:18px;background:#7f1d1d;color:#fff;border:0;border-radius:8px;padding:13px 26px;font:inherit;font-weight:700;cursor:pointer}
-.note{font-size:13px;color:#6b7280;margin-top:10px}
-footer{background:#111827;color:#d1d5db;padding:28px 20px;text-align:center;font-size:14px}
-footer .fn{color:#fff;font-weight:700;margin-bottom:6px}
-@media(max-width:760px){.grid3{grid-template-columns:1fr}.steps{grid-template-columns:1fr 1fr}}
-@media(max-width:520px){.hero h1{font-size:25px}.steps{grid-template-columns:1fr}header{padding:12px 14px}.rlg-name{font-size:15px}}
-
-.blog-sec{padding:56px 0}
-.blog-eyebrow{font-size:12px;letter-spacing:.14em;text-transform:uppercase;opacity:.6;font-weight:700}
-.blog-sec h2{font-size:30px;margin:8px 0 6px}
-.blog-sub{opacity:.75;margin:0 0 22px;max-width:640px}
-.blog-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-@media(max-width:760px){.blog-grid{grid-template-columns:1fr}}
-.blog-card{display:block;border:1px solid var(--line,#e5e7eb);border-radius:14px;overflow:hidden;text-decoration:none;color:inherit;background:var(--card,#fff)}
-.blog-thumb{position:relative;height:132px;overflow:hidden;background:linear-gradient(135deg,#7f1d1d 0%,#5b1414 100%)}
-.blog-thumb img{width:100%;height:100%;object-fit:cover;display:block}
-.blog-chip{position:absolute;left:12px;bottom:12px;display:inline-block;background:rgba(255,255,255,.94);color:#111827;font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:5px 9px;border-radius:999px}
-.blog-body{padding:16px 16px 18px}
-.blog-body h3{font-size:17px;line-height:1.35;margin:0 0 8px}
-.blog-body p{font-size:14px;line-height:1.55;opacity:.78;margin:0 0 12px}
-.blog-meta{font-size:12px;opacity:.6}
-.blog-more{font-size:13px;font-weight:700;color:#7f1d1d}
-
-.news-block{margin-top:30px;border-top:1px solid var(--line,#e5e7eb);padding-top:22px}
-.news-head{font-size:15px;font-weight:800;margin:0 0 4px}
-.news-head span{font-weight:600;opacity:.55}
-.news-row{display:block;text-decoration:none;color:inherit;padding:12px 2px;border-bottom:1px solid var(--line,#e5e7eb)}
-.news-row:last-of-type{border-bottom:0}
-.news-title{display:block;font-size:15px;line-height:1.45;font-weight:600}
-.news-meta{display:block;font-size:12px;opacity:.6;margin-top:3px}
-.news-note{font-size:12px;opacity:.55;margin:10px 0 0}
-
-.card-link{display:block;text-decoration:none!important;color:inherit!important}
-.card-more{display:block;margin-top:10px;font-size:13px;font-weight:700;color:#7f1d1d}
-/* --- hero dark premium (variant A) --- */
-.hero.hero-a{position:relative;overflow:hidden;padding:64px 20px 132px;
- background:radial-gradient(560px 300px at 88% -10%,rgba(255,255,255,.20),transparent 60%),
- linear-gradient(160deg,#390d0d 0%,#7f1d1d 58%,#7f1d1d 100%);color:#fff}
-.hero.hero-a .hero-sky{position:absolute;left:0;right:0;bottom:0;width:100%;height:96px}
-.hero.hero-a .hero-in{position:relative;max-width:680px;margin:0 auto;text-align:left}
-.hero.hero-a .hero-pill{display:inline-block;font-size:12px;font-weight:800;letter-spacing:.12em;
- text-transform:uppercase;color:#fff;background:rgba(255,255,255,.14);
- border:1px solid rgba(255,255,255,.35);padding:8px 14px;border-radius:999px;margin:0 0 18px}
-.hero.hero-a h1{color:#fff;font-size:clamp(32px,8.5vw,46px);line-height:1.08;margin:0 0 14px}
-.hero.hero-a .hero-lede{color:rgba(255,255,255,.88);font-size:17px;line-height:1.55;margin:0 0 22px;max-width:56ch}
-.hero.hero-a .hero-chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 22px}
-.hero.hero-a .hero-chips a{color:#fff;text-decoration:none;font-size:13.5px;font-weight:700;
- background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.35);
- padding:9px 14px;border-radius:999px}
-.hero.hero-a .hero-cta{display:inline-block;background:#fff;color:#7f1d1d;font-weight:800;
- font-size:15px;text-decoration:none;padding:13px 22px;border-radius:12px}
-@media(max-width:480px){.hero.hero-a{padding:48px 18px 118px}}
-/* --- named logo image --- */
-.rlg-logo-img{height:44px;width:auto;max-width:240px;object-fit:contain;display:block}
-@media(max-width:480px){.rlg-logo-img{height:38px;max-width:200px}}</style>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"RealEstateAgent","name":"Shree Vishwe Associates","telephone":"+919873408373","address":"Darbaripur Rd, Gurugram, 122101","areaServed":"Gurgaon"}</script>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shree Vishwe Associates — Homes in Gurgaon</title>
+<meta name="description" content="Shree Vishwe Associates, Gurgaon. Gurgaon homes — bungalows, floors and apartments.">
+<link rel="stylesheet" href="style.css">
 </head>
-<body id="top">
-<header><a class="brand" href="#top"><img class="rlg-logo-img" src="data:image/webp;base64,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" alt="Shree Vishwe Associates logo"></a><span class="hdr-icons"><a class="hdr-ic hdr-call" href="tel:+919873408373" aria-label="Call"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.02-.24 11.4 11.4 0 0 0 3.57.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1 11.4 11.4 0 0 0 .57 3.57 1 1 0 0 1-.25 1.02z"/></svg></a><a class="hdr-ic hdr-wa" href="https://wa.me/919873408373" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg></a></span></header>
-<nav><a href="#top">Home</a><a href="#about">About</a><a href="#services">Services</a><a href="#contact">Contact</a><a href="#insights">Insights</a></nav>
-<div class="hero hero-a"><svg class="hero-sky" viewBox="0 0 1200 120" preserveAspectRatio="none" aria-hidden="true" fill="#ffffff" opacity="0.10"><rect x="0" y="73" width="54" height="47"/><rect x="64" y="83" width="37" height="37"/><rect x="118" y="80" width="68" height="40"/><rect x="195" y="85" width="71" height="35"/><rect x="284" y="65" width="66" height="55"/><rect x="354" y="37" width="39" height="83"/><rect x="403" y="62" width="38" height="58"/><rect x="446" y="38" width="69" height="82"/><rect x="519" y="77" width="70" height="43"/><rect x="596" y="85" width="71" height="35"/><rect x="680" y="42" width="71" height="78"/><rect x="755" y="87" width="48" height="33"/><rect x="815" y="55" width="42" height="65"/><rect x="867" y="77" width="43" height="43"/><rect x="923" y="69" width="53" height="51"/><rect x="981" y="68" width="71" height="52"/><rect x="1061" y="84" width="40" height="36"/><rect x="1114" y="66" width="37" height="54"/><rect x="1162" y="38" width="68" height="82"/></svg><div class="hero-in"><h1>Shree Vishwe Associates</h1><p class="hero-lede">Property buying, selling and renting support in Gurgaon.</p><div class="hero-chips"><a href="#services">Buy a Property</a><a href="#services">Sell Your Property</a><a href="#services">Rent &amp; Lease</a></div><a class="hero-cta" href="#contact">Send an enquiry &rarr;</a></div></div>
-<div class="wrap">
-<section id="about">
-  <h2>About Shree Vishwe Associates</h2>
-  <p>Shree Vishwe Associates is a real estate agent serving Gurgaon. We help buyers find a home that fits their budget and needs, support owners in selling their property, and assist tenants and landlords with rentals.</p>
-  <p>Our office is at Darbaripur Rd, Gurugram, 122101. Every requirement is handled personally — tell us what you are looking for and we will shortlist options that genuinely fit.</p>
-</section>
-<section id="services">
-  <h2>Services</h2>
-  <div class="grid3">
-    <a class="card-link" href="buy.html"><div class="card"><span class="tag">BUY</span><h3>Buy a Property</h3><p>Flats, builder floors, houses and plots in Gurgaon — shortlisted to your budget and location, with site visits and paperwork guidance.</p><span class="card-more">Learn more &rarr;</span></div></a>
-    <a class="card-link" href="sell.html"><div class="card"><span class="tag">SELL</span><h3>Sell Your Property</h3><p>Present your property well, reach genuine buyers, and get support through negotiation and paperwork until the sale is complete.</p><span class="card-more">Learn more &rarr;</span></div></a>
-    <a class="card-link" href="rent.html"><div class="card"><span class="tag">RENT</span><h3>Rent &amp; Lease</h3><p>Rental homes and commercial spaces for tenants and owners — visits arranged and terms agreed clearly before you move in.</p><span class="card-more">Learn more &rarr;</span></div></a>
+<body>
+
+<header>
+  <div class="head-in">
+    <a class="brand" href="#top"><span class="site-logo" role="img" aria-label="Shree Vishwe Associates logo"></span></a>
+    <nav>
+      <a href="#top">Home</a>
+      <a href="#listings">Listings</a>
+      <a href="#areas">Areas</a>
+      <a href="#insights">Insights</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <span class="hdr-icons">
+      <a class="hdr-ic hdr-call" href="tel:+919873408373" aria-label="Phone"></a>
+      <a class="hdr-ic hdr-wa" href="https://wa.me/919873408373?text=Hello%20Shree%20Vishwe%20Associates%2C%20I%20am%20looking%20for%20a%20property.%20Please%20help%20me%20with%20options." target="_blank" rel="noopener" aria-label="WhatsApp"></a>
+    </span>
   </div>
-</section>
-<section id="areas">
-  <h2>Areas Served</h2>
-  <div class="chips"><span class="chip">Gurgaon</span><span class="chip">Gurugram</span></div>
-</section>
-<section id="process">
-  <h2>How It Works</h2>
-  <div class="steps">
-    <div class="step"><span class="n">1</span><h3>Share your requirement</h3><p>Tell us your budget, location and what you need — buying, selling or renting.</p></div>
-    <div class="step"><span class="n">2</span><h3>Get shortlisted options</h3><p>We share options that actually fit, not just whatever is available.</p></div>
-    <div class="step"><span class="n">3</span><h3>Visit &amp; decide</h3><p>Visit the shortlisted properties and compare them in person.</p></div>
-    <div class="step"><span class="n">4</span><h3>Close with support</h3><p>We help with negotiation and paperwork through to completion.</p></div>
+</header>
+
+<section class="hero" id="top" style="padding:0">
+  <img class="hero-bg" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Gurgaon_skyline.jpg/1280px-Gurgaon_skyline.jpg" alt="Gurgaon skyline" onerror="this.remove()">
+  <div class="hero-shade"></div>
+  <div class="hero-in">
+    <span class="pill">Gurgaon</span>
+    <h1>Find your home in Gurgaon</h1>
+    <p class="lede">Bungalows, floors and apartments in Gurgaon&rsquo;s best neighbourhoods &mdash; handpicked, visited and verified before we show them to you.</p>
+    <div class="search">
+      <div class="togs">
+        <button type="button" class="tog on" data-mode="sale" onclick="setMode('sale')">Buy</button>
+        <button type="button" class="tog" data-mode="rent" onclick="setMode('rent')">Rent</button>
+      </div>
+      <div class="srow">
+        <input id="q" type="text" placeholder="Search an area &mdash; Gurgaon, Gurugram&hellip;" oninput="applyFilter()">
+        <button type="button" class="btn" onclick="goSearch()">Search</button>
+      </div>
+    </div>
   </div>
 </section>
 
-<section class="blog-sec" id="insights"><div class="wrap">
-<div class="blog-eyebrow">Insights &amp; News</div>
-<h2>Insights &amp; News</h2>
-<p class="blog-sub">Practical guides and market updates from Shree Vishwe Associates — written for buyers and sellers in Gurgaon.</p>
-<div class="blog-grid">
-<a class="blog-card" href="blog/delhi-ncr-market-update.html">
-<div class="blog-thumb"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/New_Delhi_skyline_at_dusk.jpg/1280px-New_Delhi_skyline_at_dusk.jpg" alt="New Delhi skyline at dusk" loading="lazy" onerror="this.remove()"><span class="blog-chip">Market Update</span></div>
-<div class="blog-body"><h3>Delhi NCR Property Market: What Buyers Should Know in December 2026</h3>
-<p>What is shaping the Delhi NCR market right now, and what should a buyer watch before deciding?</p>
-<div class="blog-meta">3 Dec 2026 &middot; 4 min read</div>
-<div class="blog-more">Read article &rarr;</div></div></a><a class="blog-card" href="blog/home-loan-basics.html">
-<div class="blog-thumb"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Aurora_electronic_calculator_DT210_08.jpg/1280px-Aurora_electronic_calculator_DT210_08.jpg" alt="A calculator" loading="lazy" onerror="this.remove()"><span class="blog-chip">Finance</span></div>
-<div class="blog-body"><h3>Home Loans in India: The Basics Every First-Time Buyer Should Know</h3>
-<p>Eligibility, EMI, fixed vs floating, and the documents banks ask for — the home loan, explained simply.</p>
-<div class="blog-meta">4 Dec 2026 &middot; 6 min read</div>
-<div class="blog-more">Read article &rarr;</div></div></a><a class="blog-card" href="blog/property-registration-delhi.html">
-<div class="blog-thumb"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Legal_Contract_%26_Signature_-_Warm_Tones.jpg/1280px-Legal_Contract_%26_Signature_-_Warm_Tones.jpg" alt="Signing a legal contract" loading="lazy" onerror="this.remove()"><span class="blog-chip">Legal Guide</span></div>
-<div class="blog-body"><h3>Property Registration in Gurgaon: Documents You Will Need</h3>
-<p>The sale deed, stamp duty, and the registration visit — what the process actually involves, in plain language.</p>
-<div class="blog-meta">3 Dec 2026 &middot; 4 min read</div>
-<div class="blog-more">Read article &rarr;</div></div></a>
-</div><div class="news-block"><div class="news-head">Latest News <span>&middot; Real estate, Gurgaon</span></div><a class="news-row" href="https://news.google.com/rss/articles/CBMi2gFBVV95cUxNVzc5M2xldWR5Q3B5bTZYaG5uOU1jNThOTTF0dTFpa1YxTVBCRkx2XzJDYkFiSXhndXJuT0ZNRWRPSXp6Rmg0bll1ZUF0ZHI1eEI5anpyeExKbnNLQXZnNjlIZlF3WjJrWTlaTHBYRWw0dThuQVFSSjlnclpYdW9nTVdubmh0ZU9CWE8wWmNpRG84WEt4eWJuMEMxWUFyLVdqb29QZ05uY2hDVWw0Rm15WXROTWFoMzJFRXV3RV9ha0Rpb3Vpa2RmTDMzSUJrdXZvZ2o1cW5DVU5rUQ?oc=5" target="_blank" rel="noopener"><span class="news-title">Luxury Housing Takes Centre Stage as NCR Developers Focus on Premium and Luxury Residential Supply</span><span class="news-meta">indiagazette.com &middot; 25 Nov 2026</span></a><a class="news-row" href="https://news.google.com/rss/articles/CBMi2AFBVV95cUxOMTl4TzlqcWFDMXplZTlIRVJUMWY2OGxsYlMyai11Z2w3bnRNM0lUdVFTWFpzM2EweWdneUljajdkdGJydVFqdk4xaktaWTRab2puUFFqQ2oxLVJob3hHMG5XTmdlU0xTRzc5N3Q5ZU5wNExyUFhQMnE3MXFaUVBlZDVfMlRPbllseVQwOTRqRW00VUIydTZpRVd4N1dsenE5MWFSckE3Vk13S0dQQmpkTVlEdmUybzFRQ1dXNnJMcGpwZm9rUGlaVy1OQTNCWVcxMUpkQzh5UmnSAd4BQVVfeXFMT1hydVl0b0dBZURFcU5YelNGWmw2NFY0bjJaS01MWTAwa0tuQmRqQ2t1U2NRQ3FiRTc5VW1VWkdyU0xUNTBWc0pKRFZPVUcwTHY4QlBib213MVhrRUpzb0x6dTIxSWRYQXhuT21vUXgwWDBxVUxBZ1N5OWxUaGJYNWxpOGJEaUxOZDN0dFJiSF9xbU9USzZ1NkdpLThlVjE4RTdSUWVpcGtsOEtVTndGM2VfYmctREJHTEtaM05fUjIyLTVORTdxeTBWRTNYSVBKS28wZ0F5SU5YN3ZGS253?oc=5" target="_blank" rel="noopener"><span class="news-title">Signature Global secures development rights over 10.18-acre land in Sohna</span><span class="news-meta">ET Realty &middot; 20 Nov 2026</span></a><a class="news-row" href="https://news.google.com/rss/articles/CBMi1gFBVV95cUxNTWlQelVlVG9EaGZIZU9WcnFFLUpXdjktY3NOdDg4a1ZTZzdqVlcybERmZkI3QVpHOE1veWdJZ0hPalFTSk52dWFkLVg3Q1Azem9wTDN0TWU0cGZuSG1kQ05IOVhtN1hBVU9ZZ1NDdmoxcVNQSVRGaEhzYUhRaDd0eU1pOW1sdXN5NEpfX0MxclFRLUU3amZxbmw2VnFvZjJuM0FvTTJZTUJ2RzJBY1BnMTM3SzdMX2ttR2JqRGpGR3MzWGdwc0NXM09fLUo1VjNaVkppUGt3?oc=5" target="_blank" rel="noopener"><span class="news-title">Hines and Conscient to invest INR 1,000 crore in Gurugram housing project Elevate Vista</span><span class="news-meta">PropNewsTime &middot; 5 Dec 2026</span></a><p class="news-note">News from leading publications &mdash; tap any story to read the full article.</p></div></div></section>
-<section id="contact">
-  <h2>Contact</h2>
-  <p>Office: Darbaripur Rd, Gurugram, 122101</p>
-  <p>Phone: +919873408373</p>
-  <form id="enquiryForm">
-    <label for="fName">Your name</label>
-    <input id="fName" name="name" type="text" required placeholder="Your full name">
-    <label for="fPhone">Your phone</label>
-    <input id="fPhone" name="phone" type="tel" required placeholder="Your mobile number">
-    <label for="fMsg">Your requirement</label>
-    <textarea id="fMsg" name="message" required placeholder="e.g. Looking for a 3 BHK in Gurgaon within my budget"></textarea>
-    <button type="submit">Send via WhatsApp</button>
-    <p class="note">Your enquiry opens ready to send in WhatsApp. No details are stored on this website.</p>
-  </form>
-</section>
+<div class="trust">
+  <div class="trust-in">
+    <span><b>Gurgaon</b> specialist</span>
+    <span><b>2 areas</b> served</span>
 </div>
-<footer>
-  <div class="fn">Shree Vishwe Associates</div>
-  <div>Darbaripur Rd, Gurugram, 122101</div>
-  <div>Phone: +919873408373 &middot; Gurgaon</div>
-</footer>
+</div>
+
+<div class="bsr"><a href="buy.html">Buy a Property</a><a href="sell.html">Sell Your Property</a><a href="rent.html">Rent &amp; Lease</a></div>
+
+<section id="listings">
+  <div class="wrap">
+    <h2>Featured Listings</h2>
+    <p class="sub">Demo listings shown to preview the design &mdash; your real properties will replace these after you share them.</p>
+    <div class="grid">
+      <article class="lcard" data-type="sale" data-area="Gurgaon" onclick="location.href='listings/l1.html'">
+        <a class="thumb" href="listings/l1.html"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Mid-century_modern_house_in_Palm_Springs.jpg/1280px-Mid-century_modern_house_in_Palm_Springs.jpg" alt="Sample photo: modern house exterior" loading="lazy" onerror="this.remove()"><span class="badge">For Sale</span><span class="badge demo">Demo</span></a>
+        <div class="lbody"><h3><a href="listings/l1.html">3 BHK Independent House — Gurgaon</a></h3><p class="specs">3 beds · 3 baths · 240 sq yd</p><p class="price">Price on request</p><a class="wa-btn" href="https://wa.me/919873408373?text=Hello%20Shree%20Vishwe%20Associates%2C%20I%27m%20interested%20in%20the%203%20BHK%20Independent%20House%20in%20Gurgaon%20%28For%20Sale%29.%20Please%20share%20details." onclick="event.stopPropagation()" target="_blank" rel="noopener">Enquire on WhatsApp</a></div>
+      </article>
+      <article class="lcard" data-type="sale" data-area="Gurugram" onclick="location.href='listings/l2.html'">
+        <a class="thumb" href="listings/l2.html"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/This_house_is_sold%21.jpg/1280px-This_house_is_sold%21.jpg" alt="Sample photo: house with sold sign" loading="lazy" onerror="this.remove()"><span class="badge">For Sale</span><span class="badge demo">Demo</span></a>
+        <div class="lbody"><h3><a href="listings/l2.html">4 BHK Bungalow — Gurugram</a></h3><p class="specs">4 beds · 4 baths · 400 sq yd</p><p class="price">Price on request</p><a class="wa-btn" href="https://wa.me/919873408373?text=Hello%20Shree%20Vishwe%20Associates%2C%20I%27m%20interested%20in%20the%204%20BHK%20Bungalow%20in%20Gurugram%20%28For%20Sale%29.%20Please%20share%20details." onclick="event.stopPropagation()" target="_blank" rel="noopener">Enquire on WhatsApp</a></div>
+      </article>
+      <article class="lcard" data-type="rent" data-area="Gurgaon" onclick="location.href='listings/l3.html'">
+        <a class="thumb" href="listings/l3.html"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Abay_130_residential_complex_facade_at_Abay_Avenue_130k3_in_Almaty.jpg/1280px-Abay_130_residential_complex_facade_at_Abay_Avenue_130k3_in_Almaty.jpg" alt="Sample photo: residential complex facade" loading="lazy" onerror="this.remove()"><span class="badge rent">For Rent</span><span class="badge demo">Demo</span></a>
+        <div class="lbody"><h3><a href="listings/l3.html">2 BHK Apartment — Gurgaon</a></h3><p class="specs">2 beds · 2 baths · 1,450 sq ft</p><p class="price">Price on request</p><a class="wa-btn" href="https://wa.me/919873408373?text=Hello%20Shree%20Vishwe%20Associates%2C%20I%27m%20interested%20in%20the%202%20BHK%20Apartment%20in%20Gurgaon%20%28For%20Rent%29.%20Please%20share%20details." onclick="event.stopPropagation()" target="_blank" rel="noopener">Enquire on WhatsApp</a></div>
+      </article>
+      <article class="lcard" data-type="sale" data-area="Gurugram" onclick="location.href='listings/l4.html'">
+        <a class="thumb" href="listings/l4.html"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/House_facade_in_%C3%8Ele_d%27Orl%C3%A9ans%2C_Quebec_city%2C_Quebec%2C_Canada202204-23.jpg/1280px-House_facade_in_%C3%8Ele_d%27Orl%C3%A9ans%2C_Quebec_city%2C_Quebec%2C_Canada202204-23.jpg" alt="Sample photo: house facade" loading="lazy" onerror="this.remove()"><span class="badge">For Sale</span><span class="badge demo">Demo</span></a>
+        <div class="lbody"><h3><a href="listings/l4.html">3 BHK Independent Floor — Gurugram</a></h3><p class="specs">3 beds · 3 baths · 210 sq yd</p><p class="price">Price on request</p><a class="wa-btn" href="https://wa.me/919873408373?text=Hello%20Shree%20Vishwe%20Associates%2C%20I%27m%20interested%20in%20the%203%20BHK%20Independent%20Floor%20in%20Gurugram%20%28For%20Sale%29.%20Please%20share%20details." onclick="event.stopPropagation()" target="_blank" rel="noopener">Enquire on WhatsApp</a></div>
+      </article>
+      <article class="lcard" data-type="rent" data-area="Gurgaon" onclick="location.href='listings/l5.html'">
+        <a class="thumb" href="listings/l5.html"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/New_Delhi_skyline_at_dusk.jpg/1280px-New_Delhi_skyline_at_dusk.jpg" alt="Sample photo: New Delhi skyline at dusk" loading="lazy" onerror="this.remove()"><span class="badge rent">For Rent</span><span class="badge demo">Demo</span></a>
+        <div class="lbody"><h3><a href="listings/l5.html">3 BHK Apartment — Gurgaon</a></h3><p class="specs">3 beds · 2 baths · 2,100 sq ft</p><p class="price">Price on request</p><a class="wa-btn" href="https://wa.me/919873408373?text=Hello%20Shree%20Vishwe%20Associates%2C%20I%27m%20interested%20in%20the%203%20BHK%20Apartment%20in%20Gurgaon%20%28For%20Rent%29.%20Please%20share%20details." onclick="event.stopPropagation()" target="_blank" rel="noopener">Enquire on WhatsApp</a></div>
+      </article>
+      <article class="lcard" data-type="sale" data-area="Gurugram" onclick="location.href='listings/l6.html'">
+        <a class="thumb" href="listings/l6.html"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Marine_House_Facade%2C_Fremantle%2C_May_2026_01.jpg/1280px-Marine_House_Facade%2C_Fremantle%2C_May_2026_01.jpg" alt="Sample photo: modern house facade" loading="lazy" onerror="this.remove()"><span class="badge">For Sale</span><span class="badge demo">Demo</span></a>
+        <div class="lbody"><h3><a href="listings/l6.html">4 BHK Builder Floor — Gurugram</a></h3><p class="specs">4 beds · 3 baths · 350 sq yd</p><p class="price">Price on request</p><a class="wa-btn" href="https://wa.me/919873408373?text=Hello%20Shree%20Vishwe%20Associates%2C%20I%27m%20interested%20in%20the%204%20BHK%20Builder%20Floor%20in%20Gurugram%20%28For%20Sale%29.%20Please%20share%20details." onclick="event.stopPropagation()" target="_blank" rel="noopener">Enquire on WhatsApp</a></div>
+      </article>
+</div>
+    <p id="nores">No homes match that search yet &mdash; send an enquiry and we will find options for you.</p>
+  </div>
+</section>
+
+<section class="how">
+  <div class="wrap">
+    <div class="how-grid">
+      <div>
+        <h2>How it works</h2>
+        <p class="sub">Three simple steps from first message to keys in hand.</p>
+        <div class="step"><span class="num">1</span><div><h3>Share your requirement</h3><p>Budget, area, bedrooms &mdash; tell us on WhatsApp or through the form below.</p></div></div>
+        <div class="step"><span class="num">2</span><div><h3>Visit handpicked homes</h3><p>We shortlist only homes that match, and walk you through them ourselves.</p></div></div>
+        <div class="step"><span class="num">3</span><div><h3>Close with clear paperwork</h3><p>Sale deed, registration and payments &mdash; explained in plain words, nothing hidden.</p></div></div>
+      </div>
+      <figure class="how-img">
+        <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Legal_Contract_%26_Signature_-_Warm_Tones.jpg/1280px-Legal_Contract_%26_Signature_-_Warm_Tones.jpg" alt="Signing property documents" loading="lazy" onerror="this.remove()">
+        <figcaption>Clear paperwork, every time.</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section id="areas">
+  <div class="wrap">
+    <h2>Areas we cover</h2>
+    <p class="sub">Gurgaon&rsquo;s best neighbourhoods, street by street.</p>
+    <div class="chips">
+      <span class="chip"><b>Gurgaon</b></span>
+      <span class="chip"><b>Gurugram</b></span>
+</div>
+  </div>
+</section>
+
+<section class="ins" id="insights">
+  <div class="wrap">
+    <h2>Insights &amp; guides</h2>
+    <p class="sub">Practical reading for buyers and sellers in Gurgaon.</p>
+    <div class="grid">
+      <a class="icard" href="blog/delhi-ncr-market-update.html"><span class="cat">Market Update</span><h3>Delhi NCR Property Market: What Buyers Should Know in December 2026</h3><p>What is shaping the Delhi NCR market right now, and what should a buyer watch before deciding?</p><span class="more">Read article &rarr;</span></a>
+      <a class="icard" href="blog/home-loan-basics.html"><span class="cat">Finance</span><h3>Home Loans in India: The Basics Every First-Time Buyer Should Know</h3><p>Eligibility, EMI, fixed vs floating, and the documents banks ask for — the home loan, explained simply.</p><span class="more">Read article &rarr;</span></a>
+      <a class="icard" href="blog/property-registration-delhi.html"><span class="cat">Legal Guide</span><h3>Property Registration in Gurgaon: Documents You Will Need</h3><p>The sale deed, stamp duty, and the registration visit — what the process actually involves, in plain language.</p><span class="more">Read article &rarr;</span></a>
+</div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <h2>Get in touch</h2>
+    <p class="sub">Tell us what you are looking for and we will build your shortlist.</p>
+    <div class="contact-grid">
+      <form onsubmit="return sendEnquiry(event)">
+        <label for="fname">Your name</label>
+        <input id="fname" type="text" required placeholder="Full name">
+        <label for="fphone">Phone number</label>
+        <input id="fphone" type="tel" required placeholder="+91">
+        <label>Interested in</label>
+        <div class="ipills">
+          <button type="button" class="ipill on" data-v="Buying a home" onclick="setInt(this)">Buying a home</button>
+          <button type="button" class="ipill" data-v="Selling a property" onclick="setInt(this)">Selling a property</button>
+          <button type="button" class="ipill" data-v="Renting a home" onclick="setInt(this)">Renting a home</button>
+        </div>
+        <label for="fmsg">Message</label>
+        <textarea id="fmsg" rows="4" placeholder="Area, budget, bedrooms&hellip;"></textarea>
+        <button class="btn" type="submit">Send enquiry on WhatsApp</button>
+      </form>
+      <div class="cinfo">
+        <h3>Visit or reach us</h3>
+        <p><b>Office:</b> Darbaripur Rd, Gurugram, 122101</p>
+        <p><b>Phone:</b> +91 98734 08373</p>
+</div>
+    </div>
+  </div>
+</section>
+
+<footer><b>Shree Vishwe Associates</b> &middot; Gurgaon &middot; +91 98734 08373</footer>
+
+<a class="fab" href="https://wa.me/919873408373?text=Hello%20Shree%20Vishwe%20Associates%2C%20I%20am%20looking%20for%20a%20property.%20Please%20help%20me%20with%20options." target="_blank" rel="noopener" aria-label="Chat on WhatsApp"></a>
+
 <script>
-document.getElementById('enquiryForm').addEventListener('submit', function(e) {
-  e.preventDefault();
-  var name = document.getElementById('fName').value.trim();
-  var ph = document.getElementById('fPhone').value.trim();
-  var msg = document.getElementById('fMsg').value.trim();
-  var text = 'Hello Shree Vishwe Associates, my name is ' + name + '. ' + msg + ' My phone: ' + ph + '.';
-  window.open('https://wa.me/919873408373?text=' + encodeURIComponent(text), '_blank');
-});
+var mode='sale', interest='Buying a home';
+function setMode(m){mode=m;document.querySelectorAll('.tog').forEach(function(b){b.classList.toggle('on',b.dataset.mode===m)});applyFilter();}
+function applyFilter(){var q=document.getElementById('q').value.toLowerCase().trim(),n=0;document.querySelectorAll('.lcard').forEach(function(c){var ok=c.dataset.type===mode&&(!q||c.dataset.area.toLowerCase().indexOf(q)>-1);c.style.display=ok?'':'none';if(ok)n++;});document.getElementById('nores').style.display=n?'none':'block';}
+function goSearch(){applyFilter();document.getElementById('listings').scrollIntoView({behavior:'smooth'});}
+function setInt(b){interest=b.dataset.v;document.querySelectorAll('.ipill').forEach(function(p){p.classList.toggle('on',p===b)});}
+function sendEnquiry(e){e.preventDefault();var t='Hello Shree Vishwe Associates, I am '+document.getElementById('fname').value+' ('+document.getElementById('fphone').value+'). I am interested in '+interest+'. '+document.getElementById('fmsg').value;window.open('https://wa.me/919873408373?text='+encodeURIComponent(t),'_blank');return false;}
 </script>
 </body>
 </html>
