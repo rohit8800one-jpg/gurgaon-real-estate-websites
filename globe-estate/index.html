@@ -1,235 +1,174 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Globe Estate — Real Estate Agent in Gurgaon | Gurgaon</title>
-<meta name="description" content="Globe Estate — real estate agent in Gurgaon, Gurgaon. Buy, sell and rent property with local guidance.">
-<style>
-/* --- logo + header icons --- */
-.rlg-badge{display:inline-flex;align-items:center;justify-content:center;width:38px;height:38px;border-radius:10px;color:#fff;font-weight:800;font-size:15px;flex:0 0 auto}
-.brand{display:inline-flex;align-items:center;gap:10px;text-decoration:none;color:inherit}
-.rlg-word{display:flex;flex-direction:column;line-height:1.15}
-.rlg-name{font-weight:800;font-size:17px}
-.rlg-sub{font-size:12px;color:#6b7280}
-.hdr-icons{display:inline-flex;gap:8px;margin-left:auto}
-.hdr-ic{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:50%;color:#fff;text-decoration:none;flex:0 0 auto}
-.hdr-ic svg{width:15px;height:15px;display:block}
-.hdr-call{background:#1d4ed8}
-.hdr-wa{background:#25D366}
-header{display:flex;align-items:center;gap:10px;padding:12px 16px;border-bottom:1px solid #e5e7eb}
-.brand{min-width:0}
-.rlg-word{min-width:0}
-.rlg-name{overflow-wrap:break-word}
-a{color:#1d4ed8}
-.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
-nav.mainnav{border-bottom:1px solid #e5e7eb}
-nav.mainnav .wrap{display:flex;gap:4px;overflow-x:auto;padding:0 20px}
-nav.mainnav a{padding:10px 12px;font-size:14px;font-weight:600;color:#374151;text-decoration:none;white-space:nowrap}
-nav.mainnav a:hover{color:#1d4ed8}
-*{box-sizing:border-box;margin:0;padding:0}
-html,body{overflow-x:clip}
-body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:#1f2937;line-height:1.6;background:#fff}
-.hero{background:linear-gradient(135deg,#1d4ed8,#1e3a8a);color:#fff;padding:56px 0 52px}
-.hero h1{font-size:clamp(28px,6vw,44px);line-height:1.15;margin-bottom:10px;overflow-wrap:break-word}
-.hero .area-line{font-size:17px;opacity:.92;margin-bottom:14px}
-.hero p.intro{max-width:640px;font-size:16px;opacity:.95}
-.btn{display:inline-block;margin-top:22px;padding:11px 22px;border:1.5px solid #fff;border-radius:999px;color:#fff;text-decoration:none;font-weight:700;font-size:15px}
-.btn:hover{background:rgba(255,255,255,.14)}
-section.blk{padding:48px 0}
-section.blk.alt{background:#f9fafb}
-.eyebrow{font-size:12px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:#1d4ed8;margin-bottom:6px}
-h2{font-size:clamp(22px,4vw,30px);line-height:1.25;color:#111827;margin-bottom:12px;overflow-wrap:break-word}
-.lede{max-width:720px;color:#4b5563;font-size:16px}
-.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:24px}
-.card{border:1px solid #e5e7eb;border-radius:14px;padding:22px;background:#fff}
-.card .tag{display:inline-block;font-size:11px;font-weight:800;letter-spacing:.08em;color:#1d4ed8;background:#eef2ff;border-radius:999px;padding:4px 10px;margin-bottom:10px}
-.card h3{font-size:18px;margin-bottom:8px;color:#111827}
-.card p{font-size:15px;color:#4b5563}
-.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
-.chip{border:1px solid #d1d5db;border-radius:999px;padding:8px 16px;font-size:14px;font-weight:600;color:#374151;background:#fff}
-.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:24px}
-.step{border-top:3px solid #1d4ed8;padding-top:14px}
-.step .n{font-size:13px;font-weight:800;color:#1d4ed8}
-.step h3{font-size:16px;margin:4px 0 6px;color:#111827}
-.step p{font-size:14px;color:#4b5563}
-.contact-grid{display:grid;grid-template-columns:1fr 1.1fr;gap:28px;margin-top:8px}
-.contact-info p{margin-bottom:10px;color:#4b5563;font-size:15px}
-.contact-info strong{color:#111827}
-form.enq{border:1px solid #e5e7eb;border-radius:14px;padding:22px;background:#fff}
-form.enq label{display:block;font-size:13px;font-weight:700;color:#374151;margin-bottom:4px}
-form.enq input,form.enq textarea{width:100%;border:1px solid #d1d5db;border-radius:9px;padding:10px 12px;font-size:15px;font-family:inherit;margin-bottom:14px}
-form.enq input:focus,form.enq textarea:focus{outline:2px solid #1d4ed8;outline-offset:1px;border-color:#1d4ed8}
-form.enq button{width:100%;padding:12px;border:0;border-radius:9px;background:#1d4ed8;color:#fff;font-size:16px;font-weight:700;cursor:pointer}
-form.enq button:hover{background:#1e3a8a}
-.note{font-size:13px;color:#6b7280;margin-top:10px}
-footer{background:#111827;color:#9ca3af;padding:28px 0;font-size:14px}
-footer .fname{color:#fff;font-weight:700}
-footer p{margin-bottom:6px}
-@media(max-width:760px){
-.grid3{grid-template-columns:1fr}
-.steps{grid-template-columns:1fr 1fr}
-.contact-grid{grid-template-columns:1fr}
-section.blk{padding:36px 0}
-.hero{padding:44px 0 40px}
-}
-@media(max-width:520px){
-.steps{grid-template-columns:1fr}
-.rlg-name{font-size:15px}
-}
-
-.blog-sec{padding:56px 0}
-.blog-eyebrow{font-size:12px;letter-spacing:.14em;text-transform:uppercase;opacity:.6;font-weight:700}
-.blog-sec h2{font-size:30px;margin:8px 0 6px}
-.blog-sub{opacity:.75;margin:0 0 22px;max-width:640px}
-.blog-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-@media(max-width:760px){.blog-grid{grid-template-columns:1fr}}
-.blog-card{display:block;border:1px solid var(--line,#e5e7eb);border-radius:14px;overflow:hidden;text-decoration:none;color:inherit;background:var(--card,#fff)}
-.blog-thumb{position:relative;height:132px;overflow:hidden;background:linear-gradient(135deg,#1d4ed8 0%,#14389b 100%)}
-.blog-thumb img{width:100%;height:100%;object-fit:cover;display:block}
-.blog-chip{position:absolute;left:12px;bottom:12px;display:inline-block;background:rgba(255,255,255,.94);color:#111827;font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:5px 9px;border-radius:999px}
-.blog-body{padding:16px 16px 18px}
-.blog-body h3{font-size:17px;line-height:1.35;margin:0 0 8px}
-.blog-body p{font-size:14px;line-height:1.55;opacity:.78;margin:0 0 12px}
-.blog-meta{font-size:12px;opacity:.6}
-.blog-more{font-size:13px;font-weight:700;color:#1d4ed8}
-
-.news-block{margin-top:30px;border-top:1px solid var(--line,#e5e7eb);padding-top:22px}
-.news-head{font-size:15px;font-weight:800;margin:0 0 4px}
-.news-head span{font-weight:600;opacity:.55}
-.news-row{display:block;text-decoration:none;color:inherit;padding:12px 2px;border-bottom:1px solid var(--line,#e5e7eb)}
-.news-row:last-of-type{border-bottom:0}
-.news-title{display:block;font-size:15px;line-height:1.45;font-weight:600}
-.news-meta{display:block;font-size:12px;opacity:.6;margin-top:3px}
-.news-note{font-size:12px;opacity:.55;margin:10px 0 0}
-
-.card-link{display:block;text-decoration:none!important;color:inherit!important}
-.card-more{display:block;margin-top:10px;font-size:13px;font-weight:700;color:#1d4ed8}
-/* --- hero dark premium (variant A) --- */
-.hero.hero-a{position:relative;overflow:hidden;padding:64px 20px 132px;
- background:radial-gradient(560px 300px at 88% -10%,rgba(255,255,255,.20),transparent 60%),
- linear-gradient(160deg,#0d2361 0%,#1d4ed8 58%,#1d4ed8 100%);color:#fff}
-.hero.hero-a .hero-sky{position:absolute;left:0;right:0;bottom:0;width:100%;height:96px}
-.hero.hero-a .hero-in{position:relative;max-width:680px;margin:0 auto;text-align:left}
-.hero.hero-a .hero-pill{display:inline-block;font-size:12px;font-weight:800;letter-spacing:.12em;
- text-transform:uppercase;color:#fff;background:rgba(255,255,255,.14);
- border:1px solid rgba(255,255,255,.35);padding:8px 14px;border-radius:999px;margin:0 0 18px}
-.hero.hero-a h1{color:#fff;font-size:clamp(32px,8.5vw,46px);line-height:1.08;margin:0 0 14px}
-.hero.hero-a .hero-lede{color:rgba(255,255,255,.88);font-size:17px;line-height:1.55;margin:0 0 22px;max-width:56ch}
-.hero.hero-a .hero-chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 22px}
-.hero.hero-a .hero-chips a{color:#fff;text-decoration:none;font-size:13.5px;font-weight:700;
- background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.35);
- padding:9px 14px;border-radius:999px}
-.hero.hero-a .hero-cta{display:inline-block;background:#fff;color:#1d4ed8;font-weight:800;
- font-size:15px;text-decoration:none;padding:13px 22px;border-radius:12px}
-@media(max-width:480px){.hero.hero-a{padding:48px 18px 118px}}
-/* --- named logo image --- */
-.rlg-logo-img{height:44px;width:auto;max-width:240px;object-fit:contain;display:block}
-@media(max-width:480px){.rlg-logo-img{height:38px;max-width:200px}}</style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Globe Estate — Homes in Gurgaon</title>
+<meta name="description" content="Globe Estate, Gurgaon. Gurgaon homes — bungalows, floors and apartments.">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header><a class="brand" href="#top"><img class="rlg-logo-img" src="data:image/webp;base64,UklGRmQVAABXRUJQVlA4IFgVAABQUwCdASpAAWoAPlEkj0UjoiETix1sOAUEsjd+Pj2ADMi1DgHm99683ex/5/yK9SHUflK8w/9r++/kl8Dv+T7B/0B/0fcA/Wf9dfW9/YD3Mf2X/bfkB8AP2J/Yr3Uf93+13uP/tnqAf1L+8f+jsJf3b9gv9tfTZ/bj4VP7X/u/22+BH9nevm4DP+ufjJ4F/3D9M/1A/3nrn+I/KP2P+s/sb/bP+fz+Oi/9d6HfyX63fZv7n+zv97/dL4f/rv5gf1X0z+Ff9Z6gX41/If7p/Xv288oDuB9O/zPoBeqH0H/Lf3D93/8H6F36v+S3uN9ev7x+Wn0Afyf+e/571w/1/hF+U+wF/NP6v/wv8d+X30wfy//m/yn5Ae1z83/vv/a/wfwGfy/+m/7b++/5X/3/5v///Vp7CP3M9kr9ov/+y4rgzPiFmekbhmfEKdJmuT3U1JM9I3DM+IWZtZLXQUswgOwbnKHlFEiLioKj8PG+ncGWJK27oZ6HGo/5lCcxr7EJ9WYkZf5Jf8QJo2/BdjEI4oHJ5LkmIuZnpXtbjOOaGqM9b3nuJfS4o17/W44VBbjOmfYLCt1L5JkFe+717NVf1LsxT8ammRLVTEaPI4blrMG4DtPVXJBWvCWh9jnaBMAORrpI4WdasNDSQmO/KXWB4zYEUu0ImawJC0xEnJFqbUGHJ9sZdUEoNsUtIyF8bNEWeOU2AsmnbLRYN45JOHvS5FpuasEbErTOsyOL6G643LdMvG8930jN2cq6zibhvhK2c3YEacKtlq9QZXr46+dg141gNBWtGzhg5/u8cq8W+plVgCTsss6YaGGhsp/hQKAWMo1xRCalURiWAYAn/Yt/RuRzQjZqX4PM26SofkKtCNI50lZ5vDwNsuGZ8Qsz0jcMz4hZmcAA/u0GAAAAC+Wvv4I+aYdb62Edmanr609KzI7t5IXnu1wWSPN3YR1AD/LD4zFM7CzkVfzv+M7rni/V2yXIvnwwHmsr8tTcRBfxZoPWjnvB2q1XQDs2mFIoAamgkRsB9uX6nl2pwADZuv7tnhbxMzRqqr526/b3GQqkKy04of+2w34YgeCL6S0rfPXy5OVAGTNPlQx2zb6iynlN1QhM/M7dw6IKsyixHSqR+BrnMMsyg26n3LIR3yearA3y6MXY/JePVzzrBYJ6++8uk0c7liqd1twl7X8LKf4nwTHLqEPlHc/gqSM4w43gOK6vRray8eRTdEzb7+QEhaKAL8zf9BFdaTZA6DY94Hn6kcUOGcnqDoua593uVMMpw6ijUULNWj0NkCfdDPXxcZ+SpZSDKtjuNwbzrW3voNfH4zoWn2lzipYC31ph/JDDYSKGcZfNB3MEsd5ENV003QAjbjE2pR1q4K5XV9ksagMHNi8R5g+dqQwhs1kWVsBMq4v9PJUep/fZfbncYrOoNKpnb1RVGh+er4zECuq+DrNwRb0WVVXJFZvpmUzK8vUUqHBXzHsIBsDQOcOI8DIHholeTD4MHgY4cL3qr4kQ2NkBTObwh4zJ/meCrep95ZWsoFC6daKGI8qD1D0R+EEPNFP/2Rw89BEbMnwE4jAKdYo/zk0JGdqzOETgN/vy0VxFTQ8vq/BA0W2XAcMZ4HgOG+8LwvxURRUFHzdDaxspDKRbmvE24xqTd+nEb77+dKQlqA9hNyl8j0pXW4+MTnMjwMNifg9Spivaf83CWKGtTag9hiFxLU88o45vV+jXR6dMpeQv58eUb8RUj6/FFri82Py2Q7vKha7dryPvC0QK8tDN6n22I6AX+FcFr+1PZ2JFu2qqr6lGTNAvaEnShCtXIYSv7qttSocObo+ATwLDXmWEqMbGIXPcuUdhc2dMxUKC9uydUoDVs3z9GOlmoxqP+pIpEz8suMB8msyzG5lQJGY6WXrf0gHJd0gyZLLs8Ol5fy4sXHd4+vku8mbeEEbAtI+z9bCDakMC9Vw+6adxYeaqrbPd45wcjtWeysO1k8XfSyIszvAqH4koeTiY88j7xDUVqP2NRJ55P510ud7xiy4GKe9JPw9VYdkhFQMAaJzCBMQwFEDWE44olkGIJGYw7K8kqIzQ77YnoGOXsdfJDmttW23++kZMhPrffOtDIGIVNL/y1FDhE1ekj82pViUp5pBWwXKhF9NzOELN6/9P27CpqrB+AXC2OuP+OMs7wgU4Q7BHDN5GS3L1rz8t4WK7TNO2Pj5H8hugNxm+AiveQInhxuCnarHtLzD05OfG4wPkjdA4Vnwjnp8okZ1nYiwIbq1b2+1W5e00v+0e76uJ/iavxShHjSKXeNYPdwYdAS/bnSIA+ykOL924aarfUU8XzC9u6bKp+e9OKDn6N0xZva46sGNHhHuVozR4Vk0fAljNBdTuGrf7XrstkECkv842txv0+FPlj9HsVNNei+C83yathmlw7kWhPxBqOsmY9C1NbNpv1SWsP3KbC3WIKaDtFODgIftD4LtqpwxOfoyRjID0qeoRSJKPKbrH/88+Afd1YIlVEdolgTA/+0eL4elFtYDJgKdBgVqT6QuwFu+EQYzxpPCkXO+whAfvRqXWPMkZhiE182M6y46tjBkEmgu96Vk33gg2ObDIVVP2zOt5oVe+Nv/p15i+i7HnXBTukhGq4Y4JKr4cGAHMJAVDL/wSweGbf35/fLuhsLUnrkfoYa8llus829XnIsJPI8OX0CbTpFQguW2+6ESL3XlrFUZneNcAqx38s6PEZ+K35ZOb14Bv04R246pTgJIlXS+NyHBpqXJ3lrNFNTwWfGG6QvfuudvyAzYHL6l/2G8OJkTHlYWyXidi5QLC9BracSSz2hdgcBy2ZZAU8NSWxv/IBPdbhYhzjnIf4sqAmPS5YJk7dAU2sGUszxxBnApRND/JjFproWkYZ/9EuuLg7zl7oW6JKOpvImGdh3Kc4hnfLhB6aAPR66I8NDAz70FCLrmshLfp2rrcO2vAeqIO2zXjDMAAVyNwN7aUeXVcNmAIMkkQu5eVWLI/vMKtpf9qWEJhg3UncXSsIySVxnqV5fm6/COSA4qQRrNqE46whVngMaTUzZt6fpNZQTodv040vq+Ho550Af8FsFcNPTVKd89EIjBfQ6Kj28Tmp7llC7jxUKD+O8+vh/x9JRrsQAwWm5TlOI6D4aItrETbIHMevJylveEWFpn8oFtCJhYhMktzp/xNE2K7/IQ/GwFdWILhXD4RN1YCOCmtW0prFihV+hnz0JFvn6XJScJUVO++EPkaa/FIdOd5HjRB9WnoOK7334wHvtHqD4zYG6DaSwbcNIRNpLK3sxWfbl1eoIpYzNs+sxTNn+Gqx+EzIGoiyx9TuSS1Mu0qA0IgwmILKrISrEiIpOzWnnCFRFt5Z18JXVWkC7WfSRjeSGzwnrM3uyVeUxRNCMu+CtoPwEGbmyylcOQvAbpNsIsr1am4ULdIDScQpXSe3I4pG4tTc4VY7oYSAcVULvBO4FX29jrp1iXqwyM+Y1HAJSc/mDIClkvjPDYe0VuO1iCjd45iqrL1LjNneqdKnnXr3+wuAUCBRtVzs0UUi5mCdlGKP+XW9dHwXf8RF7dSin7ObUJrcf9owmKNNi+fecD/bP/HapcE1+AhmigN1t152yp6DP6Wz4FdbefnaC4tv+bdfnyEX9BR8r+x3hopq1yRzqtfyN+qUMkUXDGcSm23/s91FPaRwTCY3bCjI/mW50FPlspkbWBqda+5NxYBfDxDdEFcj6l8PCpqBBuFfT86jwTKDiCAPhkP5mRMhcd+TEda/c+8JxzIkt0lrMvqK2+emvwnRSnH4ZcdOLbxaZ4kQg42S8K5uT5XItIaVPEDLz5Mf67hrznlASbF0YZ1BQFwNPNExPU60ChFUSeJ9jw/mjFoC1hMg++D1ir10mC8kLuyVgZL5sA8NJF79ARXbXGi1Xaz97n6cUJdqqu5izRWFnnmQ+FoF5tONj/0GQYvzS8PM/pdtwLXywoocBf8ky6KYhyQ1px9POYZ4qaFV+YV/mlXsZBy2gB5PsN2o2iGggeG9/gU4PRW+ynwhwk8cnjHzrvR/G/Q4ZqsL7p0o0ZnveyshN/ea4qhM3ryKs4eet/FUYTL02MoJ7V6wrGLhh95FP7g31EiyUQRMs0voIdjkoK73uAOCnS/z2pD2xNLDjAGVIXI1uH8rYs1kAg+cRBnruzc2HoU5rX4UZgAcCP6r3cWqZlw56fhw7HKxEB2pxl0kw3SbCpWsv1i5Sf2R4IAfXFgFyk1plUkMnJT6AlYa74MmBm/qwyieYKGj3xEgyXwyU9TOcJyTk8agldizQcgwLzn3AK467SouQlwxaz6RLyO5b09lLWCjkHvGhdLHApXl3/pi7Rdjluu/j0A5Tz3Du/az5gpw0gz8lJRNr9+3xZBHDvFcmm52yKnZDprrJHQ0kCITc9+Cp0Cd1fdyLkjAxRhIKD7tZXXna6dY61EWJ9Hx4KQ+/a8h0/BptzMegaksFv1+7iBTxdIeFg97Rrgh3WF04wG5k8fPRErme3ymH6rxbEoIYM8Z2qS1PL7rYfd2UDWwdy1hvzoO9sWer4yyKBDTb1EKIGGjIi7cujfKY3qbij8vfq/WEmvk1ZWQg8vpxndEZ+qtjta/kiuH8fZEQb41abDD/9TyIdV1j97PKeafXM5zbGklSJmwbb4eIDmVO3H4wpO+TWP16RhqnKNUiBg5J8VdTwoRV/0W/JIOIK4nfFpDwZlR5KLHMxDFOIC2fuDLS/tIAEYIFd+um6733xug/R2cYXlnDrXfaR9Tze6ttTJQVNvLNVJ8kWq5s9JJOJ9E7e2Uo9Guf7edQ7SyHH9izQxTGuBSt+eu8+XDMncnstC6T60Hmaznq8PooWTRdAzwnT1AaJY2wnvjipuvkmwAZUIyMfH2hXmK+J0hhndwbZd06EwPnjaDPvY7FORcdePgnE3pkrduhq6WoT1sHRV60s3dnsVopsWFvLkET63sy8afuejNUbbq9IpYlKVeINHn6Pzvb/nLZJQA4flYSXhY4izWKd4YNtqjcOlUVvtdhS0Z/BwuMXG9GEWXmYsErdpMNvIjlvAtQUTacBSP9lo2HXOHhDnxciWlk9gDCAFKBDyQcRq7U+WhvOVZJIrcoVmAGoSIbPJ8PCe6luPavwYv/bMJtnQZXcDvPQ3UQcgMc2h0GS/cnLuADur42eSkbvpLgftm+NA53UOZMQvqGfMOu/7N5jGi94aHtFS1/2a+OFnbr8nYZ+ONbGcxADiXpdldEjKpHN7AIjOtJ4y8zlcmo7zKQnx+9KRQi58TimpNHiKRyaY8o550+hnGM2oJrvu0LhJeNTcD5fI7PSO8ubrwq8QE4amQV3NjoJEP/Fd/A9fjaxiAa/mkClXDqA2GKxAF3TdmZkWjnSL0Wg72cEWOmHixRdUczXvkHdX+3fZcDNaV1LURZSV4yTAvnJmJnOgPh01cwFPN1L9sxBJsevs5nkzA2EFz/3PacEKvrJKU55lPBY7gHEWRKnuswB1WXayogOUcI5fqzOzfonxBy77fWepn+bzwf4qiA0q8CJGobuW9KpidHYc24TiXbrFs1X7CxA/Nlq7OKXqs2ZKhjn8JMshcubKyZqzZ2aXzbEnRaFTgrisYh1FuqXeA4hfTgCjd4seXen+MbzuN+fjUnM64cF0TV89/6a2LltR//GH2P/EJWOjnRIM/ns0SE0bkWBjUADVgvQgxppshsR/hCG608IYLoUUznZ8zxdNzZ5pO+T3tvSXkV0smr3f5X0gQUXWQ3vL+NU+KwSzJ6nwg+t2F0je4ofcAopWtgHB5EtwwRpEYCdXN+jTuZDUQRucFjooUFtBX4Lly6rshdKZmFfrF/y0VfBP8N5b0jXer4iZcJTB17LV5izwAph8z6qyBd1hhtbS5ljYEyIuXPcz0owbzclOXRn9BWXrAwkQJ7yaNeudbe0msBLzqv2u/H+bcO8WMWAHsMhF8iIwlFr+3uRkzsjOTK4tIW3PyistOZ0dmK6rQWeDzDjQ8KD9t7wVyrEAy1lOYz7ZBxljCtLO0c8kF1ewoYP5oKLIXXEao7Mtx6NbidNRXiRekRKzWqq4XNMWePjJccr4Ae7eckcDh+ayAABGfLfwduqUu+wAsf/Ju9B1uBY+sGXyF1R9mxDjM/vLckeHzVE2aPTAqk+/SdtG0D2skXP+m+6P9whLDR94z8+tsc8kHVe1mWWPe6yhpIRANN/z+uXYTxkuYWw2ZEunfEl3Jgx1vD1xUjRY5xCG3JkuSktIRaw0R8nv/cUA0pM8Dvt5ZkOlDqR12WtIofl3TY+rtGw2GarMtK71orRPDXTKnWftKPSt7dn1RG9H1C4C6n+ePH4H+esWNdqRDBp/01Pyi7uvkbv/4JYDb+bTqxFu3jxOcoFJdO9Vfq01p66iWhGcGQGbQajPOYrZb9SlswhfZ302pqnQvk0z9lG/Ho+bctIdMFAFNUQ55NhHHFNTkrSN6zoMY0qiY91Tr4/2WKDnpROHq/ZO6UiJbMS9RPyml0VFHd5ThyW2/d/XIcehkfOfP2kdJxbIT32Kp+Sdo6AXW8u586z60w6PhqJsVqwxsL5pH7oWb+d/zr9KfyHCWe92oh+dm6iR5j4GhHKeqiVyr+R7tKPCkwCxtCaGIU2HiOuRfhYmr6xxbVm4P7aBKEEn0wmfuuDFT0fJpIEax7p5Z7oKsTOBPSvdCji2cb+pRaY/wGIpUD1sk+d9nmbCje6XMnjnRHA83L17qdiq9vtoq8j2ZkXJNGfE9xILvHfle/0KjC+/BhDR3HstqW16dSO9xPYs4dCfgIRZZCrSTjl0u7YfCcexZhS7n0YhGExEw4t8QAnv0GOCsLH/9UDc6VCqb9EWwjNfAMEq+p6e/4fek3jL7jbdLsU+CWVaIqte/W5OHkaCVxowHmVFFtSag6l5g8Cy4DlE3ZxE2id+Vq3MPYpvYiLWBuUD8B6i6b4YmuLkxreIkv7s/tBwp0dpCa1z+TGNY5eq8zAtLOgAUi7oPckgE4qgHKoDf2Ap2pkHWbNBkROfQAA826RApcItIAlorpF+wUxiQJp23BoDmLWT8fhwzJscBiUaodoNcCGf0+yvK7zcP3TS15+uO9GMNSoObyMq5bgRUdWinunx087WdYwVB05mF5TqtT65Xi7+HBZJ1gj+iSQd1EAC/XRSms1D1IWIK0So0MTid/0rjxkZXvAWUj8ZjsHkoRK+9q8jbnfoF5ldSV3qWT6ymb6bmPMDn7MlSL6B0j05bSqDeNMvXmqqIr9esRdjAgk7P4glMv8t7Ilv3rdftoh+8AC3AAAAAAAAAAAA" alt="Globe Estate logo"></a><span class="hdr-icons"><a class="hdr-ic hdr-call" href="tel:+919810787781" aria-label="Call"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.02-.24 11.4 11.4 0 0 0 3.57.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1 11.4 11.4 0 0 0 .57 3.57 1 1 0 0 1-.25 1.02z"/></svg></a><a class="hdr-ic hdr-wa" href="https://wa.me/919810787781" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg></a></span></header>
-<nav class="mainnav"><div class="wrap"><a href="#top">Home</a><a href="#about">About</a><a href="#services">Services</a><a href="#contact">Contact</a></div><a href="#insights">Insights</a></nav>
-<main id="top">
-<section class="hero hero-a"><svg class="hero-sky" viewBox="0 0 1200 120" preserveAspectRatio="none" aria-hidden="true" fill="#ffffff" opacity="0.10"><rect x="0" y="73" width="54" height="47"/><rect x="64" y="83" width="37" height="37"/><rect x="118" y="80" width="68" height="40"/><rect x="195" y="85" width="71" height="35"/><rect x="284" y="65" width="66" height="55"/><rect x="354" y="37" width="39" height="83"/><rect x="403" y="62" width="38" height="58"/><rect x="446" y="38" width="69" height="82"/><rect x="519" y="77" width="70" height="43"/><rect x="596" y="85" width="71" height="35"/><rect x="680" y="42" width="71" height="78"/><rect x="755" y="87" width="48" height="33"/><rect x="815" y="55" width="42" height="65"/><rect x="867" y="77" width="43" height="43"/><rect x="923" y="69" width="53" height="51"/><rect x="981" y="68" width="71" height="52"/><rect x="1061" y="84" width="40" height="36"/><rect x="1114" y="66" width="37" height="54"/><rect x="1162" y="38" width="68" height="82"/></svg><div class="hero-in"><h1>Globe Estate</h1><p class="hero-lede">Gurgaon</p><div class="hero-chips"><a href="#services">Buy a Property</a><a href="#services">Sell Your Property</a><a href="#services">Rent &amp; Lease</a></div><a class="hero-cta" href="#contact">Send an enquiry &rarr;</a></div></section>
 
-<section class="blk" id="about"><div class="wrap">
-<p class="eyebrow">About</p>
-<h2>About Globe Estate</h2>
-<p class="lede">Globe Estate is a real estate agent based in Gurgaon, Gurgaon. The team works with buyers, sellers and tenants on homes, plots and commercial property in the area — from shortlisting options and arranging visits to paperwork and closing support. Share your requirement and the team will respond with options that fit your budget and location.</p>
-</div></section>
+<header>
+  <div class="head-in">
+    <a class="brand" href="#top"><span class="site-logo" role="img" aria-label="Globe Estate logo"></span></a>
+    <nav>
+      <a href="#top">Home</a>
+      <a href="#listings">Listings</a>
+      <a href="#areas">Areas</a>
+      <a href="#insights">Insights</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <span class="hdr-icons">
+      <a class="hdr-ic hdr-call" href="tel:+919810787781" aria-label="Phone"></a>
+      <a class="hdr-ic hdr-wa" href="https://wa.me/919810787781?text=Hello%20Globe%20Estate%2C%20I%20am%20looking%20for%20a%20property.%20Please%20help%20me%20with%20options." target="_blank" rel="noopener" aria-label="WhatsApp"></a>
+    </span>
+  </div>
+</header>
 
-<section class="blk alt" id="services"><div class="wrap">
-<p class="eyebrow">Services</p>
-<h2>What we help with</h2>
-<div class="grid3">
-<a class="card-link" href="buy.html"><div class="card"><span class="tag">BUY</span><h3>Buy a Property</h3><p>Flats, builder floors, houses and plots in Gurgaon — shortlisted to your budget and location, with site visits and paperwork support.</p><span class="card-more">Learn more &rarr;</span></div></a>
-<a class="card-link" href="sell.html"><div class="card"><span class="tag">SELL</span><h3>Sell Your Property</h3><p>Present your property to genuine buyers, manage enquiries and visits, and support negotiation and documentation till the sale closes.</p><span class="card-more">Learn more &rarr;</span></div></a>
-<a class="card-link" href="rent.html"><div class="card"><span class="tag">RENT</span><h3>Rent &amp; Lease</h3><p>Rental homes and commercial spaces in Gurgaon for tenants and owners — shortlisting, visits and agreement support.</p><span class="card-more">Learn more &rarr;</span></div></a>
+<section class="hero" id="top" style="padding:0">
+  <img class="hero-bg" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Gurgaon_skyline.jpg/1280px-Gurgaon_skyline.jpg" alt="Gurgaon skyline" onerror="this.remove()">
+  <div class="hero-shade"></div>
+  <div class="hero-in">
+    <span class="pill">Gurgaon</span>
+    <h1>Find your home in Gurgaon</h1>
+    <p class="lede">Bungalows, floors and apartments in Gurgaon&rsquo;s best neighbourhoods &mdash; handpicked, visited and verified before we show them to you.</p>
+    <div class="search">
+      <div class="togs">
+        <button type="button" class="tog on" data-mode="sale" onclick="setMode('sale')">Buy</button>
+        <button type="button" class="tog" data-mode="rent" onclick="setMode('rent')">Rent</button>
+      </div>
+      <div class="srow">
+        <input id="q" type="text" placeholder="Search an area &mdash; Gurgaon&hellip;" oninput="applyFilter()">
+        <button type="button" class="btn" onclick="goSearch()">Search</button>
+      </div>
+    </div>
+  </div>
+</section>
 
+<div class="trust">
+  <div class="trust-in">
+    <span><b>Gurgaon</b> specialist</span>
+    <span><b>1 area</b> served</span>
 </div>
-</div></section>
-
-<section class="blk"><div class="wrap">
-<p class="eyebrow">Areas served</p>
-<h2>Where we work</h2>
-<p class="lede">We primarily serve the following areas in and around Gurgaon.</p>
-<div class="chips"><span class="chip">Gurgaon</span></div>
-</div></section>
-
-<section class="blk alt"><div class="wrap">
-<p class="eyebrow">How it works</p>
-<h2>Simple, step by step</h2>
-<div class="steps">
-<div class="step"><span class="n">STEP 1</span><h3>Share your requirement</h3><p>Tell us your budget, preferred location and what you are looking for.</p></div>
-<div class="step"><span class="n">STEP 2</span><h3>Get shortlisted options</h3><p>We share options that genuinely fit — not everything available.</p></div>
-<div class="step"><span class="n">STEP 3</span><h3>Visit and decide</h3><p>Visit the shortlisted properties in person and compare them.</p></div>
-<div class="step"><span class="n">STEP 4</span><h3>Close with support</h3><p>Paperwork and closing support till the deal is complete.</p></div>
 </div>
-</div></section>
 
+<div class="bsr"><a href="buy.html">Buy a Property</a><a href="sell.html">Sell Your Property</a><a href="rent.html">Rent &amp; Lease</a></div>
 
-<section class="blog-sec" id="insights"><div class="wrap">
-<div class="blog-eyebrow">Insights &amp; News</div>
-<h2>Insights &amp; News</h2>
-<p class="blog-sub">Practical guides and market updates from Globe Estate — written for buyers and sellers in Gurgaon.</p>
-<div class="blog-grid">
-<a class="blog-card" href="blog/buying-first-home-area.html">
-<div class="blog-thumb"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Mid-century_modern_house_in_Palm_Springs.jpg/1280px-Mid-century_modern_house_in_Palm_Springs.jpg" alt="A modern house exterior" loading="lazy" onerror="this.remove()"><span class="blog-chip">Buying Guide</span></div>
-<div class="blog-body"><h3>Buying Your First Home in Gurgaon: A Simple Guide</h3>
-<p>A first home is a big decision. Here is a calm, step-by-step way to approach it — from budget to site visit to paperwork.</p>
-<div class="blog-meta">5 Dec 2026 &middot; 5 min read</div>
-<div class="blog-more">Read article &rarr;</div></div></a><a class="blog-card" href="blog/selling-property-checklist.html">
-<div class="blog-thumb"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/This_house_is_sold%21.jpg/1280px-This_house_is_sold%21.jpg" alt="A house with a sold sign in front" loading="lazy" onerror="this.remove()"><span class="blog-chip">Selling Guide</span></div>
-<div class="blog-body"><h3>Selling a Property in Gurgaon? A Practical Checklist</h3>
-<p>Selling well is mostly preparation: the right price, clean papers, and a home that shows well. Here is the checklist.</p>
-<div class="blog-meta">2 Dec 2026 &middot; 5 min read</div>
-<div class="blog-more">Read article &rarr;</div></div></a><a class="blog-card" href="blog/renting-vs-buying-delhi-ncr.html">
-<div class="blog-thumb"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Abay_130_residential_complex_facade_at_Abay_Avenue_130k3_in_Almaty.jpg/1280px-Abay_130_residential_complex_facade_at_Abay_Avenue_130k3_in_Almaty.jpg" alt="A modern residential apartment complex" loading="lazy" onerror="this.remove()"><span class="blog-chip">Buying Guide</span></div>
-<div class="blog-body"><h3>Renting vs Buying in Gurgaon NCR: How to Decide</h3>
-<p>There is no universal right answer. Here is how to think about renting versus buying for your own situation.</p>
-<div class="blog-meta">1 Dec 2026 &middot; 5 min read</div>
-<div class="blog-more">Read article &rarr;</div></div></a>
-</div><div class="news-block"><div class="news-head">Latest News <span>&middot; Real estate, Gurgaon</span></div><a class="news-row" href="https://news.google.com/rss/articles/CBMi2gFBVV95cUxNVzc5M2xldWR5Q3B5bTZYaG5uOU1jNThOTTF0dTFpa1YxTVBCRkx2XzJDYkFiSXhndXJuT0ZNRWRPSXp6Rmg0bll1ZUF0ZHI1eEI5anpyeExKbnNLQXZnNjlIZlF3WjJrWTlaTHBYRWw0dThuQVFSSjlnclpYdW9nTVdubmh0ZU9CWE8wWmNpRG84WEt4eWJuMEMxWUFyLVdqb29QZ05uY2hDVWw0Rm15WXROTWFoMzJFRXV3RV9ha0Rpb3Vpa2RmTDMzSUJrdXZvZ2o1cW5DVU5rUQ?oc=5" target="_blank" rel="noopener"><span class="news-title">Luxury Housing Takes Centre Stage as NCR Developers Focus on Premium and Luxury Residential Supply</span><span class="news-meta">indiagazette.com &middot; 25 Nov 2026</span></a><a class="news-row" href="https://news.google.com/rss/articles/CBMi2AFBVV95cUxOMTl4TzlqcWFDMXplZTlIRVJUMWY2OGxsYlMyai11Z2w3bnRNM0lUdVFTWFpzM2EweWdneUljajdkdGJydVFqdk4xaktaWTRab2puUFFqQ2oxLVJob3hHMG5XTmdlU0xTRzc5N3Q5ZU5wNExyUFhQMnE3MXFaUVBlZDVfMlRPbllseVQwOTRqRW00VUIydTZpRVd4N1dsenE5MWFSckE3Vk13S0dQQmpkTVlEdmUybzFRQ1dXNnJMcGpwZm9rUGlaVy1OQTNCWVcxMUpkQzh5UmnSAd4BQVVfeXFMT1hydVl0b0dBZURFcU5YelNGWmw2NFY0bjJaS01MWTAwa0tuQmRqQ2t1U2NRQ3FiRTc5VW1VWkdyU0xUNTBWc0pKRFZPVUcwTHY4QlBib213MVhrRUpzb0x6dTIxSWRYQXhuT21vUXgwWDBxVUxBZ1N5OWxUaGJYNWxpOGJEaUxOZDN0dFJiSF9xbU9USzZ1NkdpLThlVjE4RTdSUWVpcGtsOEtVTndGM2VfYmctREJHTEtaM05fUjIyLTVORTdxeTBWRTNYSVBKS28wZ0F5SU5YN3ZGS253?oc=5" target="_blank" rel="noopener"><span class="news-title">Signature Global secures development rights over 10.18-acre land in Sohna</span><span class="news-meta">ET Realty &middot; 20 Nov 2026</span></a><a class="news-row" href="https://news.google.com/rss/articles/CBMi1gFBVV95cUxNTWlQelVlVG9EaGZIZU9WcnFFLUpXdjktY3NOdDg4a1ZTZzdqVlcybERmZkI3QVpHOE1veWdJZ0hPalFTSk52dWFkLVg3Q1Azem9wTDN0TWU0cGZuSG1kQ05IOVhtN1hBVU9ZZ1NDdmoxcVNQSVRGaEhzYUhRaDd0eU1pOW1sdXN5NEpfX0MxclFRLUU3amZxbmw2VnFvZjJuM0FvTTJZTUJ2RzJBY1BnMTM3SzdMX2ttR2JqRGpGR3MzWGdwc0NXM09fLUo1VjNaVkppUGt3?oc=5" target="_blank" rel="noopener"><span class="news-title">Hines and Conscient to invest INR 1,000 crore in Gurugram housing project Elevate Vista</span><span class="news-meta">PropNewsTime &middot; 5 Dec 2026</span></a><p class="news-note">News from leading publications &mdash; tap any story to read the full article.</p></div></div></section>
-<section class="blk" id="contact"><div class="wrap">
-<p class="eyebrow">Contact</p>
-<h2>Get in touch</h2>
-<div class="contact-grid">
-<div class="contact-info">
-<p><strong>Office address</strong><br>311 3rd, QUTUB PLAZA, Shahtoot Marg, Gurugram, 122002</p>
-<p><strong>Phone</strong><br>+91 98107 87781</p>
-<p><strong>Timings</strong><br>Call for timings</p>
-<p>Share your requirement through the form — it opens in WhatsApp, ready to send.</p>
+<section id="listings">
+  <div class="wrap">
+    <h2>Featured Listings</h2>
+    <p class="sub">Demo listings shown to preview the design &mdash; your real properties will replace these after you share them.</p>
+    <div class="grid">
+      <article class="lcard" data-type="sale" data-area="Gurgaon" onclick="location.href='listings/l1.html'">
+        <a class="thumb" href="listings/l1.html"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Mid-century_modern_house_in_Palm_Springs.jpg/1280px-Mid-century_modern_house_in_Palm_Springs.jpg" alt="Sample photo: modern house exterior" loading="lazy" onerror="this.remove()"><span class="badge">For Sale</span><span class="badge demo">Demo</span></a>
+        <div class="lbody"><h3><a href="listings/l1.html">3 BHK Independent House — Gurgaon</a></h3><p class="specs">3 beds · 3 baths · 240 sq yd</p><p class="price">Price on request</p><a class="wa-btn" href="https://wa.me/919810787781?text=Hello%20Globe%20Estate%2C%20I%27m%20interested%20in%20the%203%20BHK%20Independent%20House%20in%20Gurgaon%20%28For%20Sale%29.%20Please%20share%20details." onclick="event.stopPropagation()" target="_blank" rel="noopener">Enquire on WhatsApp</a></div>
+      </article>
+      <article class="lcard" data-type="sale" data-area="Gurgaon" onclick="location.href='listings/l2.html'">
+        <a class="thumb" href="listings/l2.html"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/This_house_is_sold%21.jpg/1280px-This_house_is_sold%21.jpg" alt="Sample photo: house with sold sign" loading="lazy" onerror="this.remove()"><span class="badge">For Sale</span><span class="badge demo">Demo</span></a>
+        <div class="lbody"><h3><a href="listings/l2.html">4 BHK Bungalow — Gurgaon</a></h3><p class="specs">4 beds · 4 baths · 400 sq yd</p><p class="price">Price on request</p><a class="wa-btn" href="https://wa.me/919810787781?text=Hello%20Globe%20Estate%2C%20I%27m%20interested%20in%20the%204%20BHK%20Bungalow%20in%20Gurgaon%20%28For%20Sale%29.%20Please%20share%20details." onclick="event.stopPropagation()" target="_blank" rel="noopener">Enquire on WhatsApp</a></div>
+      </article>
+      <article class="lcard" data-type="rent" data-area="Gurgaon" onclick="location.href='listings/l3.html'">
+        <a class="thumb" href="listings/l3.html"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Abay_130_residential_complex_facade_at_Abay_Avenue_130k3_in_Almaty.jpg/1280px-Abay_130_residential_complex_facade_at_Abay_Avenue_130k3_in_Almaty.jpg" alt="Sample photo: residential complex facade" loading="lazy" onerror="this.remove()"><span class="badge rent">For Rent</span><span class="badge demo">Demo</span></a>
+        <div class="lbody"><h3><a href="listings/l3.html">2 BHK Apartment — Gurgaon</a></h3><p class="specs">2 beds · 2 baths · 1,450 sq ft</p><p class="price">Price on request</p><a class="wa-btn" href="https://wa.me/919810787781?text=Hello%20Globe%20Estate%2C%20I%27m%20interested%20in%20the%202%20BHK%20Apartment%20in%20Gurgaon%20%28For%20Rent%29.%20Please%20share%20details." onclick="event.stopPropagation()" target="_blank" rel="noopener">Enquire on WhatsApp</a></div>
+      </article>
+      <article class="lcard" data-type="sale" data-area="Gurgaon" onclick="location.href='listings/l4.html'">
+        <a class="thumb" href="listings/l4.html"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/House_facade_in_%C3%8Ele_d%27Orl%C3%A9ans%2C_Quebec_city%2C_Quebec%2C_Canada202204-23.jpg/1280px-House_facade_in_%C3%8Ele_d%27Orl%C3%A9ans%2C_Quebec_city%2C_Quebec%2C_Canada202204-23.jpg" alt="Sample photo: house facade" loading="lazy" onerror="this.remove()"><span class="badge">For Sale</span><span class="badge demo">Demo</span></a>
+        <div class="lbody"><h3><a href="listings/l4.html">3 BHK Independent Floor — Gurgaon</a></h3><p class="specs">3 beds · 3 baths · 210 sq yd</p><p class="price">Price on request</p><a class="wa-btn" href="https://wa.me/919810787781?text=Hello%20Globe%20Estate%2C%20I%27m%20interested%20in%20the%203%20BHK%20Independent%20Floor%20in%20Gurgaon%20%28For%20Sale%29.%20Please%20share%20details." onclick="event.stopPropagation()" target="_blank" rel="noopener">Enquire on WhatsApp</a></div>
+      </article>
+      <article class="lcard" data-type="rent" data-area="Gurgaon" onclick="location.href='listings/l5.html'">
+        <a class="thumb" href="listings/l5.html"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/New_Delhi_skyline_at_dusk.jpg/1280px-New_Delhi_skyline_at_dusk.jpg" alt="Sample photo: New Delhi skyline at dusk" loading="lazy" onerror="this.remove()"><span class="badge rent">For Rent</span><span class="badge demo">Demo</span></a>
+        <div class="lbody"><h3><a href="listings/l5.html">3 BHK Apartment — Gurgaon</a></h3><p class="specs">3 beds · 2 baths · 2,100 sq ft</p><p class="price">Price on request</p><a class="wa-btn" href="https://wa.me/919810787781?text=Hello%20Globe%20Estate%2C%20I%27m%20interested%20in%20the%203%20BHK%20Apartment%20in%20Gurgaon%20%28For%20Rent%29.%20Please%20share%20details." onclick="event.stopPropagation()" target="_blank" rel="noopener">Enquire on WhatsApp</a></div>
+      </article>
+      <article class="lcard" data-type="sale" data-area="Gurgaon" onclick="location.href='listings/l6.html'">
+        <a class="thumb" href="listings/l6.html"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Marine_House_Facade%2C_Fremantle%2C_May_2026_01.jpg/1280px-Marine_House_Facade%2C_Fremantle%2C_May_2026_01.jpg" alt="Sample photo: modern house facade" loading="lazy" onerror="this.remove()"><span class="badge">For Sale</span><span class="badge demo">Demo</span></a>
+        <div class="lbody"><h3><a href="listings/l6.html">4 BHK Builder Floor — Gurgaon</a></h3><p class="specs">4 beds · 3 baths · 350 sq yd</p><p class="price">Price on request</p><a class="wa-btn" href="https://wa.me/919810787781?text=Hello%20Globe%20Estate%2C%20I%27m%20interested%20in%20the%204%20BHK%20Builder%20Floor%20in%20Gurgaon%20%28For%20Sale%29.%20Please%20share%20details." onclick="event.stopPropagation()" target="_blank" rel="noopener">Enquire on WhatsApp</a></div>
+      </article>
 </div>
-<form class="enq" id="enquiryForm">
-<label for="fName">Your name</label>
-<input id="fName" name="name" type="text" required autocomplete="name" placeholder="Your full name">
-<label for="fPhone">Your phone number</label>
-<input id="fPhone" name="phone" type="tel" required autocomplete="tel" placeholder="Your 10-digit mobile number">
-<label for="fMsg">Your requirement</label>
-<textarea id="fMsg" name="message" rows="4" required placeholder="e.g. Looking for a 3BHK flat in Gurgaon within my budget"></textarea>
-<button type="submit">Send Enquiry on WhatsApp</button>
-<p class="note">Your enquiry opens in WhatsApp, ready to send to Globe Estate.</p>
-</form>
+    <p id="nores">No homes match that search yet &mdash; send an enquiry and we will find options for you.</p>
+  </div>
+</section>
+
+<section class="how">
+  <div class="wrap">
+    <div class="how-grid">
+      <div>
+        <h2>How it works</h2>
+        <p class="sub">Three simple steps from first message to keys in hand.</p>
+        <div class="step"><span class="num">1</span><div><h3>Share your requirement</h3><p>Budget, area, bedrooms &mdash; tell us on WhatsApp or through the form below.</p></div></div>
+        <div class="step"><span class="num">2</span><div><h3>Visit handpicked homes</h3><p>We shortlist only homes that match, and walk you through them ourselves.</p></div></div>
+        <div class="step"><span class="num">3</span><div><h3>Close with clear paperwork</h3><p>Sale deed, registration and payments &mdash; explained in plain words, nothing hidden.</p></div></div>
+      </div>
+      <figure class="how-img">
+        <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Legal_Contract_%26_Signature_-_Warm_Tones.jpg/1280px-Legal_Contract_%26_Signature_-_Warm_Tones.jpg" alt="Signing property documents" loading="lazy" onerror="this.remove()">
+        <figcaption>Clear paperwork, every time.</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section id="areas">
+  <div class="wrap">
+    <h2>Areas we cover</h2>
+    <p class="sub">Gurgaon&rsquo;s best neighbourhoods, street by street.</p>
+    <div class="chips">
+      <span class="chip"><b>Gurgaon</b></span>
 </div>
-</div></section>
-</main>
-<footer><div class="wrap">
-<p class="fname">Globe Estate</p>
-<p>Real estate agent in Gurgaon, Gurgaon</p>
-<p>311 3rd, QUTUB PLAZA, Shahtoot Marg, Gurugram, 122002 &middot; +91 98107 87781</p>
-<p>&copy; <span id="year"></span> Globe Estate. All rights reserved.</p>
-</div></footer>
+  </div>
+</section>
+
+<section class="ins" id="insights">
+  <div class="wrap">
+    <h2>Insights &amp; guides</h2>
+    <p class="sub">Practical reading for buyers and sellers in Gurgaon.</p>
+    <div class="grid">
+      <a class="icard" href="blog/buying-first-home-area.html"><span class="cat">Buying Guide</span><h3>Buying Your First Home in Gurgaon: A Simple Guide</h3><p>A first home is a big decision. Here is a calm, step-by-step way to approach it — from budget to site visit to paperwork.</p><span class="more">Read article &rarr;</span></a>
+      <a class="icard" href="blog/selling-property-checklist.html"><span class="cat">Selling Guide</span><h3>Selling a Property in Gurgaon? A Practical Checklist</h3><p>Selling well is mostly preparation: the right price, clean papers, and a home that shows well. Here is the checklist.</p><span class="more">Read article &rarr;</span></a>
+      <a class="icard" href="blog/renting-vs-buying-delhi-ncr.html"><span class="cat">Buying Guide</span><h3>Renting vs Buying in Gurgaon NCR: How to Decide</h3><p>There is no universal right answer. Here is how to think about renting versus buying for your own situation.</p><span class="more">Read article &rarr;</span></a>
+</div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <h2>Get in touch</h2>
+    <p class="sub">Tell us what you are looking for and we will build your shortlist.</p>
+    <div class="contact-grid">
+      <form onsubmit="return sendEnquiry(event)">
+        <label for="fname">Your name</label>
+        <input id="fname" type="text" required placeholder="Full name">
+        <label for="fphone">Phone number</label>
+        <input id="fphone" type="tel" required placeholder="+91">
+        <label>Interested in</label>
+        <div class="ipills">
+          <button type="button" class="ipill on" data-v="Buying a home" onclick="setInt(this)">Buying a home</button>
+          <button type="button" class="ipill" data-v="Selling a property" onclick="setInt(this)">Selling a property</button>
+          <button type="button" class="ipill" data-v="Renting a home" onclick="setInt(this)">Renting a home</button>
+        </div>
+        <label for="fmsg">Message</label>
+        <textarea id="fmsg" rows="4" placeholder="Area, budget, bedrooms&hellip;"></textarea>
+        <button class="btn" type="submit">Send enquiry on WhatsApp</button>
+      </form>
+      <div class="cinfo">
+        <h3>Visit or reach us</h3>
+        <p><b>Office:</b> 311 3rd, QUTUB PLAZA, Shahtoot Marg, Gurugram, 122002</p>
+        <p><b>Phone:</b> +91 98107 87781</p>
+</div>
+    </div>
+  </div>
+</section>
+
+<footer><b>Globe Estate</b> &middot; Gurgaon &middot; +91 98107 87781</footer>
+
+<a class="fab" href="https://wa.me/919810787781?text=Hello%20Globe%20Estate%2C%20I%20am%20looking%20for%20a%20property.%20Please%20help%20me%20with%20options." target="_blank" rel="noopener" aria-label="Chat on WhatsApp"></a>
+
 <script>
-document.getElementById('year').textContent = new Date().getFullYear();
-document.getElementById('enquiryForm').addEventListener('submit', function (e) {
-  e.preventDefault();
-  var nm = document.getElementById('fName').value.trim();
-  var ph = document.getElementById('fPhone').value.trim();
-  var ms = document.getElementById('fMsg').value.trim();
-  var text = 'Hello Globe Estate, I am ' + nm + '. ' + ms + ' My number: ' + ph;
-  window.open('https://wa.me/919810787781?text=' + encodeURIComponent(text), '_blank');
-});
+var mode='sale', interest='Buying a home';
+function setMode(m){mode=m;document.querySelectorAll('.tog').forEach(function(b){b.classList.toggle('on',b.dataset.mode===m)});applyFilter();}
+function applyFilter(){var q=document.getElementById('q').value.toLowerCase().trim(),n=0;document.querySelectorAll('.lcard').forEach(function(c){var ok=c.dataset.type===mode&&(!q||c.dataset.area.toLowerCase().indexOf(q)>-1);c.style.display=ok?'':'none';if(ok)n++;});document.getElementById('nores').style.display=n?'none':'block';}
+function goSearch(){applyFilter();document.getElementById('listings').scrollIntoView({behavior:'smooth'});}
+function setInt(b){interest=b.dataset.v;document.querySelectorAll('.ipill').forEach(function(p){p.classList.toggle('on',p===b)});}
+function sendEnquiry(e){e.preventDefault();var t='Hello Globe Estate, I am '+document.getElementById('fname').value+' ('+document.getElementById('fphone').value+'). I am interested in '+interest+'. '+document.getElementById('fmsg').value;window.open('https://wa.me/919810787781?text='+encodeURIComponent(t),'_blank');return false;}
 </script>
 </body>
 </html>

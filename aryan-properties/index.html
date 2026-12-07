@@ -1,217 +1,175 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Aryan Properties | Real Estate Agent in Gurgaon</title>
-<meta name="description" content="Aryan Properties — real estate agent in Gurgaon. Buy, sell and rent residential property in Gurgaon.">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "RealEstateAgent", "name": "Aryan Properties", "telephone": "+919899193632", "address": "Shop No. 5, Singa Chowk, Sheetla Mata Rd, Gurugram, 122001"}</script>
-<style>
-/* --- logo + header icons --- */
-.rlg-badge{display:inline-flex;align-items:center;justify-content:center;width:38px;height:38px;border-radius:10px;color:#fff;font-weight:800;font-size:15px;flex:0 0 auto}
-.brand{display:inline-flex;align-items:center;gap:10px;text-decoration:none;color:inherit}
-.rlg-word{display:flex;flex-direction:column;line-height:1.15}
-.rlg-name{font-weight:800;font-size:17px}
-.rlg-sub{font-size:12px;color:#6b7280}
-.hdr-icons{display:inline-flex;gap:8px;margin-left:auto}
-.hdr-ic{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:50%;color:#fff;text-decoration:none;flex:0 0 auto}
-.hdr-ic svg{width:15px;height:15px;display:block}
-.hdr-call{background:#1e3a5f}
-.hdr-wa{background:#25D366}
-header{display:flex;align-items:center;gap:10px;padding:12px 16px;border-bottom:1px solid #e5e7eb}
-:root{--brand:#1e3a5f;--dark:#12263f;--wa:#25D366}
-*{box-sizing:border-box;margin:0;padding:0}
-html,body{overflow-x:clip}
-body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:#1f2937;line-height:1.6;background:#fff}
-a{color:var(--brand)}
-.brand{min-width:0}
-.rlg-word{min-width:0}
-.rlg-name{overflow-wrap:anywhere}
-.rlg-sub{overflow-wrap:anywhere}
-nav{background:#fff;border-bottom:1px solid #e5e7eb}
-.navwrap{max-width:1080px;margin:0 auto;display:flex;gap:4px;flex-wrap:wrap;padding:6px 16px}
-nav a{text-decoration:none;color:#374151;font-size:14px;font-weight:600;padding:8px 10px;border-radius:8px}
-nav a:hover{background:#f3f4f6}
-main{max-width:1080px;margin:0 auto;padding:0 16px}
-section{padding:44px 0;border-bottom:1px solid #eef2f7}
-h1{font-size:clamp(28px,6vw,44px);line-height:1.15;color:#111827;overflow-wrap:anywhere}
-h2{font-size:clamp(22px,4.5vw,30px);color:#111827;margin-bottom:12px;overflow-wrap:anywhere}
-h3{font-size:18px;color:#111827;margin-bottom:6px}
-p{margin-bottom:12px;color:#374151}
-.hero{padding:56px 0 44px;background:linear-gradient(180deg,#f8fafc,#fff)}
-.hero .kick{font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--brand);margin-bottom:10px}
-.hero p.lede{font-size:18px;max-width:640px}
-.rating{display:inline-block;background:#fef3c7;color:#92400e;font-weight:700;font-size:14px;padding:6px 12px;border-radius:999px;margin-top:6px}
-.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
-.card{border:1px solid #e5e7eb;border-radius:14px;padding:20px;background:#fff}
-.card p{margin:0}
-.card .tag{display:inline-block;font-size:11px;font-weight:800;letter-spacing:.08em;color:var(--brand);text-transform:uppercase;margin-bottom:8px}
-.chips{display:flex;flex-wrap:wrap;gap:8px}
-.chip{background:#f3f4f6;border:1px solid #e5e7eb;border-radius:999px;padding:7px 14px;font-size:14px;font-weight:600;color:#374151}
-.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;counter-reset:step}
-.step{border-top:3px solid var(--brand);padding-top:14px}
-.step b{display:block;color:#111827;margin-bottom:4px}
-.step span{font-size:14px;color:#4b5563}
-form{max-width:560px}
-label{display:block;font-size:14px;font-weight:600;margin:14px 0 6px;color:#111827}
-input,select,textarea{width:100%;padding:11px 12px;border:1px solid #d1d5db;border-radius:10px;font:inherit;font-size:15px}
-textarea{min-height:110px;resize:vertical}
-.btn{display:inline-block;margin-top:18px;background:var(--wa);color:#fff;border:0;border-radius:10px;padding:13px 22px;font:inherit;font-weight:700;font-size:15px;cursor:pointer}
-.btn:hover{filter:brightness(.95)}
-.cdetails{margin-top:22px;font-size:15px}
-.cdetails p{margin-bottom:6px}
-footer{background:#111827;color:#d1d5db;padding:28px 16px}
-footer .fw{max-width:1080px;margin:0 auto;font-size:14px}
-footer strong{color:#fff}
-@media (max-width:640px){
-.grid3{grid-template-columns:minmax(0,1fr)}
-.steps{grid-template-columns:minmax(0,1fr)}
-section{padding:32px 0}
-.hero{padding:40px 0 32px}
-header{flex-wrap:wrap}
-.rlg-name{font-size:15.5px}
-nav a{padding:7px 8px}
-}
-
-.blog-sec{padding:56px 0}
-.blog-eyebrow{font-size:12px;letter-spacing:.14em;text-transform:uppercase;opacity:.6;font-weight:700}
-.blog-sec h2{font-size:30px;margin:8px 0 6px}
-.blog-sub{opacity:.75;margin:0 0 22px;max-width:640px}
-.blog-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-@media(max-width:760px){.blog-grid{grid-template-columns:1fr}}
-.blog-card{display:block;border:1px solid var(--line,#e5e7eb);border-radius:14px;overflow:hidden;text-decoration:none;color:inherit;background:var(--card,#fff)}
-.blog-thumb{position:relative;height:132px;overflow:hidden;background:linear-gradient(135deg,#1e3a5f 0%,#152944 100%)}
-.blog-thumb img{width:100%;height:100%;object-fit:cover;display:block}
-.blog-chip{position:absolute;left:12px;bottom:12px;display:inline-block;background:rgba(255,255,255,.94);color:#111827;font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:5px 9px;border-radius:999px}
-.blog-body{padding:16px 16px 18px}
-.blog-body h3{font-size:17px;line-height:1.35;margin:0 0 8px}
-.blog-body p{font-size:14px;line-height:1.55;opacity:.78;margin:0 0 12px}
-.blog-meta{font-size:12px;opacity:.6}
-.blog-more{font-size:13px;font-weight:700;color:#1e3a5f}
-
-.news-block{margin-top:30px;border-top:1px solid var(--line,#e5e7eb);padding-top:22px}
-.news-head{font-size:15px;font-weight:800;margin:0 0 4px}
-.news-head span{font-weight:600;opacity:.55}
-.news-row{display:block;text-decoration:none;color:inherit;padding:12px 2px;border-bottom:1px solid var(--line,#e5e7eb)}
-.news-row:last-of-type{border-bottom:0}
-.news-title{display:block;font-size:15px;line-height:1.45;font-weight:600}
-.news-meta{display:block;font-size:12px;opacity:.6;margin-top:3px}
-.news-note{font-size:12px;opacity:.55;margin:10px 0 0}
-
-.card-link{display:block;text-decoration:none!important;color:inherit!important}
-.card-more{display:block;margin-top:10px;font-size:13px;font-weight:700;color:#1e3a5f}
-/* --- hero dark premium (variant A) --- */
-.hero.hero-a{position:relative;overflow:hidden;padding:64px 20px 132px;
- background:radial-gradient(560px 300px at 88% -10%,rgba(255,255,255,.20),transparent 60%),
- linear-gradient(160deg,#0d1a2a 0%,#1e3a5f 58%,#1e3a5f 100%);color:#fff}
-.hero.hero-a .hero-sky{position:absolute;left:0;right:0;bottom:0;width:100%;height:96px}
-.hero.hero-a .hero-in{position:relative;max-width:680px;margin:0 auto;text-align:left}
-.hero.hero-a .hero-pill{display:inline-block;font-size:12px;font-weight:800;letter-spacing:.12em;
- text-transform:uppercase;color:#fff;background:rgba(255,255,255,.14);
- border:1px solid rgba(255,255,255,.35);padding:8px 14px;border-radius:999px;margin:0 0 18px}
-.hero.hero-a h1{color:#fff;font-size:clamp(32px,8.5vw,46px);line-height:1.08;margin:0 0 14px}
-.hero.hero-a .hero-lede{color:rgba(255,255,255,.88);font-size:17px;line-height:1.55;margin:0 0 22px;max-width:56ch}
-.hero.hero-a .hero-chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 22px}
-.hero.hero-a .hero-chips a{color:#fff;text-decoration:none;font-size:13.5px;font-weight:700;
- background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.35);
- padding:9px 14px;border-radius:999px}
-.hero.hero-a .hero-cta{display:inline-block;background:#fff;color:#1e3a5f;font-weight:800;
- font-size:15px;text-decoration:none;padding:13px 22px;border-radius:12px}
-@media(max-width:480px){.hero.hero-a{padding:48px 18px 118px}}
-/* --- named logo image --- */
-.rlg-logo-img{height:44px;width:auto;max-width:240px;object-fit:contain;display:block}
-@media(max-width:480px){.rlg-logo-img{height:38px;max-width:200px}}</style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aryan Properties — Homes in Gurgaon</title>
+<meta name="description" content="Aryan Properties, Gurgaon. Gurgaon homes — bungalows, floors and apartments.">
+<link rel="stylesheet" href="style.css">
 </head>
-<body id="top">
-<header><a class="brand" href="#top"><img class="rlg-logo-img" src="data:image/webp;base64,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" alt="Aryan Properties logo"></a><span class="hdr-icons"><a class="hdr-ic hdr-call" href="tel:+919899193632" aria-label="Call"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.02-.24 11.4 11.4 0 0 0 3.57.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1 11.4 11.4 0 0 0 .57 3.57 1 1 0 0 1-.25 1.02z"/></svg></a><a class="hdr-ic hdr-wa" href="https://wa.me/919899193632" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg></a></span></header>
-<nav><div class="navwrap"><a href="#top">Home</a><a href="#about">About</a><a href="#services">Services</a><a href="#contact">Contact</a></div><a href="#insights">Insights</a></nav>
-<main>
-<section class="hero hero-a"><svg class="hero-sky" viewBox="0 0 1200 120" preserveAspectRatio="none" aria-hidden="true" fill="#ffffff" opacity="0.10"><rect x="0" y="73" width="54" height="47"/><rect x="64" y="83" width="37" height="37"/><rect x="118" y="80" width="68" height="40"/><rect x="195" y="85" width="71" height="35"/><rect x="284" y="65" width="66" height="55"/><rect x="354" y="37" width="39" height="83"/><rect x="403" y="62" width="38" height="58"/><rect x="446" y="38" width="69" height="82"/><rect x="519" y="77" width="70" height="43"/><rect x="596" y="85" width="71" height="35"/><rect x="680" y="42" width="71" height="78"/><rect x="755" y="87" width="48" height="33"/><rect x="815" y="55" width="42" height="65"/><rect x="867" y="77" width="43" height="43"/><rect x="923" y="69" width="53" height="51"/><rect x="981" y="68" width="71" height="52"/><rect x="1061" y="84" width="40" height="36"/><rect x="1114" y="66" width="37" height="54"/><rect x="1162" y="38" width="68" height="82"/></svg><div class="hero-in"><p class="hero-pill">Real Estate Agent &middot; Gurgaon</p><h1>Aryan Properties</h1><p class="hero-lede">Residential property in Gurgaon — buy, sell and rent with local guidance, from first shortlist to final paperwork.</p><div class="hero-chips"><a href="#services">Buy a Property</a><a href="#services">Sell Your Property</a><a href="#services">Rent &amp; Lease</a></div><a class="hero-cta" href="#contact">Send an enquiry &rarr;</a></div></section>
-<section id="about">
-<h2>About Aryan Properties</h2>
-<p>Aryan Properties is a real estate agency based in Gurgaon. We work with buyers, sellers and tenants on residential property across the area — helping with shortlists, site visits and the paperwork that follows.</p>
-<p>Our office is at Shop No. 5, Singa Chowk, Sheetla Mata Rd, Gurugram, 122001. Timings: call for timings.</p>
-</section>
-<section id="services">
-<h2>Services</h2>
-<div class="grid3">
-<a class="card-link" href="buy.html"><div class="card"><span class="tag">Buy</span><h3>Buy a Property</h3><p>Flats, builder floors, houses and plots in Gurgaon — shortlisted to your budget and location, with site visits arranged.</p><span class="card-more">Learn more &rarr;</span></div></a>
-<a class="card-link" href="sell.html"><div class="card"><span class="tag">Sell</span><h3>Sell Your Property</h3><p>Present your property to genuine buyers, handle enquiries and visits, and support the negotiation and paperwork until the sale is done.</p><span class="card-more">Learn more &rarr;</span></div></a>
-<a class="card-link" href="rent.html"><div class="card"><span class="tag">Rent</span><h3>Rent &amp; Lease</h3><p>Rental homes for tenants and owners — shortlists, visits and clear rental terms, for homes and commercial space.</p><span class="card-more">Learn more &rarr;</span></div></a>
-</div>
-</section>
-<section id="areas">
-<h2>Areas Served</h2>
-<div class="chips"><span class="chip">Gurgaon</span><span class="chip">Sheetla Mata Road</span></div>
-</section>
-<section id="process">
-<h2>How It Works</h2>
-<div class="steps">
-<div class="step"><b>1. Share your requirement</b><span>Tell us your budget, location and what you need.</span></div>
-<div class="step"><b>2. Get shortlisted options</b><span>We share options that actually fit — not everything available.</span></div>
-<div class="step"><b>3. Visit &amp; decide</b><span>See the shortlisted properties in person before you decide.</span></div>
-<div class="step"><b>4. Close with support</b><span>We help with negotiation and paperwork through to completion.</span></div>
-</div>
+<body>
+
+<header>
+  <div class="head-in">
+    <a class="brand" href="#top"><span class="site-logo" role="img" aria-label="Aryan Properties logo"></span></a>
+    <nav>
+      <a href="#top">Home</a>
+      <a href="#listings">Listings</a>
+      <a href="#areas">Areas</a>
+      <a href="#insights">Insights</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <span class="hdr-icons">
+      <a class="hdr-ic hdr-call" href="tel:+919899193632" aria-label="Phone"></a>
+      <a class="hdr-ic hdr-wa" href="https://wa.me/919899193632?text=Hello%20Aryan%20Properties%2C%20I%20am%20looking%20for%20a%20property.%20Please%20help%20me%20with%20options." target="_blank" rel="noopener" aria-label="WhatsApp"></a>
+    </span>
+  </div>
+</header>
+
+<section class="hero" id="top" style="padding:0">
+  <img class="hero-bg" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Gurgaon_skyline.jpg/1280px-Gurgaon_skyline.jpg" alt="Gurgaon skyline" onerror="this.remove()">
+  <div class="hero-shade"></div>
+  <div class="hero-in">
+    <span class="pill">Gurgaon</span>
+    <h1>Find your home in Gurgaon</h1>
+    <p class="lede">Bungalows, floors and apartments in Gurgaon&rsquo;s best neighbourhoods &mdash; handpicked, visited and verified before we show them to you.</p>
+    <div class="search">
+      <div class="togs">
+        <button type="button" class="tog on" data-mode="sale" onclick="setMode('sale')">Buy</button>
+        <button type="button" class="tog" data-mode="rent" onclick="setMode('rent')">Rent</button>
+      </div>
+      <div class="srow">
+        <input id="q" type="text" placeholder="Search an area &mdash; Gurgaon, Sheetla Mata Road&hellip;" oninput="applyFilter()">
+        <button type="button" class="btn" onclick="goSearch()">Search</button>
+      </div>
+    </div>
+  </div>
 </section>
 
-<section class="blog-sec" id="insights"><div class="wrap">
-<div class="blog-eyebrow">Insights &amp; News</div>
-<h2>Insights &amp; News</h2>
-<p class="blog-sub">Practical guides and market updates from Aryan Properties — written for buyers and sellers in Gurgaon.</p>
-<div class="blog-grid">
-<a class="blog-card" href="blog/home-loan-basics.html">
-<div class="blog-thumb"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Aurora_electronic_calculator_DT210_08.jpg/1280px-Aurora_electronic_calculator_DT210_08.jpg" alt="A calculator" loading="lazy" onerror="this.remove()"><span class="blog-chip">Finance</span></div>
-<div class="blog-body"><h3>Home Loans in India: The Basics Every First-Time Buyer Should Know</h3>
-<p>Eligibility, EMI, fixed vs floating, and the documents banks ask for — the home loan, explained simply.</p>
-<div class="blog-meta">4 Dec 2026 &middot; 6 min read</div>
-<div class="blog-more">Read article &rarr;</div></div></a><a class="blog-card" href="blog/property-registration-delhi.html">
-<div class="blog-thumb"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Legal_Contract_%26_Signature_-_Warm_Tones.jpg/1280px-Legal_Contract_%26_Signature_-_Warm_Tones.jpg" alt="Signing a legal contract" loading="lazy" onerror="this.remove()"><span class="blog-chip">Legal Guide</span></div>
-<div class="blog-body"><h3>Property Registration in Gurgaon: Documents You Will Need</h3>
-<p>The sale deed, stamp duty, and the registration visit — what the process actually involves, in plain language.</p>
-<div class="blog-meta">3 Dec 2026 &middot; 4 min read</div>
-<div class="blog-more">Read article &rarr;</div></div></a><a class="blog-card" href="blog/delhi-ncr-market-update.html">
-<div class="blog-thumb"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/New_Delhi_skyline_at_dusk.jpg/1280px-New_Delhi_skyline_at_dusk.jpg" alt="New Delhi skyline at dusk" loading="lazy" onerror="this.remove()"><span class="blog-chip">Market Update</span></div>
-<div class="blog-body"><h3>Delhi NCR Property Market: What Buyers Should Know in December 2026</h3>
-<p>What is shaping the Delhi NCR market right now, and what should a buyer watch before deciding?</p>
-<div class="blog-meta">3 Dec 2026 &middot; 4 min read</div>
-<div class="blog-more">Read article &rarr;</div></div></a>
-</div><div class="news-block"><div class="news-head">Latest News <span>&middot; Real estate, Gurgaon</span></div><a class="news-row" href="https://news.google.com/rss/articles/CBMi2gFBVV95cUxNVzc5M2xldWR5Q3B5bTZYaG5uOU1jNThOTTF0dTFpa1YxTVBCRkx2XzJDYkFiSXhndXJuT0ZNRWRPSXp6Rmg0bll1ZUF0ZHI1eEI5anpyeExKbnNLQXZnNjlIZlF3WjJrWTlaTHBYRWw0dThuQVFSSjlnclpYdW9nTVdubmh0ZU9CWE8wWmNpRG84WEt4eWJuMEMxWUFyLVdqb29QZ05uY2hDVWw0Rm15WXROTWFoMzJFRXV3RV9ha0Rpb3Vpa2RmTDMzSUJrdXZvZ2o1cW5DVU5rUQ?oc=5" target="_blank" rel="noopener"><span class="news-title">Luxury Housing Takes Centre Stage as NCR Developers Focus on Premium and Luxury Residential Supply</span><span class="news-meta">indiagazette.com &middot; 25 Nov 2026</span></a><a class="news-row" href="https://news.google.com/rss/articles/CBMi2AFBVV95cUxOMTl4TzlqcWFDMXplZTlIRVJUMWY2OGxsYlMyai11Z2w3bnRNM0lUdVFTWFpzM2EweWdneUljajdkdGJydVFqdk4xaktaWTRab2puUFFqQ2oxLVJob3hHMG5XTmdlU0xTRzc5N3Q5ZU5wNExyUFhQMnE3MXFaUVBlZDVfMlRPbllseVQwOTRqRW00VUIydTZpRVd4N1dsenE5MWFSckE3Vk13S0dQQmpkTVlEdmUybzFRQ1dXNnJMcGpwZm9rUGlaVy1OQTNCWVcxMUpkQzh5UmnSAd4BQVVfeXFMT1hydVl0b0dBZURFcU5YelNGWmw2NFY0bjJaS01MWTAwa0tuQmRqQ2t1U2NRQ3FiRTc5VW1VWkdyU0xUNTBWc0pKRFZPVUcwTHY4QlBib213MVhrRUpzb0x6dTIxSWRYQXhuT21vUXgwWDBxVUxBZ1N5OWxUaGJYNWxpOGJEaUxOZDN0dFJiSF9xbU9USzZ1NkdpLThlVjE4RTdSUWVpcGtsOEtVTndGM2VfYmctREJHTEtaM05fUjIyLTVORTdxeTBWRTNYSVBKS28wZ0F5SU5YN3ZGS253?oc=5" target="_blank" rel="noopener"><span class="news-title">Signature Global secures development rights over 10.18-acre land in Sohna</span><span class="news-meta">ET Realty &middot; 20 Nov 2026</span></a><a class="news-row" href="https://news.google.com/rss/articles/CBMi1gFBVV95cUxNTWlQelVlVG9EaGZIZU9WcnFFLUpXdjktY3NOdDg4a1ZTZzdqVlcybERmZkI3QVpHOE1veWdJZ0hPalFTSk52dWFkLVg3Q1Azem9wTDN0TWU0cGZuSG1kQ05IOVhtN1hBVU9ZZ1NDdmoxcVNQSVRGaEhzYUhRaDd0eU1pOW1sdXN5NEpfX0MxclFRLUU3amZxbmw2VnFvZjJuM0FvTTJZTUJ2RzJBY1BnMTM3SzdMX2ttR2JqRGpGR3MzWGdwc0NXM09fLUo1VjNaVkppUGt3?oc=5" target="_blank" rel="noopener"><span class="news-title">Hines and Conscient to invest INR 1,000 crore in Gurugram housing project Elevate Vista</span><span class="news-meta">PropNewsTime &middot; 5 Dec 2026</span></a><p class="news-note">News from leading publications &mdash; tap any story to read the full article.</p></div></div></section>
-<section id="contact">
-<h2>Contact</h2>
-<p>Share your requirement and we will get back to you. Your enquiry opens ready to send on WhatsApp.</p>
-<form id="enquiryForm">
-<label for="fName">Your name</label>
-<input id="fName" name="name" type="text" required autocomplete="name" placeholder="Your full name">
-<label for="fPhone">Your phone number</label>
-<input id="fPhone" name="phone" type="tel" required autocomplete="tel" placeholder="Your mobile number">
-<label for="fInterest">I am interested in</label>
-<select id="fInterest" name="interest"><option>Buying a property</option><option>Selling a property</option><option>Renting a property</option></select>
-<label for="fMsg">Your requirement</label>
-<textarea id="fMsg" name="message" required placeholder="Budget, preferred location, type of property…"></textarea>
-<button class="btn" type="submit">Send Enquiry via WhatsApp</button>
-</form>
-<div class="cdetails">
-<p><strong>Office:</strong> Shop No. 5, Singa Chowk, Sheetla Mata Rd, Gurugram, 122001</p>
-<p><strong>Phone:</strong> +91 98991 93632</p>
-<p><strong>Timings:</strong> Call for timings</p>
+<div class="trust">
+  <div class="trust-in">
+    <span><b>Gurgaon</b> specialist</span>
+    <span><b>2 areas</b> served</span>
 </div>
+</div>
+
+<div class="bsr"><a href="buy.html">Buy a Property</a><a href="sell.html">Sell Your Property</a><a href="rent.html">Rent &amp; Lease</a></div>
+
+<section id="listings">
+  <div class="wrap">
+    <h2>Featured Listings</h2>
+    <p class="sub">Demo listings shown to preview the design &mdash; your real properties will replace these after you share them.</p>
+    <div class="grid">
+      <article class="lcard" data-type="sale" data-area="Gurgaon" onclick="location.href='listings/l1.html'">
+        <a class="thumb" href="listings/l1.html"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Mid-century_modern_house_in_Palm_Springs.jpg/1280px-Mid-century_modern_house_in_Palm_Springs.jpg" alt="Sample photo: modern house exterior" loading="lazy" onerror="this.remove()"><span class="badge">For Sale</span><span class="badge demo">Demo</span></a>
+        <div class="lbody"><h3><a href="listings/l1.html">3 BHK Independent House — Gurgaon</a></h3><p class="specs">3 beds · 3 baths · 240 sq yd</p><p class="price">Price on request</p><a class="wa-btn" href="https://wa.me/919899193632?text=Hello%20Aryan%20Properties%2C%20I%27m%20interested%20in%20the%203%20BHK%20Independent%20House%20in%20Gurgaon%20%28For%20Sale%29.%20Please%20share%20details." onclick="event.stopPropagation()" target="_blank" rel="noopener">Enquire on WhatsApp</a></div>
+      </article>
+      <article class="lcard" data-type="sale" data-area="Sheetla Mata Road" onclick="location.href='listings/l2.html'">
+        <a class="thumb" href="listings/l2.html"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/This_house_is_sold%21.jpg/1280px-This_house_is_sold%21.jpg" alt="Sample photo: house with sold sign" loading="lazy" onerror="this.remove()"><span class="badge">For Sale</span><span class="badge demo">Demo</span></a>
+        <div class="lbody"><h3><a href="listings/l2.html">4 BHK Bungalow — Sheetla Mata Road</a></h3><p class="specs">4 beds · 4 baths · 400 sq yd</p><p class="price">Price on request</p><a class="wa-btn" href="https://wa.me/919899193632?text=Hello%20Aryan%20Properties%2C%20I%27m%20interested%20in%20the%204%20BHK%20Bungalow%20in%20Sheetla%20Mata%20Road%20%28For%20Sale%29.%20Please%20share%20details." onclick="event.stopPropagation()" target="_blank" rel="noopener">Enquire on WhatsApp</a></div>
+      </article>
+      <article class="lcard" data-type="rent" data-area="Gurgaon" onclick="location.href='listings/l3.html'">
+        <a class="thumb" href="listings/l3.html"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Abay_130_residential_complex_facade_at_Abay_Avenue_130k3_in_Almaty.jpg/1280px-Abay_130_residential_complex_facade_at_Abay_Avenue_130k3_in_Almaty.jpg" alt="Sample photo: residential complex facade" loading="lazy" onerror="this.remove()"><span class="badge rent">For Rent</span><span class="badge demo">Demo</span></a>
+        <div class="lbody"><h3><a href="listings/l3.html">2 BHK Apartment — Gurgaon</a></h3><p class="specs">2 beds · 2 baths · 1,450 sq ft</p><p class="price">Price on request</p><a class="wa-btn" href="https://wa.me/919899193632?text=Hello%20Aryan%20Properties%2C%20I%27m%20interested%20in%20the%202%20BHK%20Apartment%20in%20Gurgaon%20%28For%20Rent%29.%20Please%20share%20details." onclick="event.stopPropagation()" target="_blank" rel="noopener">Enquire on WhatsApp</a></div>
+      </article>
+      <article class="lcard" data-type="sale" data-area="Sheetla Mata Road" onclick="location.href='listings/l4.html'">
+        <a class="thumb" href="listings/l4.html"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/House_facade_in_%C3%8Ele_d%27Orl%C3%A9ans%2C_Quebec_city%2C_Quebec%2C_Canada202204-23.jpg/1280px-House_facade_in_%C3%8Ele_d%27Orl%C3%A9ans%2C_Quebec_city%2C_Quebec%2C_Canada202204-23.jpg" alt="Sample photo: house facade" loading="lazy" onerror="this.remove()"><span class="badge">For Sale</span><span class="badge demo">Demo</span></a>
+        <div class="lbody"><h3><a href="listings/l4.html">3 BHK Independent Floor — Sheetla Mata Road</a></h3><p class="specs">3 beds · 3 baths · 210 sq yd</p><p class="price">Price on request</p><a class="wa-btn" href="https://wa.me/919899193632?text=Hello%20Aryan%20Properties%2C%20I%27m%20interested%20in%20the%203%20BHK%20Independent%20Floor%20in%20Sheetla%20Mata%20Road%20%28For%20Sale%29.%20Please%20share%20details." onclick="event.stopPropagation()" target="_blank" rel="noopener">Enquire on WhatsApp</a></div>
+      </article>
+      <article class="lcard" data-type="rent" data-area="Gurgaon" onclick="location.href='listings/l5.html'">
+        <a class="thumb" href="listings/l5.html"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/New_Delhi_skyline_at_dusk.jpg/1280px-New_Delhi_skyline_at_dusk.jpg" alt="Sample photo: New Delhi skyline at dusk" loading="lazy" onerror="this.remove()"><span class="badge rent">For Rent</span><span class="badge demo">Demo</span></a>
+        <div class="lbody"><h3><a href="listings/l5.html">3 BHK Apartment — Gurgaon</a></h3><p class="specs">3 beds · 2 baths · 2,100 sq ft</p><p class="price">Price on request</p><a class="wa-btn" href="https://wa.me/919899193632?text=Hello%20Aryan%20Properties%2C%20I%27m%20interested%20in%20the%203%20BHK%20Apartment%20in%20Gurgaon%20%28For%20Rent%29.%20Please%20share%20details." onclick="event.stopPropagation()" target="_blank" rel="noopener">Enquire on WhatsApp</a></div>
+      </article>
+      <article class="lcard" data-type="sale" data-area="Sheetla Mata Road" onclick="location.href='listings/l6.html'">
+        <a class="thumb" href="listings/l6.html"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Marine_House_Facade%2C_Fremantle%2C_May_2026_01.jpg/1280px-Marine_House_Facade%2C_Fremantle%2C_May_2026_01.jpg" alt="Sample photo: modern house facade" loading="lazy" onerror="this.remove()"><span class="badge">For Sale</span><span class="badge demo">Demo</span></a>
+        <div class="lbody"><h3><a href="listings/l6.html">4 BHK Builder Floor — Sheetla Mata Road</a></h3><p class="specs">4 beds · 3 baths · 350 sq yd</p><p class="price">Price on request</p><a class="wa-btn" href="https://wa.me/919899193632?text=Hello%20Aryan%20Properties%2C%20I%27m%20interested%20in%20the%204%20BHK%20Builder%20Floor%20in%20Sheetla%20Mata%20Road%20%28For%20Sale%29.%20Please%20share%20details." onclick="event.stopPropagation()" target="_blank" rel="noopener">Enquire on WhatsApp</a></div>
+      </article>
+</div>
+    <p id="nores">No homes match that search yet &mdash; send an enquiry and we will find options for you.</p>
+  </div>
 </section>
-</main>
-<footer>
-<div class="fw"><strong>Aryan Properties</strong> &middot; Gurgaon<br>
-Shop No. 5, Singa Chowk, Sheetla Mata Rd, Gurugram, 122001<br>
-Phone: +91 98991 93632 &middot; &copy; 2026 Aryan Properties</div>
-</footer>
+
+<section class="how">
+  <div class="wrap">
+    <div class="how-grid">
+      <div>
+        <h2>How it works</h2>
+        <p class="sub">Three simple steps from first message to keys in hand.</p>
+        <div class="step"><span class="num">1</span><div><h3>Share your requirement</h3><p>Budget, area, bedrooms &mdash; tell us on WhatsApp or through the form below.</p></div></div>
+        <div class="step"><span class="num">2</span><div><h3>Visit handpicked homes</h3><p>We shortlist only homes that match, and walk you through them ourselves.</p></div></div>
+        <div class="step"><span class="num">3</span><div><h3>Close with clear paperwork</h3><p>Sale deed, registration and payments &mdash; explained in plain words, nothing hidden.</p></div></div>
+      </div>
+      <figure class="how-img">
+        <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Legal_Contract_%26_Signature_-_Warm_Tones.jpg/1280px-Legal_Contract_%26_Signature_-_Warm_Tones.jpg" alt="Signing property documents" loading="lazy" onerror="this.remove()">
+        <figcaption>Clear paperwork, every time.</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section id="areas">
+  <div class="wrap">
+    <h2>Areas we cover</h2>
+    <p class="sub">Gurgaon&rsquo;s best neighbourhoods, street by street.</p>
+    <div class="chips">
+      <span class="chip"><b>Gurgaon</b></span>
+      <span class="chip"><b>Sheetla Mata Road</b></span>
+</div>
+  </div>
+</section>
+
+<section class="ins" id="insights">
+  <div class="wrap">
+    <h2>Insights &amp; guides</h2>
+    <p class="sub">Practical reading for buyers and sellers in Gurgaon.</p>
+    <div class="grid">
+      <a class="icard" href="blog/home-loan-basics.html"><span class="cat">Finance</span><h3>Home Loans in India: The Basics Every First-Time Buyer Should Know</h3><p>Eligibility, EMI, fixed vs floating, and the documents banks ask for — the home loan, explained simply.</p><span class="more">Read article &rarr;</span></a>
+      <a class="icard" href="blog/property-registration-delhi.html"><span class="cat">Legal Guide</span><h3>Property Registration in Gurgaon: Documents You Will Need</h3><p>The sale deed, stamp duty, and the registration visit — what the process actually involves, in plain language.</p><span class="more">Read article &rarr;</span></a>
+      <a class="icard" href="blog/delhi-ncr-market-update.html"><span class="cat">Market Update</span><h3>Delhi NCR Property Market: What Buyers Should Know in December 2026</h3><p>What is shaping the Delhi NCR market right now, and what should a buyer watch before deciding?</p><span class="more">Read article &rarr;</span></a>
+</div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <h2>Get in touch</h2>
+    <p class="sub">Tell us what you are looking for and we will build your shortlist.</p>
+    <div class="contact-grid">
+      <form onsubmit="return sendEnquiry(event)">
+        <label for="fname">Your name</label>
+        <input id="fname" type="text" required placeholder="Full name">
+        <label for="fphone">Phone number</label>
+        <input id="fphone" type="tel" required placeholder="+91">
+        <label>Interested in</label>
+        <div class="ipills">
+          <button type="button" class="ipill on" data-v="Buying a home" onclick="setInt(this)">Buying a home</button>
+          <button type="button" class="ipill" data-v="Selling a property" onclick="setInt(this)">Selling a property</button>
+          <button type="button" class="ipill" data-v="Renting a home" onclick="setInt(this)">Renting a home</button>
+        </div>
+        <label for="fmsg">Message</label>
+        <textarea id="fmsg" rows="4" placeholder="Area, budget, bedrooms&hellip;"></textarea>
+        <button class="btn" type="submit">Send enquiry on WhatsApp</button>
+      </form>
+      <div class="cinfo">
+        <h3>Visit or reach us</h3>
+        <p><b>Office:</b> Shop No. 5, Singa Chowk, Sheetla Mata Rd, Gurugram, 122001</p>
+        <p><b>Phone:</b> +91 98991 93632</p>
+</div>
+    </div>
+  </div>
+</section>
+
+<footer><b>Aryan Properties</b> &middot; Gurgaon &middot; +91 98991 93632</footer>
+
+<a class="fab" href="https://wa.me/919899193632?text=Hello%20Aryan%20Properties%2C%20I%20am%20looking%20for%20a%20property.%20Please%20help%20me%20with%20options." target="_blank" rel="noopener" aria-label="Chat on WhatsApp"></a>
+
 <script>
-document.getElementById('enquiryForm').addEventListener('submit', function(e) {
-  e.preventDefault();
-  var name = document.getElementById('fName').value.trim();
-  var phone = document.getElementById('fPhone').value.trim();
-  var interest = document.getElementById('fInterest').value;
-  var msg = document.getElementById('fMsg').value.trim();
-  var text = 'Hello Aryan Properties, my name is ' + name + ' (' + phone + '). I am interested in ' + interest + '. ' + msg;
-  window.open('https://wa.me/919899193632?text=' + encodeURIComponent(text), '_blank');
-});
+var mode='sale', interest='Buying a home';
+function setMode(m){mode=m;document.querySelectorAll('.tog').forEach(function(b){b.classList.toggle('on',b.dataset.mode===m)});applyFilter();}
+function applyFilter(){var q=document.getElementById('q').value.toLowerCase().trim(),n=0;document.querySelectorAll('.lcard').forEach(function(c){var ok=c.dataset.type===mode&&(!q||c.dataset.area.toLowerCase().indexOf(q)>-1);c.style.display=ok?'':'none';if(ok)n++;});document.getElementById('nores').style.display=n?'none':'block';}
+function goSearch(){applyFilter();document.getElementById('listings').scrollIntoView({behavior:'smooth'});}
+function setInt(b){interest=b.dataset.v;document.querySelectorAll('.ipill').forEach(function(p){p.classList.toggle('on',p===b)});}
+function sendEnquiry(e){e.preventDefault();var t='Hello Aryan Properties, I am '+document.getElementById('fname').value+' ('+document.getElementById('fphone').value+'). I am interested in '+interest+'. '+document.getElementById('fmsg').value;window.open('https://wa.me/919899193632?text='+encodeURIComponent(t),'_blank');return false;}
 </script>
 </body>
 </html>

@@ -1,217 +1,176 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Common Corridor | Real Estate Agent in Gurgaon</title>
-<meta name="description" content="Common Corridor — real estate agent in Gurgaon. Buy, sell and rent residential property in Gurgaon.">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "RealEstateAgent", "name": "Common Corridor", "telephone": "+919310028616", "address": "FF91, Emerald Plaza, Golf Course Ext. Rd, Gurugram, 122101"}</script>
-<style>
-/* --- logo + header icons --- */
-.rlg-badge{display:inline-flex;align-items:center;justify-content:center;width:38px;height:38px;border-radius:10px;color:#fff;font-weight:800;font-size:15px;flex:0 0 auto}
-.brand{display:inline-flex;align-items:center;gap:10px;text-decoration:none;color:inherit}
-.rlg-word{display:flex;flex-direction:column;line-height:1.15}
-.rlg-name{font-weight:800;font-size:17px}
-.rlg-sub{font-size:12px;color:#6b7280}
-.hdr-icons{display:inline-flex;gap:8px;margin-left:auto}
-.hdr-ic{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:50%;color:#fff;text-decoration:none;flex:0 0 auto}
-.hdr-ic svg{width:15px;height:15px;display:block}
-.hdr-call{background:#1e3a5f}
-.hdr-wa{background:#25D366}
-header{display:flex;align-items:center;gap:10px;padding:12px 16px;border-bottom:1px solid #e5e7eb}
-:root{--brand:#1e3a5f;--dark:#12263f;--wa:#25D366}
-*{box-sizing:border-box;margin:0;padding:0}
-html,body{overflow-x:clip}
-body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:#1f2937;line-height:1.6;background:#fff}
-a{color:var(--brand)}
-.brand{min-width:0}
-.rlg-word{min-width:0}
-.rlg-name{overflow-wrap:anywhere}
-.rlg-sub{overflow-wrap:anywhere}
-nav{background:#fff;border-bottom:1px solid #e5e7eb}
-.navwrap{max-width:1080px;margin:0 auto;display:flex;gap:4px;flex-wrap:wrap;padding:6px 16px}
-nav a{text-decoration:none;color:#374151;font-size:14px;font-weight:600;padding:8px 10px;border-radius:8px}
-nav a:hover{background:#f3f4f6}
-main{max-width:1080px;margin:0 auto;padding:0 16px}
-section{padding:44px 0;border-bottom:1px solid #eef2f7}
-h1{font-size:clamp(28px,6vw,44px);line-height:1.15;color:#111827;overflow-wrap:anywhere}
-h2{font-size:clamp(22px,4.5vw,30px);color:#111827;margin-bottom:12px;overflow-wrap:anywhere}
-h3{font-size:18px;color:#111827;margin-bottom:6px}
-p{margin-bottom:12px;color:#374151}
-.hero{padding:56px 0 44px;background:linear-gradient(180deg,#f8fafc,#fff)}
-.hero .kick{font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--brand);margin-bottom:10px}
-.hero p.lede{font-size:18px;max-width:640px}
-.rating{display:inline-block;background:#fef3c7;color:#92400e;font-weight:700;font-size:14px;padding:6px 12px;border-radius:999px;margin-top:6px}
-.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
-.card{border:1px solid #e5e7eb;border-radius:14px;padding:20px;background:#fff}
-.card p{margin:0}
-.card .tag{display:inline-block;font-size:11px;font-weight:800;letter-spacing:.08em;color:var(--brand);text-transform:uppercase;margin-bottom:8px}
-.chips{display:flex;flex-wrap:wrap;gap:8px}
-.chip{background:#f3f4f6;border:1px solid #e5e7eb;border-radius:999px;padding:7px 14px;font-size:14px;font-weight:600;color:#374151}
-.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;counter-reset:step}
-.step{border-top:3px solid var(--brand);padding-top:14px}
-.step b{display:block;color:#111827;margin-bottom:4px}
-.step span{font-size:14px;color:#4b5563}
-form{max-width:560px}
-label{display:block;font-size:14px;font-weight:600;margin:14px 0 6px;color:#111827}
-input,select,textarea{width:100%;padding:11px 12px;border:1px solid #d1d5db;border-radius:10px;font:inherit;font-size:15px}
-textarea{min-height:110px;resize:vertical}
-.btn{display:inline-block;margin-top:18px;background:var(--wa);color:#fff;border:0;border-radius:10px;padding:13px 22px;font:inherit;font-weight:700;font-size:15px;cursor:pointer}
-.btn:hover{filter:brightness(.95)}
-.cdetails{margin-top:22px;font-size:15px}
-.cdetails p{margin-bottom:6px}
-footer{background:#111827;color:#d1d5db;padding:28px 16px}
-footer .fw{max-width:1080px;margin:0 auto;font-size:14px}
-footer strong{color:#fff}
-@media (max-width:640px){
-.grid3{grid-template-columns:minmax(0,1fr)}
-.steps{grid-template-columns:minmax(0,1fr)}
-section{padding:32px 0}
-.hero{padding:40px 0 32px}
-header{flex-wrap:wrap}
-.rlg-name{font-size:15.5px}
-nav a{padding:7px 8px}
-}
-
-.blog-sec{padding:56px 0}
-.blog-eyebrow{font-size:12px;letter-spacing:.14em;text-transform:uppercase;opacity:.6;font-weight:700}
-.blog-sec h2{font-size:30px;margin:8px 0 6px}
-.blog-sub{opacity:.75;margin:0 0 22px;max-width:640px}
-.blog-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-@media(max-width:760px){.blog-grid{grid-template-columns:1fr}}
-.blog-card{display:block;border:1px solid var(--line,#e5e7eb);border-radius:14px;overflow:hidden;text-decoration:none;color:inherit;background:var(--card,#fff)}
-.blog-thumb{position:relative;height:132px;overflow:hidden;background:linear-gradient(135deg,#1e3a5f 0%,#152944 100%)}
-.blog-thumb img{width:100%;height:100%;object-fit:cover;display:block}
-.blog-chip{position:absolute;left:12px;bottom:12px;display:inline-block;background:rgba(255,255,255,.94);color:#111827;font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:5px 9px;border-radius:999px}
-.blog-body{padding:16px 16px 18px}
-.blog-body h3{font-size:17px;line-height:1.35;margin:0 0 8px}
-.blog-body p{font-size:14px;line-height:1.55;opacity:.78;margin:0 0 12px}
-.blog-meta{font-size:12px;opacity:.6}
-.blog-more{font-size:13px;font-weight:700;color:#1e3a5f}
-
-.news-block{margin-top:30px;border-top:1px solid var(--line,#e5e7eb);padding-top:22px}
-.news-head{font-size:15px;font-weight:800;margin:0 0 4px}
-.news-head span{font-weight:600;opacity:.55}
-.news-row{display:block;text-decoration:none;color:inherit;padding:12px 2px;border-bottom:1px solid var(--line,#e5e7eb)}
-.news-row:last-of-type{border-bottom:0}
-.news-title{display:block;font-size:15px;line-height:1.45;font-weight:600}
-.news-meta{display:block;font-size:12px;opacity:.6;margin-top:3px}
-.news-note{font-size:12px;opacity:.55;margin:10px 0 0}
-
-.card-link{display:block;text-decoration:none!important;color:inherit!important}
-.card-more{display:block;margin-top:10px;font-size:13px;font-weight:700;color:#1e3a5f}
-/* --- hero dark premium (variant A) --- */
-.hero.hero-a{position:relative;overflow:hidden;padding:64px 20px 132px;
- background:radial-gradient(560px 300px at 88% -10%,rgba(255,255,255,.20),transparent 60%),
- linear-gradient(160deg,#0d1a2a 0%,#1e3a5f 58%,#1e3a5f 100%);color:#fff}
-.hero.hero-a .hero-sky{position:absolute;left:0;right:0;bottom:0;width:100%;height:96px}
-.hero.hero-a .hero-in{position:relative;max-width:680px;margin:0 auto;text-align:left}
-.hero.hero-a .hero-pill{display:inline-block;font-size:12px;font-weight:800;letter-spacing:.12em;
- text-transform:uppercase;color:#fff;background:rgba(255,255,255,.14);
- border:1px solid rgba(255,255,255,.35);padding:8px 14px;border-radius:999px;margin:0 0 18px}
-.hero.hero-a h1{color:#fff;font-size:clamp(32px,8.5vw,46px);line-height:1.08;margin:0 0 14px}
-.hero.hero-a .hero-lede{color:rgba(255,255,255,.88);font-size:17px;line-height:1.55;margin:0 0 22px;max-width:56ch}
-.hero.hero-a .hero-chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 22px}
-.hero.hero-a .hero-chips a{color:#fff;text-decoration:none;font-size:13.5px;font-weight:700;
- background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.35);
- padding:9px 14px;border-radius:999px}
-.hero.hero-a .hero-cta{display:inline-block;background:#fff;color:#1e3a5f;font-weight:800;
- font-size:15px;text-decoration:none;padding:13px 22px;border-radius:12px}
-@media(max-width:480px){.hero.hero-a{padding:48px 18px 118px}}
-/* --- named logo image --- */
-.rlg-logo-img{height:44px;width:auto;max-width:240px;object-fit:contain;display:block}
-@media(max-width:480px){.rlg-logo-img{height:38px;max-width:200px}}</style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Common Corridor — Homes in Gurgaon</title>
+<meta name="description" content="Common Corridor, Gurgaon. Gurgaon homes — bungalows, floors and apartments.">
+<link rel="stylesheet" href="style.css">
 </head>
-<body id="top">
-<header><a class="brand" href="#top"><img class="rlg-logo-img" src="data:image/webp;base64,UklGRrAZAABXRUJQVlA4IKQZAACQVwCdASpAAWoAPlEkj0UjoiEUORXQOAUEsbdur4YZyJIqrrR6MfJ/cU+B1mde+WZ0X56v9j6lf7P6gv9h8sj1Hfuh6h/Nv/7H7d+7P+6eoZ/afS49V/0ROl7/u+Sr+L/6H+Jvgn/b/yc/dT15/Gvmv7P+TX93/7fOA6Z/4Xob/IPsf96/tX7VflL8W/37wb+G/9D6gv49/JP71/XP2t/vP7mesB23Wt/63/KeoF6s/Pv8z/ef3L/xfplfzv5Z+5X5v/ZP9T+W/0Afyr+e/6H+y/u9/hflv/d+F56D7AP9D/tX+8/wX7sfLH/L/8j/Q/5v/y/772y/oP+A/6P+C/0vyD/yb+of7L+7f5P/1/6L///+771vYT+4X//91/9of/+dqRJINyG8ip//ftcKRIo6a71U8PsLdyNNx1f3ge8tOa0Sa+RULIZ3nd7oqQV2oNf6LRsBWCevDlDxVzPBLqdeNHJ3Qvl15DpKUiGedu388P17olHmuTOOmmnRxyp7ZalYcG3Eoh5g/VF2Xl+6Mh1HBlsf9ZI5SN+Yd8PH1hQxHmLkpoZstNRzFnFshFOoSDCEq1yFvx03ee0onJR+aeMqbfEMNyMQ9T7XtYlTtS4HcrLRTO4rvraOY32RFmNHqA0IGhZpx0ai/85UdSnSWRNAOnHzWe6VAqJsofksBYDZUT7RZLxtmofWfOXtg1npyZlsXsF/vP+o+O8N9Kf9SKnmvdnFzcqwp7SQefOe+8XfnQVkrH8JH4sAkgYtc0UIDwCOhYpgFsgOFSwIJziG9eYD02UzZTPWaeesxLP4zYvOV2UJc21MtGoTbEx6xyugpHBbqHYr0B7WAUJnZefNIwY+21EDXaUAydlYrtL+D24JKspNH32mud6cxmru/ZEuH0/g6HrC0qDRdeBxfzvwetn2WaKgzzMrMmnfftcKRJINyG8ip+oAAP79wIAAAANMHxmP/0kAWsWLrfFq9v9IW3IrJ95ZxWD/R8prKE26zmG5pO3/TACKD7AE4MwSkqJ/527UwS3sV0h2v2JX4pnyDiOHX5RaB3czbD8jDc7jfXTuPRbbx1SCwkkglUk1WRdmMoPVUKiMb+fUPYZGiWJ0tvvBmztXZS3Yqh7MYP8oCBsLfCIcL/rAC3Rtg3bZ9Uy9S9AvEOFDM+JbqGfU48enpbXsBbpj+zcAIqUd0TEPJW6b407Y3eLnObZ459srCPAt1gsoYN3NUJcWxPg3+z6AICrDeIng/80U+d0nxUGwCogpenP4tVadAcQ7uHzKsb5pp58lql9B24J87Ks9mlCVvF7IPC9CxI0WWTO3TpG5IXXl4MP4Fo12nhnXr7mWlAjMIj9s70iUVfFfDLZgK3bC6ww+2o3cx7lFHjaBbHat3swDg50sDd/ryB/zSpT6/NpqxHHT95+aTmpMTJKQSK6vecDd5Kvnu1cujbbvhpBH67fNSXPW4/XSecSqwHiN2wID2mxGZwV90xh61K4SUv8gWt0Mf8e61Ih2V2MpaaVFBOgb9VNzpNWYndpPvTHu5O46OpN1BqSZ0a/N4KRVdxJBy088P57y4HWeVOeJR55OdTIqX0kbCr88pt4bboitj0O3XwqpTPzqDmyQxA025Gq0lqnKKglzqnl3bvfOqyebSGFyINoVB457XDCB8CTpYND2QoaKTTpITnZSthAPok6Yx+6ZCi33b4p7JXs5fF7gQSAPTZ9kwSGb01BVqIBUo1y/SLMR1uE7humpMTucm6VSurcECAtmnz3R/DcpyFqOoo5i3V3wt94+sD/MVf5/6Y8V1AsR971kY81pVO3oe4YvI/jRvi9jLED0EXSP+SWb2nnZ/1n1vQVBHP0uZ543BlAW0UEFdpN1lXrmt5sth8oyoeca/hCtN1ru03iPYQXWob1RyKb+rN7xPONo+9zwKfP+rGa31UW3gYP/Huh1GD6mnvdo/0q2XejUFKCeJ4vjnF2kHFMKz2hAT5vle9dhecC5H0ui10oh5Ve/hd+UJ+Qk3Js+v4ByXfpyz8lCKleynCGwddvzWFAcQ54ejkH0SpWamqqIeSI+lHd1n9gJDUAuocNqJqcelA1JO9bh8acjBJzsBsz7+dodwdCqF2taDKMk/117m8U9FUgVt73f8QhBATRAqIUlQ5Q5HY1p7dMXxqFwUqca7gmliNARFzWFoPRo+JEbU32H3Xyi6bjP+jvPBcx1e3cYShZDSYyuudgnUKSnEHbmCBoNr4Sxee105WoAmSnurAPGPFjJqIN5HoFmSMbNXyDnKFHXxMBFM9NHGPOUzFwhL1fCFZ8f1y2BJcb6iPqYAjWenav93HtUI2r83Pqr97PGESWxjLGv77rbNgHRJ38ENlbhJnWVfIfFduy1iudy+7g1Wl6gThwwUGKYnU9ATEW5p+Gbc91lg+2TKomTc8ShKlNe0hES32pR8MApHonAqJla5l68uZzGAXEsU1n7e3pUR+EMHRyyGrMwR9pXwG+rvax3HPAgeqKhsh+sv0u+1shnJ5wdH4SQdXFJk3UcaN6+HyHq0TeUup+iUui+jjF0NAfRKsPJF8b7v7LLnMPWp3I1pCF6/nJZsmsbyw9wbbkZXoLbW8NtmookrCv890mWC9t+F304Wv5+7k+/ppc8oX14otqXto9dM6yOBUbEADxeH09rAE9xijpOYhM1LdMEZfIYb0TdjD3fb+mqcu1QA5lrTJx1APyFVj7bS6rKx+bhk9TeVZNOxEY1p1sRr40PZgeUHlDiehnewpe6f35jaludLbFDvfJPAbb/AvgRNkvm+I5kkR8TqRn8Di2cpMx1sjKanYglBtyRMpvo09qttyD+fAaQKL5psmmxPpEUNNEpgCnYcSqeQR+paReCIHN9fm741I7U/1Slc7zRLrFKPKWoDM11g9cRgzA0oc2Le4YS+PNjXq5nNiPhQFCa8lQ11WOGQHE6LBy7XolRgyeHydhwq8JID9gkLF9jNtc6YTqkL6r++JQS6Vd7xc9BrNheCUHV9jdofnCFB9gWqmhtlqvmJzSvoBc2lh8YJz3KJXeF/ps+vOhj53yhS5NZay6VbiadKT3Q/HaCAnveQj4VW3FK/aRSz7yxXNVvrAeBQhiLVUlNtEHz65AsRxx0PG8jOS8UC2zI0CxOkCURXaLVoOcpLOJRvtT/PYTRUNYyUJddPAeqyXqb5WdWiV2M47CCiiAOrXY0hs5VSOSh5w2ILo6XK/0byUlSpMmaasinkLsj+4yD8KstNhtCYoiHuHDMtSOBu4JtRRY+DBA99GD3lofzrhyWD+T7DQh70aOwQC9/hzfT29LbsrfHyEzouGBen4TGqn0Q271ejxwtbqisgpsJEgHlLcmi1HGaGFjhjr6shZ6FA3+cFZ41iPRTPi4cCYED7BIC//ksgAgtCZNawLrLZK+S3PVmUQjB0dUpKOYpDG6FxqD+StsNlTDjtrwOft/Jm7Lut88Zm0VDbqHxIm+zRsqTD8J7DrGDvqMLYsYZALMzpDSnBK4NQiJnr8A79SbsmQZgOOHQ7PPtehlCVGoz/W4AjkdZfzk2NZdJoQqoHLMOm/fe+UG4d1pUHFJkHqUocLSAmOu77qosIfCiRzfp8Oan51nPSDvSs7hLpDrX6uz750GWibTVC2u6h8wVvOU5hc2AKhQWrHjZBpx64HKCUzLOEGJzVwmsTuf1S16eWyF8gzOkpqWEKpV8DjxmdJWph9ly+7rVI0kz2Orkkf7UIs/7Rc6Ok/ErU3Y2xuXC0lsgextChhcO3Ulna/fGOT9acONb/MBkd7NQ2y0li+vlrBJG/zBbfkj2+n6fSVUU/SysOrMUskutZ0Bi9xYngTVPyS7tgz9RSKcO5zJjHwY+m2iV2JJ9TuVdQfe0xm4E2lMSsoP4B5jjssXT1tf8A6tJcTskb/sU4wJxicXC6MBhz0DFyPoVGD0whexzD52Hd68top483STIanKWmhPLKMaxVeUbUbxZXpnNNZuf3q6O+Qm90yUDNRul0xWF2Xbt2hELqPIJP/DyKObYFMaeLfkgTrB8kc9Tdu5bwNiQK6zfZXNP3Kt1Gu4jNy8+7wRaLblfFN1KN59QpX+Cac84xY1UcEQVgMPYRw/Z+rSJzQj2ElFgYuEbIoykP0zoZoOuCqED8vif3yzLI8CNxexS/8y8llDG3GNS47dsjGM5spX8vziYzIWT/PZP/Te5w4Jk9uKCCg+SgQ6IUnYqQaoe2SIukvyhoFk+CtuzPtlIT1Y29+74yDRiKMDRF8t7eM0vbRH5n7XbVRs5WXd5IV/ydWcd4X5KJz15OGA5LtxvW5MgXCk2UwFnNosqRvFQ5LiRYRiDJwVZ/AlD0k54HZl9fib9VHghuMtDDaVpQci+S0+JR6u17HKa4bQDDvXL5neryc1nqnQ6vuU5JBWXii7Di54igfQiSyAJM958FnBPmFk9FSwJP30s4dsHRs8M2Olq3tYe+icS5xg9j6nCYKdez2Lv5nyOSmPCuUi2W0/OTlitlv8o+psu6rQCshvVaunBluCBewf1EtujYSUwpUfDyJj9B9Zzn7+lq/lWS+Rf99QJYs6oxTxaOtxNQYqDzcoleGF37H4CoY+hjhifcS3frzIlIUUM0sM/Vayi3EiUOUyIqlAiCPzuYV452tgfd4QKHeoBxCKkgetXgDniU9Qp9+7oa0lz8N4b831UjRG3Pap7iGkzMoA+OQV7yVfs4dzq7048Q+fq6pjdjcnU+RxZwYSQqqh3OPpMRmms6648Q/G3TrNgvvK60AaF06pCb3Qz7KrqphOLmXu/MdWca8wmI9rRnStAoUANobdRr0kf/zVySOdF+zMTqjOB9uAcUJWFpU87OJ5Xzi1LkgfmTMiHQ9iDyhzNjqzs6LzZqv2Axt4o+d8r9ZjtdGlWrsRC3cD0MASwnr80eb0p/LJufQXv0Hzi9Q2B/hYz8Dq2l0EAw8qxXCNp7wjLuCDb/dSkwo3spyYyg/sBV4CNvNQlnomn3XcRaNKDdyutn5Q2SeV33tW0c/E5Hecwxp/pQ7EkwdsFmQVDr5ko7mR3TexQCY14FdNfNMnh0mK5+o7GxsDuD0VYS0DKXxH3iwYhnGCaBCeVI1OTuMvM9OteQY4mrvscS97aR3cDMlUxFk1sY7se2I58z+VfL/SLpT+iHtagF/0+tnkWRTftvSvi0wVTJVY8rNZScnMa2VHV1X8rm2h55YWDpFL7FKL7NUf4OxLIV88Rtq7OdKuGg7HU0f9cHOL9+Ty1+6O+B16+0dXsY8TEonGq5DxBjxFcBa8nOwzZ+4QolmEWFud4eHrL1Wde+drc944gDVOI/nNECylN2DJTzmUAilpbete5KZ9dJDq58iTqBKiDhE+m8FAB9gt2qn9qE2ab/7ETfTlBKkkwZcNxNZW4wBywzFtGogoWzerNzDA4NsV++JVqX0sbLa+JbYZdXGOiT7b7VVQZRSYiseaHvvFVW0dq6Kvpn1ZfiyLqhrcb9SxwvwTc5X3NKEgl/ccCFPTEMK3jkGbNOj86zswfOk+9jzMKbtX4nAEClqjEpOqYyh78j92SX1xNkbKkITsZDVLR9fQclRVtFaiw0rFTQODwW4bqfPxSHm4lP4i7PqMBHHG5enrYo9dInFu3k+8h1IWNLn7qrxfJV52rolxlYmIuKwLh3d0L2X/7HTivPGhsSPrPqPItx5tG6qls0FCh2HwFdygq8x9mFKCaiaDFs1OBe/Rlg024gXUo8177RLwJUvlKzKgs+EdvSbavF3uZqXXNbFY2uJ90fuo1SpE3hUvo38cxR8pHvg+4YhSV5JMjYJwUZXQRiNTxYG9UNYW3gHpXrBO6PY9GCB/rX+mEyXTMsIj1kC972iY8etgOURDq5ksokUGgCJt1/pQI17GRwoKTHw8hW0gKF61UxgEhD+qr59h5DLIAavwT2UDHzpzNY4Ce+1SkXXTTRzHTeUP8W5xhcJ9lEudcKOpBR90cLlnOfzRlXynPKg0lQ4i05SZKhR8iYupuiiSgOx061hoya4JWTUUMroSrcv4D9S+SqvfeZwDMhVT2mDKrVLwKo6S2Wdtyp11bm5/gMEURev6N6pqxVOk3Aa84icUwm+qW8Eh5hYjBnTy7+gwybBZ6T6COQNjfKRySMmnjGXmedM9Yvl4p4nCPb7/DlqLxxpbEmP/Ad01R39y+zpmj28d3Bn+kBDpMpWJ7QDwHTdBbVqSFEMyinSFC+rZiabGi5ZzyU5eCTVYnC01XiURbfMvEqxejd24rQ88HWmaJ+ywtYLvI79KuJA++j9BRyPghL6SvlhaoS6mXRUV8XmrMY5b3vJ9AzzMmAU0RUNd9Q+shcZReZBrJPIrkDeoAsjpMRtBPEceij/B2DW/LdWJ+Y8VGnMhL8siFVjQSEcNv4Do6zp4Y61yGjN87V1xotjhSkiTFiZvLm04SDf7UxGAgcHt7SYfSE4gspF8Hx8Q8g83I4sMLyUsyCDD139KTTM5vG7Gxo7uQ6/UnpnqefdVsS9vD78YdC06ejqsXZh2u0LuD6BJbldV63lBouYzFHH0QiQMPByG648sVg8Wx6K7+JWNjvlZEtS+YUPXdEH4fRP3P2SA8j389zt9YPr3Y9WLEOb4awWKRDV4zp8UOZ9fQA5Ams3K2B8UYLDft3nNcLLlHsZoMlwZNXQ7RQfwakSb01X345e6okXA4tapPd0rh62OE0lyt8//Sp470UhyFAId7TvpC/Sh+GGrdCZ4NJK820kVj0wdoruXqi4z3Qd2x73nT/5WAgZhWJm5+EEnG61jxWH/SWnKthm449dhvmyEIX+MDVw2rGFdcrsTumM0e++37CTOcC/XhbIB67l3OKaOTBD/wRLX5yLyZ88wRcrsic82YEDtsmRrcy2lwVY4F8cfzW7tNDEz9ZuYaHfZwRMqhGCSTcWT3N9s+n+gUiL0bbEGqgFjS3nHT4N09qlpHuRfh9uLTP86g5kxe/mmzS1Q7BgYIfrKdLN3lwoxDNJFDQ3PmDVF+IsrZlMNV4PUGdA+xsjd1kKzbTvdrO2wnmbnuyhqeGIplmpQVNGdv6VkDAepEUVszN3LyK5qn1mKH/1FU1yJO6UqYtBglP4kpQHEPEPKxpsRxOtWNrVSvLWmyn5Bn1QPAmvMmkUZ/JX9wkSN1VF+0iPIK8XsrvEkGkJxkirH/H2ecaWxxDEDtv1gsuTQsx13+PmIS2ZzSOhX1s2JusHICShpCAxcWssVb7ecwvmOc7zFO5ZU0XQ8DzYYFna2/UOq/bR/hI5XCm/8tRMRkfG/oQxYgWYGMq2NLhfAikO29XSdQBUADKhtFdC09w9oCoPnWN/8jYKXTmysbsqgnm34SzgwZe3zjw7DdLnmdAK3TDKZ9zwL7bZdw/KNMab5YH61N9Spwla/xG2ThNmXXw0ze8xW1n78aZvCvLEQsJoa3GDCxkIJyXqX+jjN1zPvmOMSFqEMnRV77s/96OgBwy/8r2qTR7l1WciTmMGWNEvH/0m5kVvniSkwPLjzAAjI0TD0yEKO8FQ5Kifetl66x+f4Fbn9S6D6qiVpwp1JxHArD9KDnkGOutW7JPZustrKrAcJmdcjBkdE/eUKJVcHTLO65UKIgCrxcWn29XC9QonilrkbUA+hvC1YLBxT/Cvt35qLaSVwX+e+J7ZSpFHdS5NmHPnmtETVJDTCc1uPRyIu0ooYwdYjc386zY6hXsEtoBtoDHdfvBnPlFHPM7HMImhDRy10ktHArNiTDER4wBPG4wHHenn7rxNcgdP1lW7IgMQ3WksVCc5QcbBu0KVk40yzTs/ALJvCwBqEUtkn2GmyOG7Oq6I/Z2tpjToMna+12YWi0+euFgRCfWPbgdiPcwCD5knP7NzfodTP3BuPk/U1K3GAzD8Gb3md+WQDV8pvbKd1gCiEOFisLGTNxPCuxM3g00jq3Y3uDQeEF41W1sF3VzKT8ODHp8N68uHl5ewLmejUG3QkdRXFSUfYUtoH3moAc0hgjC5A2w1Kl4VfXUog54ethUxxV8ykIx7JnzTBVa8Kbl5B+m0soV1fhiQz174f5i+fbi6nhskp+OJdlSoeMmkJTrtLqLHmla8yeW9czWNII+fODOLLYJidmbs0VSaXWTM7pVRsgRRnRiHMOIe6xQdsv8SDBpLDepkKLJyjiXvgNqCrDNh+fcGO9lMqWtvuSX/0Zgb9LOUxTbV6dDuvYoTOOkTbXtEawdgOIk+cmLx5ksKmXTHHpk0hQ+JL3a6ZHZXZUGkRBR1DbdblvloEEUUoMj/Xf+SsJZdje+O0KRu9TjX+9KDb3XxXdXLETjwRwssPLpiJHXDyRFTDZr06o95Nc8db6WZSmtqHaFM95koZDn8BaI8XDUgjKF7xqoiBVGDlhw5ADxHp8rP7t+xjnLS9fw/ir9XjmtUC5sDIeZpqN6vs3HwahqM/uA1FHOg9WFesu/hRoi7hKZ5ZLrXz0OaQELXQjM4Zx8UohCWhXat8JmVEEX3tskhYP+dPNSq6IasQcP88X4sdNVpuQ39kL1JWh+kQo+jxf4trHLqR0VXyLYaJc+tX7v7U4Us5a7TbwDgiCvaYnxoUtD9VZwH9KipTUpfXzArBW5yV7AvvE0epawUZreBHDy/F+lTZCCZ7bjzDv8tlYyDrWEvmqqz9d/cYv3yQxncV7nIxpEpidAsOy0hKT4F44KNmNhHvadbRyq9umEIWO7H3dHN1rde7IvVAmc1sUadVhELJrbaIXClreun2wGqCxylbjjOJp3yRmktfINQAAAAAexgAAAAAAAAA=" alt="Common Corridor logo"></a><span class="hdr-icons"><a class="hdr-ic hdr-call" href="tel:+919310028616" aria-label="Call"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.02-.24 11.4 11.4 0 0 0 3.57.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1 11.4 11.4 0 0 0 .57 3.57 1 1 0 0 1-.25 1.02z"/></svg></a><a class="hdr-ic hdr-wa" href="https://wa.me/919310028616" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg></a></span></header>
-<nav><div class="navwrap"><a href="#top">Home</a><a href="#about">About</a><a href="#services">Services</a><a href="#contact">Contact</a></div><a href="#insights">Insights</a></nav>
-<main>
-<section class="hero hero-a"><svg class="hero-sky" viewBox="0 0 1200 120" preserveAspectRatio="none" aria-hidden="true" fill="#ffffff" opacity="0.10"><rect x="0" y="73" width="54" height="47"/><rect x="64" y="83" width="37" height="37"/><rect x="118" y="80" width="68" height="40"/><rect x="195" y="85" width="71" height="35"/><rect x="284" y="65" width="66" height="55"/><rect x="354" y="37" width="39" height="83"/><rect x="403" y="62" width="38" height="58"/><rect x="446" y="38" width="69" height="82"/><rect x="519" y="77" width="70" height="43"/><rect x="596" y="85" width="71" height="35"/><rect x="680" y="42" width="71" height="78"/><rect x="755" y="87" width="48" height="33"/><rect x="815" y="55" width="42" height="65"/><rect x="867" y="77" width="43" height="43"/><rect x="923" y="69" width="53" height="51"/><rect x="981" y="68" width="71" height="52"/><rect x="1061" y="84" width="40" height="36"/><rect x="1114" y="66" width="37" height="54"/><rect x="1162" y="38" width="68" height="82"/></svg><div class="hero-in"><p class="hero-pill">Real Estate Agent &middot; Gurgaon</p><h1>Common Corridor</h1><p class="hero-lede">Residential property in Gurgaon — buy, sell and rent with local guidance, from first shortlist to final paperwork.</p><div class="hero-chips"><a href="#services">Buy a Property</a><a href="#services">Sell Your Property</a><a href="#services">Rent &amp; Lease</a></div><a class="hero-cta" href="#contact">Send an enquiry &rarr;</a></div></section>
-<section id="about">
-<h2>About Common Corridor</h2>
-<p>Common Corridor is a real estate agency based in Gurgaon. We work with buyers, sellers and tenants on residential property across the area — helping with shortlists, site visits and the paperwork that follows.</p>
-<p>Our office is at FF91, Emerald Plaza, Golf Course Ext. Rd, Gurugram, 122101. Timings: call for timings.</p>
-</section>
-<section id="services">
-<h2>Services</h2>
-<div class="grid3">
-<a class="card-link" href="buy.html"><div class="card"><span class="tag">Buy</span><h3>Buy a Property</h3><p>Flats, builder floors, houses and plots in Gurgaon — shortlisted to your budget and location, with site visits arranged.</p><span class="card-more">Learn more &rarr;</span></div></a>
-<a class="card-link" href="sell.html"><div class="card"><span class="tag">Sell</span><h3>Sell Your Property</h3><p>Present your property to genuine buyers, handle enquiries and visits, and support the negotiation and paperwork until the sale is done.</p><span class="card-more">Learn more &rarr;</span></div></a>
-<a class="card-link" href="rent.html"><div class="card"><span class="tag">Rent</span><h3>Rent &amp; Lease</h3><p>Rental homes for tenants and owners — shortlists, visits and clear rental terms, for homes and commercial space.</p><span class="card-more">Learn more &rarr;</span></div></a>
-</div>
-</section>
-<section id="areas">
-<h2>Areas Served</h2>
-<div class="chips"><span class="chip">Gurgaon</span><span class="chip">Golf Course Ext. Road</span><span class="chip">Emerald Plaza</span></div>
-</section>
-<section id="process">
-<h2>How It Works</h2>
-<div class="steps">
-<div class="step"><b>1. Share your requirement</b><span>Tell us your budget, location and what you need.</span></div>
-<div class="step"><b>2. Get shortlisted options</b><span>We share options that actually fit — not everything available.</span></div>
-<div class="step"><b>3. Visit &amp; decide</b><span>See the shortlisted properties in person before you decide.</span></div>
-<div class="step"><b>4. Close with support</b><span>We help with negotiation and paperwork through to completion.</span></div>
-</div>
+<body>
+
+<header>
+  <div class="head-in">
+    <a class="brand" href="#top"><span class="site-logo" role="img" aria-label="Common Corridor logo"></span></a>
+    <nav>
+      <a href="#top">Home</a>
+      <a href="#listings">Listings</a>
+      <a href="#areas">Areas</a>
+      <a href="#insights">Insights</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <span class="hdr-icons">
+      <a class="hdr-ic hdr-call" href="tel:+919310028616" aria-label="Phone"></a>
+      <a class="hdr-ic hdr-wa" href="https://wa.me/919310028616?text=Hello%20Common%20Corridor%2C%20I%20am%20looking%20for%20a%20property.%20Please%20help%20me%20with%20options." target="_blank" rel="noopener" aria-label="WhatsApp"></a>
+    </span>
+  </div>
+</header>
+
+<section class="hero" id="top" style="padding:0">
+  <img class="hero-bg" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Gurgaon_skyline.jpg/1280px-Gurgaon_skyline.jpg" alt="Gurgaon skyline" onerror="this.remove()">
+  <div class="hero-shade"></div>
+  <div class="hero-in">
+    <span class="pill">Gurgaon</span>
+    <h1>Find your home in Gurgaon</h1>
+    <p class="lede">Bungalows, floors and apartments in Gurgaon&rsquo;s best neighbourhoods &mdash; handpicked, visited and verified before we show them to you.</p>
+    <div class="search">
+      <div class="togs">
+        <button type="button" class="tog on" data-mode="sale" onclick="setMode('sale')">Buy</button>
+        <button type="button" class="tog" data-mode="rent" onclick="setMode('rent')">Rent</button>
+      </div>
+      <div class="srow">
+        <input id="q" type="text" placeholder="Search an area &mdash; Gurgaon, Golf Course Ext. Road, Emerald Plaza&hellip;" oninput="applyFilter()">
+        <button type="button" class="btn" onclick="goSearch()">Search</button>
+      </div>
+    </div>
+  </div>
 </section>
 
-<section class="blog-sec" id="insights"><div class="wrap">
-<div class="blog-eyebrow">Insights &amp; News</div>
-<h2>Insights &amp; News</h2>
-<p class="blog-sub">Practical guides and market updates from Common Corridor — written for buyers and sellers in Gurgaon.</p>
-<div class="blog-grid">
-<a class="blog-card" href="blog/property-registration-delhi.html">
-<div class="blog-thumb"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Legal_Contract_%26_Signature_-_Warm_Tones.jpg/1280px-Legal_Contract_%26_Signature_-_Warm_Tones.jpg" alt="Signing a legal contract" loading="lazy" onerror="this.remove()"><span class="blog-chip">Legal Guide</span></div>
-<div class="blog-body"><h3>Property Registration in Gurgaon: Documents You Will Need</h3>
-<p>The sale deed, stamp duty, and the registration visit — what the process actually involves, in plain language.</p>
-<div class="blog-meta">3 Dec 2026 &middot; 4 min read</div>
-<div class="blog-more">Read article &rarr;</div></div></a><a class="blog-card" href="blog/delhi-ncr-market-update.html">
-<div class="blog-thumb"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/New_Delhi_skyline_at_dusk.jpg/1280px-New_Delhi_skyline_at_dusk.jpg" alt="New Delhi skyline at dusk" loading="lazy" onerror="this.remove()"><span class="blog-chip">Market Update</span></div>
-<div class="blog-body"><h3>Delhi NCR Property Market: What Buyers Should Know in December 2026</h3>
-<p>What is shaping the Delhi NCR market right now, and what should a buyer watch before deciding?</p>
-<div class="blog-meta">3 Dec 2026 &middot; 4 min read</div>
-<div class="blog-more">Read article &rarr;</div></div></a><a class="blog-card" href="blog/home-loan-basics.html">
-<div class="blog-thumb"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Aurora_electronic_calculator_DT210_08.jpg/1280px-Aurora_electronic_calculator_DT210_08.jpg" alt="A calculator" loading="lazy" onerror="this.remove()"><span class="blog-chip">Finance</span></div>
-<div class="blog-body"><h3>Home Loans in India: The Basics Every First-Time Buyer Should Know</h3>
-<p>Eligibility, EMI, fixed vs floating, and the documents banks ask for — the home loan, explained simply.</p>
-<div class="blog-meta">4 Dec 2026 &middot; 6 min read</div>
-<div class="blog-more">Read article &rarr;</div></div></a>
-</div><div class="news-block"><div class="news-head">Latest News <span>&middot; Real estate, Gurgaon</span></div><a class="news-row" href="https://news.google.com/rss/articles/CBMi2gFBVV95cUxNVzc5M2xldWR5Q3B5bTZYaG5uOU1jNThOTTF0dTFpa1YxTVBCRkx2XzJDYkFiSXhndXJuT0ZNRWRPSXp6Rmg0bll1ZUF0ZHI1eEI5anpyeExKbnNLQXZnNjlIZlF3WjJrWTlaTHBYRWw0dThuQVFSSjlnclpYdW9nTVdubmh0ZU9CWE8wWmNpRG84WEt4eWJuMEMxWUFyLVdqb29QZ05uY2hDVWw0Rm15WXROTWFoMzJFRXV3RV9ha0Rpb3Vpa2RmTDMzSUJrdXZvZ2o1cW5DVU5rUQ?oc=5" target="_blank" rel="noopener"><span class="news-title">Luxury Housing Takes Centre Stage as NCR Developers Focus on Premium and Luxury Residential Supply</span><span class="news-meta">indiagazette.com &middot; 25 Nov 2026</span></a><a class="news-row" href="https://news.google.com/rss/articles/CBMi2AFBVV95cUxOMTl4TzlqcWFDMXplZTlIRVJUMWY2OGxsYlMyai11Z2w3bnRNM0lUdVFTWFpzM2EweWdneUljajdkdGJydVFqdk4xaktaWTRab2puUFFqQ2oxLVJob3hHMG5XTmdlU0xTRzc5N3Q5ZU5wNExyUFhQMnE3MXFaUVBlZDVfMlRPbllseVQwOTRqRW00VUIydTZpRVd4N1dsenE5MWFSckE3Vk13S0dQQmpkTVlEdmUybzFRQ1dXNnJMcGpwZm9rUGlaVy1OQTNCWVcxMUpkQzh5UmnSAd4BQVVfeXFMT1hydVl0b0dBZURFcU5YelNGWmw2NFY0bjJaS01MWTAwa0tuQmRqQ2t1U2NRQ3FiRTc5VW1VWkdyU0xUNTBWc0pKRFZPVUcwTHY4QlBib213MVhrRUpzb0x6dTIxSWRYQXhuT21vUXgwWDBxVUxBZ1N5OWxUaGJYNWxpOGJEaUxOZDN0dFJiSF9xbU9USzZ1NkdpLThlVjE4RTdSUWVpcGtsOEtVTndGM2VfYmctREJHTEtaM05fUjIyLTVORTdxeTBWRTNYSVBKS28wZ0F5SU5YN3ZGS253?oc=5" target="_blank" rel="noopener"><span class="news-title">Signature Global secures development rights over 10.18-acre land in Sohna</span><span class="news-meta">ET Realty &middot; 20 Nov 2026</span></a><a class="news-row" href="https://news.google.com/rss/articles/CBMi1gFBVV95cUxNTWlQelVlVG9EaGZIZU9WcnFFLUpXdjktY3NOdDg4a1ZTZzdqVlcybERmZkI3QVpHOE1veWdJZ0hPalFTSk52dWFkLVg3Q1Azem9wTDN0TWU0cGZuSG1kQ05IOVhtN1hBVU9ZZ1NDdmoxcVNQSVRGaEhzYUhRaDd0eU1pOW1sdXN5NEpfX0MxclFRLUU3amZxbmw2VnFvZjJuM0FvTTJZTUJ2RzJBY1BnMTM3SzdMX2ttR2JqRGpGR3MzWGdwc0NXM09fLUo1VjNaVkppUGt3?oc=5" target="_blank" rel="noopener"><span class="news-title">Hines and Conscient to invest INR 1,000 crore in Gurugram housing project Elevate Vista</span><span class="news-meta">PropNewsTime &middot; 5 Dec 2026</span></a><p class="news-note">News from leading publications &mdash; tap any story to read the full article.</p></div></div></section>
-<section id="contact">
-<h2>Contact</h2>
-<p>Share your requirement and we will get back to you. Your enquiry opens ready to send on WhatsApp.</p>
-<form id="enquiryForm">
-<label for="fName">Your name</label>
-<input id="fName" name="name" type="text" required autocomplete="name" placeholder="Your full name">
-<label for="fPhone">Your phone number</label>
-<input id="fPhone" name="phone" type="tel" required autocomplete="tel" placeholder="Your mobile number">
-<label for="fInterest">I am interested in</label>
-<select id="fInterest" name="interest"><option>Buying a property</option><option>Selling a property</option><option>Renting a property</option></select>
-<label for="fMsg">Your requirement</label>
-<textarea id="fMsg" name="message" required placeholder="Budget, preferred location, type of property…"></textarea>
-<button class="btn" type="submit">Send Enquiry via WhatsApp</button>
-</form>
-<div class="cdetails">
-<p><strong>Office:</strong> FF91, Emerald Plaza, Golf Course Ext. Rd, Gurugram, 122101</p>
-<p><strong>Phone:</strong> +91 93100 28616</p>
-<p><strong>Timings:</strong> Call for timings</p>
+<div class="trust">
+  <div class="trust-in">
+    <span><b>Gurgaon</b> specialist</span>
+    <span><b>3 areas</b> served</span>
 </div>
+</div>
+
+<div class="bsr"><a href="buy.html">Buy a Property</a><a href="sell.html">Sell Your Property</a><a href="rent.html">Rent &amp; Lease</a></div>
+
+<section id="listings">
+  <div class="wrap">
+    <h2>Featured Listings</h2>
+    <p class="sub">Demo listings shown to preview the design &mdash; your real properties will replace these after you share them.</p>
+    <div class="grid">
+      <article class="lcard" data-type="sale" data-area="Gurgaon" onclick="location.href='listings/l1.html'">
+        <a class="thumb" href="listings/l1.html"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Mid-century_modern_house_in_Palm_Springs.jpg/1280px-Mid-century_modern_house_in_Palm_Springs.jpg" alt="Sample photo: modern house exterior" loading="lazy" onerror="this.remove()"><span class="badge">For Sale</span><span class="badge demo">Demo</span></a>
+        <div class="lbody"><h3><a href="listings/l1.html">3 BHK Independent House — Gurgaon</a></h3><p class="specs">3 beds · 3 baths · 240 sq yd</p><p class="price">Price on request</p><a class="wa-btn" href="https://wa.me/919310028616?text=Hello%20Common%20Corridor%2C%20I%27m%20interested%20in%20the%203%20BHK%20Independent%20House%20in%20Gurgaon%20%28For%20Sale%29.%20Please%20share%20details." onclick="event.stopPropagation()" target="_blank" rel="noopener">Enquire on WhatsApp</a></div>
+      </article>
+      <article class="lcard" data-type="sale" data-area="Golf Course Ext. Road" onclick="location.href='listings/l2.html'">
+        <a class="thumb" href="listings/l2.html"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/This_house_is_sold%21.jpg/1280px-This_house_is_sold%21.jpg" alt="Sample photo: house with sold sign" loading="lazy" onerror="this.remove()"><span class="badge">For Sale</span><span class="badge demo">Demo</span></a>
+        <div class="lbody"><h3><a href="listings/l2.html">4 BHK Bungalow — Golf Course Ext. Road</a></h3><p class="specs">4 beds · 4 baths · 400 sq yd</p><p class="price">Price on request</p><a class="wa-btn" href="https://wa.me/919310028616?text=Hello%20Common%20Corridor%2C%20I%27m%20interested%20in%20the%204%20BHK%20Bungalow%20in%20Golf%20Course%20Ext.%20Road%20%28For%20Sale%29.%20Please%20share%20details." onclick="event.stopPropagation()" target="_blank" rel="noopener">Enquire on WhatsApp</a></div>
+      </article>
+      <article class="lcard" data-type="rent" data-area="Emerald Plaza" onclick="location.href='listings/l3.html'">
+        <a class="thumb" href="listings/l3.html"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Abay_130_residential_complex_facade_at_Abay_Avenue_130k3_in_Almaty.jpg/1280px-Abay_130_residential_complex_facade_at_Abay_Avenue_130k3_in_Almaty.jpg" alt="Sample photo: residential complex facade" loading="lazy" onerror="this.remove()"><span class="badge rent">For Rent</span><span class="badge demo">Demo</span></a>
+        <div class="lbody"><h3><a href="listings/l3.html">2 BHK Apartment — Emerald Plaza</a></h3><p class="specs">2 beds · 2 baths · 1,450 sq ft</p><p class="price">Price on request</p><a class="wa-btn" href="https://wa.me/919310028616?text=Hello%20Common%20Corridor%2C%20I%27m%20interested%20in%20the%202%20BHK%20Apartment%20in%20Emerald%20Plaza%20%28For%20Rent%29.%20Please%20share%20details." onclick="event.stopPropagation()" target="_blank" rel="noopener">Enquire on WhatsApp</a></div>
+      </article>
+      <article class="lcard" data-type="sale" data-area="Gurgaon" onclick="location.href='listings/l4.html'">
+        <a class="thumb" href="listings/l4.html"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/House_facade_in_%C3%8Ele_d%27Orl%C3%A9ans%2C_Quebec_city%2C_Quebec%2C_Canada202204-23.jpg/1280px-House_facade_in_%C3%8Ele_d%27Orl%C3%A9ans%2C_Quebec_city%2C_Quebec%2C_Canada202204-23.jpg" alt="Sample photo: house facade" loading="lazy" onerror="this.remove()"><span class="badge">For Sale</span><span class="badge demo">Demo</span></a>
+        <div class="lbody"><h3><a href="listings/l4.html">3 BHK Independent Floor — Gurgaon</a></h3><p class="specs">3 beds · 3 baths · 210 sq yd</p><p class="price">Price on request</p><a class="wa-btn" href="https://wa.me/919310028616?text=Hello%20Common%20Corridor%2C%20I%27m%20interested%20in%20the%203%20BHK%20Independent%20Floor%20in%20Gurgaon%20%28For%20Sale%29.%20Please%20share%20details." onclick="event.stopPropagation()" target="_blank" rel="noopener">Enquire on WhatsApp</a></div>
+      </article>
+      <article class="lcard" data-type="rent" data-area="Golf Course Ext. Road" onclick="location.href='listings/l5.html'">
+        <a class="thumb" href="listings/l5.html"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/New_Delhi_skyline_at_dusk.jpg/1280px-New_Delhi_skyline_at_dusk.jpg" alt="Sample photo: New Delhi skyline at dusk" loading="lazy" onerror="this.remove()"><span class="badge rent">For Rent</span><span class="badge demo">Demo</span></a>
+        <div class="lbody"><h3><a href="listings/l5.html">3 BHK Apartment — Golf Course Ext. Road</a></h3><p class="specs">3 beds · 2 baths · 2,100 sq ft</p><p class="price">Price on request</p><a class="wa-btn" href="https://wa.me/919310028616?text=Hello%20Common%20Corridor%2C%20I%27m%20interested%20in%20the%203%20BHK%20Apartment%20in%20Golf%20Course%20Ext.%20Road%20%28For%20Rent%29.%20Please%20share%20details." onclick="event.stopPropagation()" target="_blank" rel="noopener">Enquire on WhatsApp</a></div>
+      </article>
+      <article class="lcard" data-type="sale" data-area="Emerald Plaza" onclick="location.href='listings/l6.html'">
+        <a class="thumb" href="listings/l6.html"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Marine_House_Facade%2C_Fremantle%2C_May_2026_01.jpg/1280px-Marine_House_Facade%2C_Fremantle%2C_May_2026_01.jpg" alt="Sample photo: modern house facade" loading="lazy" onerror="this.remove()"><span class="badge">For Sale</span><span class="badge demo">Demo</span></a>
+        <div class="lbody"><h3><a href="listings/l6.html">4 BHK Builder Floor — Emerald Plaza</a></h3><p class="specs">4 beds · 3 baths · 350 sq yd</p><p class="price">Price on request</p><a class="wa-btn" href="https://wa.me/919310028616?text=Hello%20Common%20Corridor%2C%20I%27m%20interested%20in%20the%204%20BHK%20Builder%20Floor%20in%20Emerald%20Plaza%20%28For%20Sale%29.%20Please%20share%20details." onclick="event.stopPropagation()" target="_blank" rel="noopener">Enquire on WhatsApp</a></div>
+      </article>
+</div>
+    <p id="nores">No homes match that search yet &mdash; send an enquiry and we will find options for you.</p>
+  </div>
 </section>
-</main>
-<footer>
-<div class="fw"><strong>Common Corridor</strong> &middot; Gurgaon<br>
-FF91, Emerald Plaza, Golf Course Ext. Rd, Gurugram, 122101<br>
-Phone: +91 93100 28616 &middot; &copy; 2026 Common Corridor</div>
-</footer>
+
+<section class="how">
+  <div class="wrap">
+    <div class="how-grid">
+      <div>
+        <h2>How it works</h2>
+        <p class="sub">Three simple steps from first message to keys in hand.</p>
+        <div class="step"><span class="num">1</span><div><h3>Share your requirement</h3><p>Budget, area, bedrooms &mdash; tell us on WhatsApp or through the form below.</p></div></div>
+        <div class="step"><span class="num">2</span><div><h3>Visit handpicked homes</h3><p>We shortlist only homes that match, and walk you through them ourselves.</p></div></div>
+        <div class="step"><span class="num">3</span><div><h3>Close with clear paperwork</h3><p>Sale deed, registration and payments &mdash; explained in plain words, nothing hidden.</p></div></div>
+      </div>
+      <figure class="how-img">
+        <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Legal_Contract_%26_Signature_-_Warm_Tones.jpg/1280px-Legal_Contract_%26_Signature_-_Warm_Tones.jpg" alt="Signing property documents" loading="lazy" onerror="this.remove()">
+        <figcaption>Clear paperwork, every time.</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section id="areas">
+  <div class="wrap">
+    <h2>Areas we cover</h2>
+    <p class="sub">Gurgaon&rsquo;s best neighbourhoods, street by street.</p>
+    <div class="chips">
+      <span class="chip"><b>Gurgaon</b></span>
+      <span class="chip"><b>Golf Course Ext. Road</b></span>
+      <span class="chip"><b>Emerald Plaza</b></span>
+</div>
+  </div>
+</section>
+
+<section class="ins" id="insights">
+  <div class="wrap">
+    <h2>Insights &amp; guides</h2>
+    <p class="sub">Practical reading for buyers and sellers in Gurgaon.</p>
+    <div class="grid">
+      <a class="icard" href="blog/property-registration-delhi.html"><span class="cat">Legal Guide</span><h3>Property Registration in Gurgaon: Documents You Will Need</h3><p>The sale deed, stamp duty, and the registration visit — what the process actually involves, in plain language.</p><span class="more">Read article &rarr;</span></a>
+      <a class="icard" href="blog/delhi-ncr-market-update.html"><span class="cat">Market Update</span><h3>Delhi NCR Property Market: What Buyers Should Know in December 2026</h3><p>What is shaping the Delhi NCR market right now, and what should a buyer watch before deciding?</p><span class="more">Read article &rarr;</span></a>
+      <a class="icard" href="blog/home-loan-basics.html"><span class="cat">Finance</span><h3>Home Loans in India: The Basics Every First-Time Buyer Should Know</h3><p>Eligibility, EMI, fixed vs floating, and the documents banks ask for — the home loan, explained simply.</p><span class="more">Read article &rarr;</span></a>
+</div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <h2>Get in touch</h2>
+    <p class="sub">Tell us what you are looking for and we will build your shortlist.</p>
+    <div class="contact-grid">
+      <form onsubmit="return sendEnquiry(event)">
+        <label for="fname">Your name</label>
+        <input id="fname" type="text" required placeholder="Full name">
+        <label for="fphone">Phone number</label>
+        <input id="fphone" type="tel" required placeholder="+91">
+        <label>Interested in</label>
+        <div class="ipills">
+          <button type="button" class="ipill on" data-v="Buying a home" onclick="setInt(this)">Buying a home</button>
+          <button type="button" class="ipill" data-v="Selling a property" onclick="setInt(this)">Selling a property</button>
+          <button type="button" class="ipill" data-v="Renting a home" onclick="setInt(this)">Renting a home</button>
+        </div>
+        <label for="fmsg">Message</label>
+        <textarea id="fmsg" rows="4" placeholder="Area, budget, bedrooms&hellip;"></textarea>
+        <button class="btn" type="submit">Send enquiry on WhatsApp</button>
+      </form>
+      <div class="cinfo">
+        <h3>Visit or reach us</h3>
+        <p><b>Office:</b> FF91, Emerald Plaza, Golf Course Ext. Rd, Gurugram, 122101</p>
+        <p><b>Phone:</b> +91 93100 28616</p>
+</div>
+    </div>
+  </div>
+</section>
+
+<footer><b>Common Corridor</b> &middot; Gurgaon &middot; +91 93100 28616</footer>
+
+<a class="fab" href="https://wa.me/919310028616?text=Hello%20Common%20Corridor%2C%20I%20am%20looking%20for%20a%20property.%20Please%20help%20me%20with%20options." target="_blank" rel="noopener" aria-label="Chat on WhatsApp"></a>
+
 <script>
-document.getElementById('enquiryForm').addEventListener('submit', function(e) {
-  e.preventDefault();
-  var name = document.getElementById('fName').value.trim();
-  var phone = document.getElementById('fPhone').value.trim();
-  var interest = document.getElementById('fInterest').value;
-  var msg = document.getElementById('fMsg').value.trim();
-  var text = 'Hello Common Corridor, my name is ' + name + ' (' + phone + '). I am interested in ' + interest + '. ' + msg;
-  window.open('https://wa.me/919310028616?text=' + encodeURIComponent(text), '_blank');
-});
+var mode='sale', interest='Buying a home';
+function setMode(m){mode=m;document.querySelectorAll('.tog').forEach(function(b){b.classList.toggle('on',b.dataset.mode===m)});applyFilter();}
+function applyFilter(){var q=document.getElementById('q').value.toLowerCase().trim(),n=0;document.querySelectorAll('.lcard').forEach(function(c){var ok=c.dataset.type===mode&&(!q||c.dataset.area.toLowerCase().indexOf(q)>-1);c.style.display=ok?'':'none';if(ok)n++;});document.getElementById('nores').style.display=n?'none':'block';}
+function goSearch(){applyFilter();document.getElementById('listings').scrollIntoView({behavior:'smooth'});}
+function setInt(b){interest=b.dataset.v;document.querySelectorAll('.ipill').forEach(function(p){p.classList.toggle('on',p===b)});}
+function sendEnquiry(e){e.preventDefault();var t='Hello Common Corridor, I am '+document.getElementById('fname').value+' ('+document.getElementById('fphone').value+'). I am interested in '+interest+'. '+document.getElementById('fmsg').value;window.open('https://wa.me/919310028616?text='+encodeURIComponent(t),'_blank');return false;}
 </script>
 </body>
 </html>
