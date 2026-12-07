@@ -1,221 +1,174 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Mahi Properties and Builders | Real Estate Agent in Gurgaon</title>
-<meta name="description" content="Mahi Properties and Builders — real estate agent in Gurgaon, Gurgaon. Buy, sell or rent property with local guidance.">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "RealEstateAgent", "name": "Mahi Properties and Builders", "telephone": "+919899029507", "address": {"@type": "PostalAddress", "streetAddress": "G 69A, opposite Ansal Plaza, Gurugram, 122017", "addressLocality": "Gurugram", "addressRegion": "Haryana", "addressCountry": "IN"}}</script>
-<style>
-/* --- logo + header icons --- */
-.rlg-badge{display:inline-flex;align-items:center;justify-content:center;width:38px;height:38px;border-radius:10px;color:#fff;font-weight:800;font-size:15px;flex:0 0 auto}
-.brand{display:inline-flex;align-items:center;gap:10px;text-decoration:none;color:inherit}
-.rlg-word{display:flex;flex-direction:column;line-height:1.15}
-.rlg-name{font-weight:800;font-size:17px}
-.rlg-sub{font-size:12px;color:#6b7280}
-.hdr-icons{display:inline-flex;gap:8px;margin-left:auto}
-.hdr-ic{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:50%;color:#fff;text-decoration:none;flex:0 0 auto}
-.hdr-ic svg{width:15px;height:15px;display:block}
-.hdr-call{background:#713f12}
-.hdr-wa{background:#25D366}
-header{display:flex;align-items:center;gap:10px;padding:12px 16px;border-bottom:1px solid #e5e7eb}
-.brand{min-width:0}
-.rlg-word{min-width:0}
-.rlg-name{overflow-wrap:anywhere}
-.rlg-sub{overflow-wrap:anywhere}
-:root{--primary:#713f12;--dark:#78350f;--ink:#111827;--muted:#6b7280;--bg:#f8fafc;--line:#e5e7eb}
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--ink);background:#fff;line-height:1.6;overflow-x:hidden}
-a{color:var(--primary)}
-.wrap{max-width:960px;margin:0 auto;padding:0 20px}
-nav{border-bottom:1px solid var(--line)}
-nav .wrap{display:flex;gap:4px;flex-wrap:wrap;padding-top:0;padding-bottom:0}
-nav a{text-decoration:none;color:var(--ink);font-size:14px;font-weight:600;padding:10px 12px 10px 0;margin-right:8px}
-nav a:hover{color:var(--primary)}
-.hero{background:linear-gradient(135deg,var(--primary),var(--dark));color:#fff;padding:56px 0 48px}
-.hero h1{font-size:32px;line-height:1.2;overflow-wrap:anywhere}
-.hero .area{font-size:16px;opacity:.92;margin-top:8px}
-.hero p.lede{margin-top:14px;font-size:16px;max-width:640px;opacity:.95}
-.rating{display:inline-block;margin-top:16px;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35);padding:6px 12px;border-radius:999px;font-size:13px;font-weight:600}
-section{padding:44px 0}
-section.alt{background:var(--bg)}
-h2{font-size:24px;line-height:1.3;margin-bottom:14px;overflow-wrap:anywhere}
-p{margin-bottom:12px}
-.muted{color:var(--muted)}
-.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:8px}
-.card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:20px;min-width:0}
-.card h3{font-size:17px;margin-bottom:8px;overflow-wrap:anywhere}
-.card p{font-size:14px;color:#374151;margin-bottom:0}
-.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
-.chip{background:#fff;border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:13px;font-weight:600}
-.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;counter-reset:step;margin-top:8px}
-.step{background:#fff;border:1px solid var(--line);border-radius:12px;padding:20px;min-width:0}
-.step .num{width:30px;height:30px;border-radius:50%;background:var(--primary);color:#fff;font-weight:800;font-size:14px;display:flex;align-items:center;justify-content:center;margin-bottom:10px}
-.step h3{font-size:15px;margin-bottom:6px}
-.step p{font-size:13px;color:#374151;margin-bottom:0}
-.contact-grid{display:grid;grid-template-columns:1fr 1.2fr;gap:28px;align-items:start}
-.info p{font-size:15px}
-form{background:#fff;border:1px solid var(--line);border-radius:12px;padding:22px}
-label{display:block;font-size:13px;font-weight:700;margin:0 0 5px}
-input,textarea{width:100%;border:1px solid #d1d5db;border-radius:8px;padding:11px 12px;font-size:15px;font-family:inherit;margin-bottom:14px;min-width:0}
-input:focus,textarea:focus{outline:2px solid var(--primary);outline-offset:1px;border-color:var(--primary)}
-textarea{min-height:96px;resize:vertical}
-.btn{display:inline-block;width:100%;background:var(--primary);color:#fff;border:0;border-radius:8px;padding:13px 16px;font-size:15px;font-weight:700;cursor:pointer;font-family:inherit}
-.btn:hover{background:var(--dark)}
-.fine{font-size:12px;color:var(--muted);margin-top:10px;margin-bottom:0}
-footer{border-top:1px solid var(--line);padding:26px 0 30px;color:var(--muted);font-size:13px}
-footer .fname{font-weight:700;color:var(--ink);font-size:14px}
-@media (max-width:720px){
-.hero{padding:40px 0 36px}
-.hero h1{font-size:26px}
-.grid3,.steps{grid-template-columns:1fr}
-.contact-grid{grid-template-columns:1fr}
-section{padding:34px 0}
-.rlg-name{font-size:15px}
-.wrap{padding:0 16px}
-}
-
-.blog-sec{padding:56px 0}
-.blog-eyebrow{font-size:12px;letter-spacing:.14em;text-transform:uppercase;opacity:.6;font-weight:700}
-.blog-sec h2{font-size:30px;margin:8px 0 6px}
-.blog-sub{opacity:.75;margin:0 0 22px;max-width:640px}
-.blog-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-@media(max-width:760px){.blog-grid{grid-template-columns:1fr}}
-.blog-card{display:block;border:1px solid var(--line,#e5e7eb);border-radius:14px;overflow:hidden;text-decoration:none;color:inherit;background:var(--card,#fff)}
-.blog-thumb{position:relative;height:132px;overflow:hidden;background:linear-gradient(135deg,#713f12 0%,#512d0c 100%)}
-.blog-thumb img{width:100%;height:100%;object-fit:cover;display:block}
-.blog-chip{position:absolute;left:12px;bottom:12px;display:inline-block;background:rgba(255,255,255,.94);color:#111827;font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:5px 9px;border-radius:999px}
-.blog-body{padding:16px 16px 18px}
-.blog-body h3{font-size:17px;line-height:1.35;margin:0 0 8px}
-.blog-body p{font-size:14px;line-height:1.55;opacity:.78;margin:0 0 12px}
-.blog-meta{font-size:12px;opacity:.6}
-.blog-more{font-size:13px;font-weight:700;color:#713f12}
-
-.news-block{margin-top:30px;border-top:1px solid var(--line,#e5e7eb);padding-top:22px}
-.news-head{font-size:15px;font-weight:800;margin:0 0 4px}
-.news-head span{font-weight:600;opacity:.55}
-.news-row{display:block;text-decoration:none;color:inherit;padding:12px 2px;border-bottom:1px solid var(--line,#e5e7eb)}
-.news-row:last-of-type{border-bottom:0}
-.news-title{display:block;font-size:15px;line-height:1.45;font-weight:600}
-.news-meta{display:block;font-size:12px;opacity:.6;margin-top:3px}
-.news-note{font-size:12px;opacity:.55;margin:10px 0 0}
-
-.card-link{display:block;text-decoration:none!important;color:inherit!important}
-.card-more{display:block;margin-top:10px;font-size:13px;font-weight:700;color:#713f12}
-/* --- hero dark premium (variant A) --- */
-.hero.hero-a{position:relative;overflow:hidden;padding:64px 20px 132px;
- background:radial-gradient(560px 300px at 88% -10%,rgba(255,255,255,.20),transparent 60%),
- linear-gradient(160deg,#321c08 0%,#713f12 58%,#713f12 100%);color:#fff}
-.hero.hero-a .hero-sky{position:absolute;left:0;right:0;bottom:0;width:100%;height:96px}
-.hero.hero-a .hero-in{position:relative;max-width:680px;margin:0 auto;text-align:left}
-.hero.hero-a .hero-pill{display:inline-block;font-size:12px;font-weight:800;letter-spacing:.12em;
- text-transform:uppercase;color:#fff;background:rgba(255,255,255,.14);
- border:1px solid rgba(255,255,255,.35);padding:8px 14px;border-radius:999px;margin:0 0 18px}
-.hero.hero-a h1{color:#fff;font-size:clamp(32px,8.5vw,46px);line-height:1.08;margin:0 0 14px}
-.hero.hero-a .hero-lede{color:rgba(255,255,255,.88);font-size:17px;line-height:1.55;margin:0 0 22px;max-width:56ch}
-.hero.hero-a .hero-chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 22px}
-.hero.hero-a .hero-chips a{color:#fff;text-decoration:none;font-size:13.5px;font-weight:700;
- background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.35);
- padding:9px 14px;border-radius:999px}
-.hero.hero-a .hero-cta{display:inline-block;background:#fff;color:#713f12;font-weight:800;
- font-size:15px;text-decoration:none;padding:13px 22px;border-radius:12px}
-@media(max-width:480px){.hero.hero-a{padding:48px 18px 118px}}
-/* --- named logo image --- */
-.rlg-logo-img{height:44px;width:auto;max-width:240px;object-fit:contain;display:block}
-@media(max-width:480px){.rlg-logo-img{height:38px;max-width:200px}}</style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mahi Properties and Builders — Homes in Gurgaon, Gurugram</title>
+<meta name="description" content="Mahi Properties and Builders, Gurgaon, Gurugram. Gurugram homes — bungalows, floors and apartments.">
+<link rel="stylesheet" href="style.css">
 </head>
-<body id="top">
-<header><a class="brand" href="#top"><img class="rlg-logo-img" src="data:image/webp;base64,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" alt="Mahi Properties and Builders logo"></a><span class="hdr-icons"><a class="hdr-ic hdr-call" href="tel:+919899029507" aria-label="Call"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.02-.24 11.4 11.4 0 0 0 3.57.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1 11.4 11.4 0 0 0 .57 3.57 1 1 0 0 1-.25 1.02z"/></svg></a><a class="hdr-ic hdr-wa" href="https://wa.me/919899029507" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg></a></span></header>
-<nav><div class="wrap"><a href="#top">Home</a><a href="#about">About</a><a href="#services">Services</a><a href="#contact">Contact</a></div><a href="#insights">Insights</a></nav>
-<main>
-<section class="hero hero-a"><svg class="hero-sky" viewBox="0 0 1200 120" preserveAspectRatio="none" aria-hidden="true" fill="#ffffff" opacity="0.10"><rect x="0" y="73" width="54" height="47"/><rect x="64" y="83" width="37" height="37"/><rect x="118" y="80" width="68" height="40"/><rect x="195" y="85" width="71" height="35"/><rect x="284" y="65" width="66" height="55"/><rect x="354" y="37" width="39" height="83"/><rect x="403" y="62" width="38" height="58"/><rect x="446" y="38" width="69" height="82"/><rect x="519" y="77" width="70" height="43"/><rect x="596" y="85" width="71" height="35"/><rect x="680" y="42" width="71" height="78"/><rect x="755" y="87" width="48" height="33"/><rect x="815" y="55" width="42" height="65"/><rect x="867" y="77" width="43" height="43"/><rect x="923" y="69" width="53" height="51"/><rect x="981" y="68" width="71" height="52"/><rect x="1061" y="84" width="40" height="36"/><rect x="1114" y="66" width="37" height="54"/><rect x="1162" y="38" width="68" height="82"/></svg><div class="hero-in"><h1>Mahi Properties and Builders</h1><p class="hero-lede">Buy, sell or rent property in Gurgaon with local guidance — from shortlisting to paperwork.</p><div class="hero-chips"><a href="#services">Buy a Property</a><a href="#services">Sell Your Property</a><a href="#services">Rent &amp; Lease</a></div><a class="hero-cta" href="#contact">Send an enquiry &rarr;</a></div></section>
-<section id="about"><div class="wrap">
-<h2>About Mahi Properties and Builders</h2>
-<p>Mahi Properties and Builders is a real estate agency based in Gurgaon, Gurgaon. The office is at G 69A, opposite Ansal Plaza, Gurugram, 122017.</p>
-<p>We work with buyers, sellers and tenants across Gurgaon — helping with shortlisting, site visits, pricing guidance and paperwork, so that each deal moves forward without confusion.</p>
-</div></section>
-<section id="services" class="alt"><div class="wrap">
-<h2>Services</h2>
-<div class="grid3">
-<a class="card-link" href="buy.html"><div class="card"><h3>Buy a Property</h3><p>Flats, builder floors, houses and plots in Gurgaon. Share your budget and requirements and we will shortlist options that fit.</p><span class="card-more">Learn more &rarr;</span></div></a>
-<a class="card-link" href="sell.html"><div class="card"><h3>Sell Your Property</h3><p>Reach genuine buyers for your property. We help with pricing guidance, site visits and paperwork support until the sale is complete.</p><span class="card-more">Learn more &rarr;</span></div></a>
-<a class="card-link" href="rent.html"><div class="card"><h3>Rent &amp; Lease</h3><p>Homes and commercial spaces on rent in Gurgaon. Tell us your budget and move-in date and we will shortlist options for you.</p><span class="card-more">Learn more &rarr;</span></div></a>
-</div>
-</div></section>
-<section id="areas"><div class="wrap">
-<h2>Areas Served</h2>
-<p class="muted">We serve the following areas and nearby localities:</p>
-<div class="chips"><span class="chip">Gurgaon</span></div>
-</div></section>
-<section class="alt"><div class="wrap">
-<h2>How It Works</h2>
-<div class="steps">
-<div class="step"><span class="num">1</span><h3>Share your requirement</h3><p>Call, message or send an enquiry with your budget and preferred area.</p></div>
-<div class="step"><span class="num">2</span><h3>Get shortlisted options</h3><p>We share options that match your requirement — no unrelated listings.</p></div>
-<div class="step"><span class="num">3</span><h3>Visit in person</h3><p>See the shortlisted properties yourself before deciding.</p></div>
-<div class="step"><span class="num">4</span><h3>Close with support</h3><p>We help with negotiation and paperwork until the deal is complete.</p></div>
-</div>
-</div></section>
+<body>
 
-<section class="blog-sec" id="insights"><div class="wrap">
-<div class="blog-eyebrow">Insights &amp; News</div>
-<h2>Insights &amp; News</h2>
-<p class="blog-sub">Practical guides and market updates from Mahi Properties and Builders — written for buyers and sellers in Gurgaon.</p>
-<div class="blog-grid">
-<a class="blog-card" href="blog/selling-property-checklist.html">
-<div class="blog-thumb"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/This_house_is_sold%21.jpg/1280px-This_house_is_sold%21.jpg" alt="A house with a sold sign in front" loading="lazy" onerror="this.remove()"><span class="blog-chip">Selling Guide</span></div>
-<div class="blog-body"><h3>Selling a Property in Gurgaon? A Practical Checklist</h3>
-<p>Selling well is mostly preparation: the right price, clean papers, and a home that shows well. Here is the checklist.</p>
-<div class="blog-meta">2 Dec 2026 &middot; 5 min read</div>
-<div class="blog-more">Read article &rarr;</div></div></a><a class="blog-card" href="blog/renting-vs-buying-delhi-ncr.html">
-<div class="blog-thumb"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Abay_130_residential_complex_facade_at_Abay_Avenue_130k3_in_Almaty.jpg/1280px-Abay_130_residential_complex_facade_at_Abay_Avenue_130k3_in_Almaty.jpg" alt="A modern residential apartment complex" loading="lazy" onerror="this.remove()"><span class="blog-chip">Buying Guide</span></div>
-<div class="blog-body"><h3>Renting vs Buying in Gurgaon NCR: How to Decide</h3>
-<p>There is no universal right answer. Here is how to think about renting versus buying for your own situation.</p>
-<div class="blog-meta">1 Dec 2026 &middot; 5 min read</div>
-<div class="blog-more">Read article &rarr;</div></div></a><a class="blog-card" href="blog/buying-first-home-area.html">
-<div class="blog-thumb"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Mid-century_modern_house_in_Palm_Springs.jpg/1280px-Mid-century_modern_house_in_Palm_Springs.jpg" alt="A modern house exterior" loading="lazy" onerror="this.remove()"><span class="blog-chip">Buying Guide</span></div>
-<div class="blog-body"><h3>Buying Your First Home in Gurgaon: A Simple Guide</h3>
-<p>A first home is a big decision. Here is a calm, step-by-step way to approach it — from budget to site visit to paperwork.</p>
-<div class="blog-meta">5 Dec 2026 &middot; 5 min read</div>
-<div class="blog-more">Read article &rarr;</div></div></a>
-</div><div class="news-block"><div class="news-head">Latest News <span>&middot; Real estate, Gurgaon</span></div><a class="news-row" href="https://news.google.com/rss/articles/CBMi2gFBVV95cUxNVzc5M2xldWR5Q3B5bTZYaG5uOU1jNThOTTF0dTFpa1YxTVBCRkx2XzJDYkFiSXhndXJuT0ZNRWRPSXp6Rmg0bll1ZUF0ZHI1eEI5anpyeExKbnNLQXZnNjlIZlF3WjJrWTlaTHBYRWw0dThuQVFSSjlnclpYdW9nTVdubmh0ZU9CWE8wWmNpRG84WEt4eWJuMEMxWUFyLVdqb29QZ05uY2hDVWw0Rm15WXROTWFoMzJFRXV3RV9ha0Rpb3Vpa2RmTDMzSUJrdXZvZ2o1cW5DVU5rUQ?oc=5" target="_blank" rel="noopener"><span class="news-title">Luxury Housing Takes Centre Stage as NCR Developers Focus on Premium and Luxury Residential Supply</span><span class="news-meta">indiagazette.com &middot; 25 Nov 2026</span></a><a class="news-row" href="https://news.google.com/rss/articles/CBMi2AFBVV95cUxOMTl4TzlqcWFDMXplZTlIRVJUMWY2OGxsYlMyai11Z2w3bnRNM0lUdVFTWFpzM2EweWdneUljajdkdGJydVFqdk4xaktaWTRab2puUFFqQ2oxLVJob3hHMG5XTmdlU0xTRzc5N3Q5ZU5wNExyUFhQMnE3MXFaUVBlZDVfMlRPbllseVQwOTRqRW00VUIydTZpRVd4N1dsenE5MWFSckE3Vk13S0dQQmpkTVlEdmUybzFRQ1dXNnJMcGpwZm9rUGlaVy1OQTNCWVcxMUpkQzh5UmnSAd4BQVVfeXFMT1hydVl0b0dBZURFcU5YelNGWmw2NFY0bjJaS01MWTAwa0tuQmRqQ2t1U2NRQ3FiRTc5VW1VWkdyU0xUNTBWc0pKRFZPVUcwTHY4QlBib213MVhrRUpzb0x6dTIxSWRYQXhuT21vUXgwWDBxVUxBZ1N5OWxUaGJYNWxpOGJEaUxOZDN0dFJiSF9xbU9USzZ1NkdpLThlVjE4RTdSUWVpcGtsOEtVTndGM2VfYmctREJHTEtaM05fUjIyLTVORTdxeTBWRTNYSVBKS28wZ0F5SU5YN3ZGS253?oc=5" target="_blank" rel="noopener"><span class="news-title">Signature Global secures development rights over 10.18-acre land in Sohna</span><span class="news-meta">ET Realty &middot; 20 Nov 2026</span></a><a class="news-row" href="https://news.google.com/rss/articles/CBMi1gFBVV95cUxNTWlQelVlVG9EaGZIZU9WcnFFLUpXdjktY3NOdDg4a1ZTZzdqVlcybERmZkI3QVpHOE1veWdJZ0hPalFTSk52dWFkLVg3Q1Azem9wTDN0TWU0cGZuSG1kQ05IOVhtN1hBVU9ZZ1NDdmoxcVNQSVRGaEhzYUhRaDd0eU1pOW1sdXN5NEpfX0MxclFRLUU3amZxbmw2VnFvZjJuM0FvTTJZTUJ2RzJBY1BnMTM3SzdMX2ttR2JqRGpGR3MzWGdwc0NXM09fLUo1VjNaVkppUGt3?oc=5" target="_blank" rel="noopener"><span class="news-title">Hines and Conscient to invest INR 1,000 crore in Gurugram housing project Elevate Vista</span><span class="news-meta">PropNewsTime &middot; 5 Dec 2026</span></a><p class="news-note">News from leading publications &mdash; tap any story to read the full article.</p></div></div></section>
-<section id="contact"><div class="wrap">
-<h2>Contact</h2>
-<div class="contact-grid">
-<div class="info">
-<p><strong>Office</strong><br>G 69A, opposite Ansal Plaza, Gurugram, 122017</p>
-<p><strong>Phone</strong><br>+91 98990 29507</p>
-<p class="muted">Timings: call to confirm office timings.</p>
+<header>
+  <div class="head-in">
+    <a class="brand" href="#top"><span class="site-logo" role="img" aria-label="Mahi Properties and Builders logo"></span></a>
+    <nav>
+      <a href="#top">Home</a>
+      <a href="#listings">Listings</a>
+      <a href="#areas">Areas</a>
+      <a href="#insights">Insights</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <span class="hdr-icons">
+      <a class="hdr-ic hdr-call" href="tel:+919899029507" aria-label="Phone"></a>
+      <a class="hdr-ic hdr-wa" href="https://wa.me/919899029507?text=Hello%20Mahi%20Properties%20and%20Builders%2C%20I%20am%20looking%20for%20a%20property.%20Please%20help%20me%20with%20options." target="_blank" rel="noopener" aria-label="WhatsApp"></a>
+    </span>
+  </div>
+</header>
+
+<section class="hero" id="top" style="padding:0">
+  <img class="hero-bg" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Gurgaon_skyline.jpg/1280px-Gurgaon_skyline.jpg" alt="Gurgaon skyline" onerror="this.remove()">
+  <div class="hero-shade"></div>
+  <div class="hero-in">
+    <span class="pill">Gurgaon · Gurugram</span>
+    <h1>Find your home in Gurugram</h1>
+    <p class="lede">Bungalows, floors and apartments in Gurugram&rsquo;s best neighbourhoods &mdash; handpicked, visited and verified before we show them to you.</p>
+    <div class="search">
+      <div class="togs">
+        <button type="button" class="tog on" data-mode="sale" onclick="setMode('sale')">Buy</button>
+        <button type="button" class="tog" data-mode="rent" onclick="setMode('rent')">Rent</button>
+      </div>
+      <div class="srow">
+        <input id="q" type="text" placeholder="Search an area &mdash; Gurgaon&hellip;" oninput="applyFilter()">
+        <button type="button" class="btn" onclick="goSearch()">Search</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="trust">
+  <div class="trust-in">
+    <span><b>Gurugram</b> specialist</span>
+    <span><b>1 area</b> served</span>
 </div>
-<form id="enquiryForm">
-<label for="fName">Your name</label>
-<input id="fName" name="name" type="text" required autocomplete="name" placeholder="Your full name">
-<label for="fPhone">Your phone number</label>
-<input id="fPhone" name="phone" type="tel" required autocomplete="tel" placeholder="Your mobile number">
-<label for="fMsg">Your requirement</label>
-<textarea id="fMsg" name="message" required placeholder="For example: 3 BHK flat for buying in Gurgaon, budget and preferred location"></textarea>
-<button class="btn" type="submit">Send Enquiry on WhatsApp</button>
-<p class="fine">Your enquiry opens ready-to-send in WhatsApp. No details are stored on this website.</p>
-</form>
 </div>
-</div></section>
-</main>
-<footer><div class="wrap">
-<p class="fname">Mahi Properties and Builders</p>
-<p>G 69A, opposite Ansal Plaza, Gurugram, 122017</p>
-<p>Phone: +91 98990 29507</p>
-<p>&copy; 2026 Mahi Properties and Builders. All rights reserved.</p>
-</div></footer>
+
+<div class="bsr"><a href="buy.html">Buy a Property</a><a href="sell.html">Sell Your Property</a><a href="rent.html">Rent &amp; Lease</a></div>
+
+<section id="listings">
+  <div class="wrap">
+    <h2>Featured Listings</h2>
+    <p class="sub">Demo listings shown to preview the design &mdash; your real properties will replace these after you share them.</p>
+    <div class="grid">
+      <article class="lcard" data-type="sale" data-area="Gurgaon" onclick="location.href='listings/l1.html'">
+        <a class="thumb" href="listings/l1.html"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Mid-century_modern_house_in_Palm_Springs.jpg/1280px-Mid-century_modern_house_in_Palm_Springs.jpg" alt="Sample photo: modern house exterior" loading="lazy" onerror="this.remove()"><span class="badge">For Sale</span><span class="badge demo">Demo</span></a>
+        <div class="lbody"><h3><a href="listings/l1.html">3 BHK Independent House — Gurgaon</a></h3><p class="specs">3 beds · 3 baths · 240 sq yd</p><p class="price">Price on request</p><a class="wa-btn" href="https://wa.me/919899029507?text=Hello%20Mahi%20Properties%20and%20Builders%2C%20I%27m%20interested%20in%20the%203%20BHK%20Independent%20House%20in%20Gurgaon%20%28For%20Sale%29.%20Please%20share%20details." onclick="event.stopPropagation()" target="_blank" rel="noopener">Enquire on WhatsApp</a></div>
+      </article>
+      <article class="lcard" data-type="sale" data-area="Gurgaon" onclick="location.href='listings/l2.html'">
+        <a class="thumb" href="listings/l2.html"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/This_house_is_sold%21.jpg/1280px-This_house_is_sold%21.jpg" alt="Sample photo: house with sold sign" loading="lazy" onerror="this.remove()"><span class="badge">For Sale</span><span class="badge demo">Demo</span></a>
+        <div class="lbody"><h3><a href="listings/l2.html">4 BHK Bungalow — Gurgaon</a></h3><p class="specs">4 beds · 4 baths · 400 sq yd</p><p class="price">Price on request</p><a class="wa-btn" href="https://wa.me/919899029507?text=Hello%20Mahi%20Properties%20and%20Builders%2C%20I%27m%20interested%20in%20the%204%20BHK%20Bungalow%20in%20Gurgaon%20%28For%20Sale%29.%20Please%20share%20details." onclick="event.stopPropagation()" target="_blank" rel="noopener">Enquire on WhatsApp</a></div>
+      </article>
+      <article class="lcard" data-type="rent" data-area="Gurgaon" onclick="location.href='listings/l3.html'">
+        <a class="thumb" href="listings/l3.html"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Abay_130_residential_complex_facade_at_Abay_Avenue_130k3_in_Almaty.jpg/1280px-Abay_130_residential_complex_facade_at_Abay_Avenue_130k3_in_Almaty.jpg" alt="Sample photo: residential complex facade" loading="lazy" onerror="this.remove()"><span class="badge rent">For Rent</span><span class="badge demo">Demo</span></a>
+        <div class="lbody"><h3><a href="listings/l3.html">2 BHK Apartment — Gurgaon</a></h3><p class="specs">2 beds · 2 baths · 1,450 sq ft</p><p class="price">Price on request</p><a class="wa-btn" href="https://wa.me/919899029507?text=Hello%20Mahi%20Properties%20and%20Builders%2C%20I%27m%20interested%20in%20the%202%20BHK%20Apartment%20in%20Gurgaon%20%28For%20Rent%29.%20Please%20share%20details." onclick="event.stopPropagation()" target="_blank" rel="noopener">Enquire on WhatsApp</a></div>
+      </article>
+      <article class="lcard" data-type="sale" data-area="Gurgaon" onclick="location.href='listings/l4.html'">
+        <a class="thumb" href="listings/l4.html"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/House_facade_in_%C3%8Ele_d%27Orl%C3%A9ans%2C_Quebec_city%2C_Quebec%2C_Canada202204-23.jpg/1280px-House_facade_in_%C3%8Ele_d%27Orl%C3%A9ans%2C_Quebec_city%2C_Quebec%2C_Canada202204-23.jpg" alt="Sample photo: house facade" loading="lazy" onerror="this.remove()"><span class="badge">For Sale</span><span class="badge demo">Demo</span></a>
+        <div class="lbody"><h3><a href="listings/l4.html">3 BHK Independent Floor — Gurgaon</a></h3><p class="specs">3 beds · 3 baths · 210 sq yd</p><p class="price">Price on request</p><a class="wa-btn" href="https://wa.me/919899029507?text=Hello%20Mahi%20Properties%20and%20Builders%2C%20I%27m%20interested%20in%20the%203%20BHK%20Independent%20Floor%20in%20Gurgaon%20%28For%20Sale%29.%20Please%20share%20details." onclick="event.stopPropagation()" target="_blank" rel="noopener">Enquire on WhatsApp</a></div>
+      </article>
+      <article class="lcard" data-type="rent" data-area="Gurgaon" onclick="location.href='listings/l5.html'">
+        <a class="thumb" href="listings/l5.html"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/New_Delhi_skyline_at_dusk.jpg/1280px-New_Delhi_skyline_at_dusk.jpg" alt="Sample photo: New Delhi skyline at dusk" loading="lazy" onerror="this.remove()"><span class="badge rent">For Rent</span><span class="badge demo">Demo</span></a>
+        <div class="lbody"><h3><a href="listings/l5.html">3 BHK Apartment — Gurgaon</a></h3><p class="specs">3 beds · 2 baths · 2,100 sq ft</p><p class="price">Price on request</p><a class="wa-btn" href="https://wa.me/919899029507?text=Hello%20Mahi%20Properties%20and%20Builders%2C%20I%27m%20interested%20in%20the%203%20BHK%20Apartment%20in%20Gurgaon%20%28For%20Rent%29.%20Please%20share%20details." onclick="event.stopPropagation()" target="_blank" rel="noopener">Enquire on WhatsApp</a></div>
+      </article>
+      <article class="lcard" data-type="sale" data-area="Gurgaon" onclick="location.href='listings/l6.html'">
+        <a class="thumb" href="listings/l6.html"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Marine_House_Facade%2C_Fremantle%2C_May_2026_01.jpg/1280px-Marine_House_Facade%2C_Fremantle%2C_May_2026_01.jpg" alt="Sample photo: modern house facade" loading="lazy" onerror="this.remove()"><span class="badge">For Sale</span><span class="badge demo">Demo</span></a>
+        <div class="lbody"><h3><a href="listings/l6.html">4 BHK Builder Floor — Gurgaon</a></h3><p class="specs">4 beds · 3 baths · 350 sq yd</p><p class="price">Price on request</p><a class="wa-btn" href="https://wa.me/919899029507?text=Hello%20Mahi%20Properties%20and%20Builders%2C%20I%27m%20interested%20in%20the%204%20BHK%20Builder%20Floor%20in%20Gurgaon%20%28For%20Sale%29.%20Please%20share%20details." onclick="event.stopPropagation()" target="_blank" rel="noopener">Enquire on WhatsApp</a></div>
+      </article>
+</div>
+    <p id="nores">No homes match that search yet &mdash; send an enquiry and we will find options for you.</p>
+  </div>
+</section>
+
+<section class="how">
+  <div class="wrap">
+    <div class="how-grid">
+      <div>
+        <h2>How it works</h2>
+        <p class="sub">Three simple steps from first message to keys in hand.</p>
+        <div class="step"><span class="num">1</span><div><h3>Share your requirement</h3><p>Budget, area, bedrooms &mdash; tell us on WhatsApp or through the form below.</p></div></div>
+        <div class="step"><span class="num">2</span><div><h3>Visit handpicked homes</h3><p>We shortlist only homes that match, and walk you through them ourselves.</p></div></div>
+        <div class="step"><span class="num">3</span><div><h3>Close with clear paperwork</h3><p>Sale deed, registration and payments &mdash; explained in plain words, nothing hidden.</p></div></div>
+      </div>
+      <figure class="how-img">
+        <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Legal_Contract_%26_Signature_-_Warm_Tones.jpg/1280px-Legal_Contract_%26_Signature_-_Warm_Tones.jpg" alt="Signing property documents" loading="lazy" onerror="this.remove()">
+        <figcaption>Clear paperwork, every time.</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section id="areas">
+  <div class="wrap">
+    <h2>Areas we cover</h2>
+    <p class="sub">Gurugram&rsquo;s best neighbourhoods, street by street.</p>
+    <div class="chips">
+      <span class="chip"><b>Gurgaon</b></span>
+</div>
+  </div>
+</section>
+
+<section class="ins" id="insights">
+  <div class="wrap">
+    <h2>Insights &amp; guides</h2>
+    <p class="sub">Practical reading for buyers and sellers in Gurugram.</p>
+    <div class="grid">
+      <a class="icard" href="blog/selling-property-checklist.html"><span class="cat">Selling Guide</span><h3>Selling a Property in Gurgaon? A Practical Checklist</h3><p>Selling well is mostly preparation: the right price, clean papers, and a home that shows well. Here is the checklist.</p><span class="more">Read article &rarr;</span></a>
+      <a class="icard" href="blog/renting-vs-buying-delhi-ncr.html"><span class="cat">Buying Guide</span><h3>Renting vs Buying in Gurgaon NCR: How to Decide</h3><p>There is no universal right answer. Here is how to think about renting versus buying for your own situation.</p><span class="more">Read article &rarr;</span></a>
+      <a class="icard" href="blog/buying-first-home-area.html"><span class="cat">Buying Guide</span><h3>Buying Your First Home in Gurgaon: A Simple Guide</h3><p>A first home is a big decision. Here is a calm, step-by-step way to approach it — from budget to site visit to paperwork.</p><span class="more">Read article &rarr;</span></a>
+</div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <h2>Get in touch</h2>
+    <p class="sub">Tell us what you are looking for and we will build your shortlist.</p>
+    <div class="contact-grid">
+      <form onsubmit="return sendEnquiry(event)">
+        <label for="fname">Your name</label>
+        <input id="fname" type="text" required placeholder="Full name">
+        <label for="fphone">Phone number</label>
+        <input id="fphone" type="tel" required placeholder="+91">
+        <label>Interested in</label>
+        <div class="ipills">
+          <button type="button" class="ipill on" data-v="Buying a home" onclick="setInt(this)">Buying a home</button>
+          <button type="button" class="ipill" data-v="Selling a property" onclick="setInt(this)">Selling a property</button>
+          <button type="button" class="ipill" data-v="Renting a home" onclick="setInt(this)">Renting a home</button>
+        </div>
+        <label for="fmsg">Message</label>
+        <textarea id="fmsg" rows="4" placeholder="Area, budget, bedrooms&hellip;"></textarea>
+        <button class="btn" type="submit">Send enquiry on WhatsApp</button>
+      </form>
+      <div class="cinfo">
+        <h3>Visit or reach us</h3>
+        <p><b>Office:</b> G 69A, opposite Ansal Plaza, Gurugram, 122017, Gurugram</p>
+        <p><b>Phone:</b> +91 98990 29507</p>
+</div>
+    </div>
+  </div>
+</section>
+
+<footer><b>Mahi Properties and Builders</b> &middot; Gurgaon, Gurugram &middot; +91 98990 29507</footer>
+
+<a class="fab" href="https://wa.me/919899029507?text=Hello%20Mahi%20Properties%20and%20Builders%2C%20I%20am%20looking%20for%20a%20property.%20Please%20help%20me%20with%20options." target="_blank" rel="noopener" aria-label="Chat on WhatsApp"></a>
+
 <script>
-document.getElementById('enquiryForm').addEventListener('submit', function(e) {
-  e.preventDefault();
-  var name = document.getElementById('fName').value.trim();
-  var ph = document.getElementById('fPhone').value.trim();
-  var msg = document.getElementById('fMsg').value.trim();
-  var text = 'Hello Mahi Properties and Builders, my name is ' + name + '. ' + msg + ' (My number: ' + ph + ')';
-  window.open('https://wa.me/919899029507?text=' + encodeURIComponent(text), '_blank');
-});
+var mode='sale', interest='Buying a home';
+function setMode(m){mode=m;document.querySelectorAll('.tog').forEach(function(b){b.classList.toggle('on',b.dataset.mode===m)});applyFilter();}
+function applyFilter(){var q=document.getElementById('q').value.toLowerCase().trim(),n=0;document.querySelectorAll('.lcard').forEach(function(c){var ok=c.dataset.type===mode&&(!q||c.dataset.area.toLowerCase().indexOf(q)>-1);c.style.display=ok?'':'none';if(ok)n++;});document.getElementById('nores').style.display=n?'none':'block';}
+function goSearch(){applyFilter();document.getElementById('listings').scrollIntoView({behavior:'smooth'});}
+function setInt(b){interest=b.dataset.v;document.querySelectorAll('.ipill').forEach(function(p){p.classList.toggle('on',p===b)});}
+function sendEnquiry(e){e.preventDefault();var t='Hello Mahi Properties and Builders, I am '+document.getElementById('fname').value+' ('+document.getElementById('fphone').value+'). I am interested in '+interest+'. '+document.getElementById('fmsg').value;window.open('https://wa.me/919899029507?text='+encodeURIComponent(t),'_blank');return false;}
 </script>
 </body>
 </html>

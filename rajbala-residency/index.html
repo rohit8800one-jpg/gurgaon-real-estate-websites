@@ -1,221 +1,174 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Rajbala Residency | Real Estate Agent in Gurgaon</title>
-<meta name="description" content="Rajbala Residency — real estate agent in Gurgaon. Help with buying, selling and renting property.">
-<style>/* --- logo + header icons --- */
-.rlg-badge{display:inline-flex;align-items:center;justify-content:center;width:38px;height:38px;border-radius:10px;color:#fff;font-weight:800;font-size:15px;flex:0 0 auto}
-.brand{display:inline-flex;align-items:center;gap:10px;text-decoration:none;color:inherit}
-.rlg-word{display:flex;flex-direction:column;line-height:1.15}
-.rlg-name{font-weight:800;font-size:17px}
-.rlg-sub{font-size:12px;color:#6b7280}
-.hdr-icons{display:inline-flex;gap:8px;margin-left:auto}
-.hdr-ic{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:50%;color:#fff;text-decoration:none;flex:0 0 auto}
-.hdr-ic svg{width:15px;height:15px;display:block}
-.hdr-call{background:#1e5c46}
-.hdr-wa{background:#25D366}
-header{display:flex;align-items:center;gap:10px;padding:12px 16px;border-bottom:1px solid #e5e7eb}
-:root{--p:#1e5c46;--d:#143d2f}
-*{box-sizing:border-box}
-html,body{overflow-x:clip}
-body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;color:#1f2937;line-height:1.6;background:#fff}
-a{color:var(--p)}
-img{max-width:100%}
-.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
-nav{border-top:1px solid #f3f4f6}
-nav .wrap{display:flex;gap:4px;flex-wrap:wrap;padding-top:0;padding-bottom:0}
-nav a{display:inline-block;padding:9px 12px;text-decoration:none;color:#374151;font-size:14px;font-weight:600}
-nav a:hover{color:var(--p)}
-.hero{background:linear-gradient(135deg,var(--p) 0%,var(--d) 100%);color:#fff;padding:56px 0 48px}
-.hero h1{margin:0 0 10px;font-size:32px;line-height:1.2;overflow-wrap:anywhere}
-.hero p{margin:0;max-width:640px;font-size:17px;opacity:.95}
-.hero .pill{display:inline-block;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:4px 12px;font-size:13px;font-weight:700;margin-bottom:14px}
-section{padding:44px 0}
-section h2{margin:0 0 8px;font-size:24px;line-height:1.3}
-section .lead{color:#4b5563;max-width:720px;margin:0 0 20px}
-.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-.card{border:1px solid #e5e7eb;border-radius:14px;padding:20px;background:#fff}
-.card h3{margin:0 0 8px;font-size:18px}
-.card p{margin:0;color:#4b5563;font-size:15px}
-.tag{display:inline-block;background:#f3f4f6;color:#374151;font-size:11px;font-weight:700;letter-spacing:.06em;padding:4px 9px;border-radius:999px;margin-bottom:10px}
-.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
-.step{border:1px solid #e5e7eb;border-radius:14px;padding:20px;background:#f9fafb}
-.step .n{width:32px;height:32px;border-radius:50%;background:var(--p);color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center;margin-bottom:10px}
-.step h3{margin:0 0 6px;font-size:16px}
-.step p{margin:0;color:#4b5563;font-size:14px}
-.chips{display:flex;flex-wrap:wrap;gap:8px}
-.chip{border:1px solid #d1d5db;border-radius:999px;padding:7px 14px;font-size:14px;background:#fff}
-.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:start}
-.info p{margin:0 0 10px;overflow-wrap:anywhere}
-.info .lbl{font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#6b7280}
-form{border:1px solid #e5e7eb;border-radius:14px;padding:20px;background:#f9fafb}
-form label{display:block;font-size:14px;font-weight:600;margin:0 0 4px}
-form input,form textarea,form select{width:100%;border:1px solid #d1d5db;border-radius:8px;padding:10px 12px;font-size:15px;font-family:inherit;margin-bottom:14px;background:#fff}
-form button{width:100%;background:#25D366;color:#fff;border:0;border-radius:8px;padding:12px;font-size:16px;font-weight:700;cursor:pointer}
-form button:hover{filter:brightness(.95)}
-footer{background:#111827;color:#9ca3af;padding:28px 0;font-size:14px}
-footer p{margin:0 0 6px;overflow-wrap:anywhere}
-footer strong{color:#fff}
-@media(max-width:760px){
-  .grid3{grid-template-columns:1fr}
-  .steps{grid-template-columns:1fr 1fr}
-  .contact-grid{grid-template-columns:1fr}
-  .hero h1{font-size:26px}
-  .hero{padding:40px 0 36px}
-  section{padding:32px 0}
-}
-@media(max-width:420px){
-  .steps{grid-template-columns:1fr}
-  .rlg-name{font-size:15px}
-}
-
-.blog-sec{padding:56px 0}
-.blog-eyebrow{font-size:12px;letter-spacing:.14em;text-transform:uppercase;opacity:.6;font-weight:700}
-.blog-sec h2{font-size:30px;margin:8px 0 6px}
-.blog-sub{opacity:.75;margin:0 0 22px;max-width:640px}
-.blog-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-@media(max-width:760px){.blog-grid{grid-template-columns:1fr}}
-.blog-card{display:block;border:1px solid var(--line,#e5e7eb);border-radius:14px;overflow:hidden;text-decoration:none;color:inherit;background:var(--card,#fff)}
-.blog-thumb{position:relative;height:132px;overflow:hidden;background:linear-gradient(135deg,#1e5c46 0%,#154232 100%)}
-.blog-thumb img{width:100%;height:100%;object-fit:cover;display:block}
-.blog-chip{position:absolute;left:12px;bottom:12px;display:inline-block;background:rgba(255,255,255,.94);color:#111827;font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:5px 9px;border-radius:999px}
-.blog-body{padding:16px 16px 18px}
-.blog-body h3{font-size:17px;line-height:1.35;margin:0 0 8px}
-.blog-body p{font-size:14px;line-height:1.55;opacity:.78;margin:0 0 12px}
-.blog-meta{font-size:12px;opacity:.6}
-.blog-more{font-size:13px;font-weight:700;color:#1e5c46}
-
-.news-block{margin-top:30px;border-top:1px solid var(--line,#e5e7eb);padding-top:22px}
-.news-head{font-size:15px;font-weight:800;margin:0 0 4px}
-.news-head span{font-weight:600;opacity:.55}
-.news-row{display:block;text-decoration:none;color:inherit;padding:12px 2px;border-bottom:1px solid var(--line,#e5e7eb)}
-.news-row:last-of-type{border-bottom:0}
-.news-title{display:block;font-size:15px;line-height:1.45;font-weight:600}
-.news-meta{display:block;font-size:12px;opacity:.6;margin-top:3px}
-.news-note{font-size:12px;opacity:.55;margin:10px 0 0}
-
-.card-link{display:block;text-decoration:none!important;color:inherit!important}
-.card-more{display:block;margin-top:10px;font-size:13px;font-weight:700;color:#1e5c46}
-/* --- hero dark premium (variant A) --- */
-.hero.hero-a{position:relative;overflow:hidden;padding:64px 20px 132px;
- background:radial-gradient(560px 300px at 88% -10%,rgba(255,255,255,.20),transparent 60%),
- linear-gradient(160deg,#0d291f 0%,#1e5c46 58%,#1e5c46 100%);color:#fff}
-.hero.hero-a .hero-sky{position:absolute;left:0;right:0;bottom:0;width:100%;height:96px}
-.hero.hero-a .hero-in{position:relative;max-width:680px;margin:0 auto;text-align:left}
-.hero.hero-a .hero-pill{display:inline-block;font-size:12px;font-weight:800;letter-spacing:.12em;
- text-transform:uppercase;color:#fff;background:rgba(255,255,255,.14);
- border:1px solid rgba(255,255,255,.35);padding:8px 14px;border-radius:999px;margin:0 0 18px}
-.hero.hero-a h1{color:#fff;font-size:clamp(32px,8.5vw,46px);line-height:1.08;margin:0 0 14px}
-.hero.hero-a .hero-lede{color:rgba(255,255,255,.88);font-size:17px;line-height:1.55;margin:0 0 22px;max-width:56ch}
-.hero.hero-a .hero-chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 22px}
-.hero.hero-a .hero-chips a{color:#fff;text-decoration:none;font-size:13.5px;font-weight:700;
- background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.35);
- padding:9px 14px;border-radius:999px}
-.hero.hero-a .hero-cta{display:inline-block;background:#fff;color:#1e5c46;font-weight:800;
- font-size:15px;text-decoration:none;padding:13px 22px;border-radius:12px}
-@media(max-width:480px){.hero.hero-a{padding:48px 18px 118px}}
-/* --- named logo image --- */
-.rlg-logo-img{height:44px;width:auto;max-width:240px;object-fit:contain;display:block}
-@media(max-width:480px){.rlg-logo-img{height:38px;max-width:200px}}</style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rajbala Residency — Homes in Gurgaon</title>
+<meta name="description" content="Rajbala Residency, Gurgaon. Gurgaon homes — bungalows, floors and apartments.">
+<link rel="stylesheet" href="style.css">
 </head>
-<body id="top">
-<header><a class="brand" href="#top"><img class="rlg-logo-img" src="data:image/webp;base64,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" alt="Rajbala Residency logo"></a><span class="hdr-icons"><a class="hdr-ic hdr-call" href="tel:+918826600421" aria-label="Call"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.02-.24 11.4 11.4 0 0 0 3.57.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1 11.4 11.4 0 0 0 .57 3.57 1 1 0 0 1-.25 1.02z"/></svg></a><a class="hdr-ic hdr-wa" href="https://wa.me/918826600421" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg></a></span></header>
-<nav><div class="wrap"><a href="#top">Home</a><a href="#about">About</a><a href="#services">Services</a><a href="#contact">Contact</a></div><a href="#insights">Insights</a></nav>
-<main>
-<section class="hero hero-a"><svg class="hero-sky" viewBox="0 0 1200 120" preserveAspectRatio="none" aria-hidden="true" fill="#ffffff" opacity="0.10"><rect x="0" y="73" width="54" height="47"/><rect x="64" y="83" width="37" height="37"/><rect x="118" y="80" width="68" height="40"/><rect x="195" y="85" width="71" height="35"/><rect x="284" y="65" width="66" height="55"/><rect x="354" y="37" width="39" height="83"/><rect x="403" y="62" width="38" height="58"/><rect x="446" y="38" width="69" height="82"/><rect x="519" y="77" width="70" height="43"/><rect x="596" y="85" width="71" height="35"/><rect x="680" y="42" width="71" height="78"/><rect x="755" y="87" width="48" height="33"/><rect x="815" y="55" width="42" height="65"/><rect x="867" y="77" width="43" height="43"/><rect x="923" y="69" width="53" height="51"/><rect x="981" y="68" width="71" height="52"/><rect x="1061" y="84" width="40" height="36"/><rect x="1114" y="66" width="37" height="54"/><rect x="1162" y="38" width="68" height="82"/></svg><div class="hero-in"><h1>Rajbala Residency</h1><p class="hero-lede">Residential property guidance in Gurgaon — buy, sell or rent with clear advice and support at every step.</p><div class="hero-chips"><a href="#services">Buy a Property</a><a href="#services">Sell Your Property</a><a href="#services">Rent &amp; Lease</a></div><a class="hero-cta" href="#contact">Send an enquiry &rarr;</a></div></section>
-<section id="about"><div class="wrap">
-<h2>About Rajbala Residency</h2>
-<p class="lead">Rajbala Residency is a real estate agency based in Gurgaon. We work with buyers, sellers and tenants on residential property — helping with shortlisting, site visits and paperwork, from the first conversation to completion.</p>
-<p class="lead">Our office is at block-C, Plot-97, near Genpact, Gurugram, 122101. Share your requirement and we will get back to you with options that fit.</p>
-</div></section>
-<section id="services" style="background:#f9fafb"><div class="wrap">
-<h2>Services</h2>
-<p class="lead">Three simple ways we can help — whether you are buying your first home, selling a property, or looking for a place on rent.</p>
-<div class="grid3">
-<a class="card-link" href="buy.html"><div class="card"><span class="tag">BUY</span><h3>Buy a Property</h3><p>Flats, builder floors, houses and plots in Gurgaon. We shortlist options that fit your budget and location, arrange visits and help with the paperwork.</p><span class="card-more">Learn more &rarr;</span></div></a>
-<a class="card-link" href="sell.html"><div class="card"><span class="tag">SELL</span><h3>Sell Your Property</h3><p>Present your property well, reach genuine buyers and close with support — from the first enquiry to the final paperwork.</p><span class="card-more">Learn more &rarr;</span></div></a>
-<a class="card-link" href="rent.html"><div class="card"><span class="tag">RENT</span><h3>Rent &amp; Lease</h3><p>Rental homes and commercial spaces in Gurgaon. We help tenants find the right place and owners find reliable tenants.</p><span class="card-more">Learn more &rarr;</span></div></a>
-</div>
-</div></section>
-<section id="areas"><div class="wrap">
-<h2>Areas Served</h2>
-<p class="lead">We work across the following areas:</p>
-<div class="chips"><span class="chip">Gurgaon</span></div>
-</div></section>
-<section id="process" style="background:#f9fafb"><div class="wrap">
-<h2>How It Works</h2>
-<p class="lead">A clear process, so you always know what happens next.</p>
-<div class="steps">
-<div class="step"><span class="n">1</span><h3>Share your requirement</h3><p>Tell us your budget, preferred area and timeline — by call, WhatsApp or the enquiry form.</p></div>
-<div class="step"><span class="n">2</span><h3>Get shortlisted options</h3><p>We share options that genuinely fit, not everything available.</p></div>
-<div class="step"><span class="n">3</span><h3>Visit and decide</h3><p>See shortlisted properties in person before you decide.</p></div>
-<div class="step"><span class="n">4</span><h3>Close with support</h3><p>We help with negotiation and paperwork until the deal is complete.</p></div>
-</div>
-</div></section>
+<body>
 
-<section class="blog-sec" id="insights"><div class="wrap">
-<div class="blog-eyebrow">Insights &amp; News</div>
-<h2>Insights &amp; News</h2>
-<p class="blog-sub">Practical guides and market updates from Rajbala Residency — written for buyers and sellers in Gurgaon.</p>
-<div class="blog-grid">
-<a class="blog-card" href="blog/renting-vs-buying-delhi-ncr.html">
-<div class="blog-thumb"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Abay_130_residential_complex_facade_at_Abay_Avenue_130k3_in_Almaty.jpg/1280px-Abay_130_residential_complex_facade_at_Abay_Avenue_130k3_in_Almaty.jpg" alt="A modern residential apartment complex" loading="lazy" onerror="this.remove()"><span class="blog-chip">Buying Guide</span></div>
-<div class="blog-body"><h3>Renting vs Buying in Gurgaon NCR: How to Decide</h3>
-<p>There is no universal right answer. Here is how to think about renting versus buying for your own situation.</p>
-<div class="blog-meta">1 Dec 2026 &middot; 5 min read</div>
-<div class="blog-more">Read article &rarr;</div></div></a><a class="blog-card" href="blog/buying-first-home-area.html">
-<div class="blog-thumb"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Mid-century_modern_house_in_Palm_Springs.jpg/1280px-Mid-century_modern_house_in_Palm_Springs.jpg" alt="A modern house exterior" loading="lazy" onerror="this.remove()"><span class="blog-chip">Buying Guide</span></div>
-<div class="blog-body"><h3>Buying Your First Home in Gurgaon: A Simple Guide</h3>
-<p>A first home is a big decision. Here is a calm, step-by-step way to approach it — from budget to site visit to paperwork.</p>
-<div class="blog-meta">5 Dec 2026 &middot; 5 min read</div>
-<div class="blog-more">Read article &rarr;</div></div></a><a class="blog-card" href="blog/selling-property-checklist.html">
-<div class="blog-thumb"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/This_house_is_sold%21.jpg/1280px-This_house_is_sold%21.jpg" alt="A house with a sold sign in front" loading="lazy" onerror="this.remove()"><span class="blog-chip">Selling Guide</span></div>
-<div class="blog-body"><h3>Selling a Property in Gurgaon? A Practical Checklist</h3>
-<p>Selling well is mostly preparation: the right price, clean papers, and a home that shows well. Here is the checklist.</p>
-<div class="blog-meta">2 Dec 2026 &middot; 5 min read</div>
-<div class="blog-more">Read article &rarr;</div></div></a>
-</div><div class="news-block"><div class="news-head">Latest News <span>&middot; Real estate, Gurgaon</span></div><a class="news-row" href="https://news.google.com/rss/articles/CBMi2gFBVV95cUxNVzc5M2xldWR5Q3B5bTZYaG5uOU1jNThOTTF0dTFpa1YxTVBCRkx2XzJDYkFiSXhndXJuT0ZNRWRPSXp6Rmg0bll1ZUF0ZHI1eEI5anpyeExKbnNLQXZnNjlIZlF3WjJrWTlaTHBYRWw0dThuQVFSSjlnclpYdW9nTVdubmh0ZU9CWE8wWmNpRG84WEt4eWJuMEMxWUFyLVdqb29QZ05uY2hDVWw0Rm15WXROTWFoMzJFRXV3RV9ha0Rpb3Vpa2RmTDMzSUJrdXZvZ2o1cW5DVU5rUQ?oc=5" target="_blank" rel="noopener"><span class="news-title">Luxury Housing Takes Centre Stage as NCR Developers Focus on Premium and Luxury Residential Supply</span><span class="news-meta">indiagazette.com &middot; 25 Nov 2026</span></a><a class="news-row" href="https://news.google.com/rss/articles/CBMi2AFBVV95cUxOMTl4TzlqcWFDMXplZTlIRVJUMWY2OGxsYlMyai11Z2w3bnRNM0lUdVFTWFpzM2EweWdneUljajdkdGJydVFqdk4xaktaWTRab2puUFFqQ2oxLVJob3hHMG5XTmdlU0xTRzc5N3Q5ZU5wNExyUFhQMnE3MXFaUVBlZDVfMlRPbllseVQwOTRqRW00VUIydTZpRVd4N1dsenE5MWFSckE3Vk13S0dQQmpkTVlEdmUybzFRQ1dXNnJMcGpwZm9rUGlaVy1OQTNCWVcxMUpkQzh5UmnSAd4BQVVfeXFMT1hydVl0b0dBZURFcU5YelNGWmw2NFY0bjJaS01MWTAwa0tuQmRqQ2t1U2NRQ3FiRTc5VW1VWkdyU0xUNTBWc0pKRFZPVUcwTHY4QlBib213MVhrRUpzb0x6dTIxSWRYQXhuT21vUXgwWDBxVUxBZ1N5OWxUaGJYNWxpOGJEaUxOZDN0dFJiSF9xbU9USzZ1NkdpLThlVjE4RTdSUWVpcGtsOEtVTndGM2VfYmctREJHTEtaM05fUjIyLTVORTdxeTBWRTNYSVBKS28wZ0F5SU5YN3ZGS253?oc=5" target="_blank" rel="noopener"><span class="news-title">Signature Global secures development rights over 10.18-acre land in Sohna</span><span class="news-meta">ET Realty &middot; 20 Nov 2026</span></a><a class="news-row" href="https://news.google.com/rss/articles/CBMi1gFBVV95cUxNTWlQelVlVG9EaGZIZU9WcnFFLUpXdjktY3NOdDg4a1ZTZzdqVlcybERmZkI3QVpHOE1veWdJZ0hPalFTSk52dWFkLVg3Q1Azem9wTDN0TWU0cGZuSG1kQ05IOVhtN1hBVU9ZZ1NDdmoxcVNQSVRGaEhzYUhRaDd0eU1pOW1sdXN5NEpfX0MxclFRLUU3amZxbmw2VnFvZjJuM0FvTTJZTUJ2RzJBY1BnMTM3SzdMX2ttR2JqRGpGR3MzWGdwc0NXM09fLUo1VjNaVkppUGt3?oc=5" target="_blank" rel="noopener"><span class="news-title">Hines and Conscient to invest INR 1,000 crore in Gurugram housing project Elevate Vista</span><span class="news-meta">PropNewsTime &middot; 5 Dec 2026</span></a><p class="news-note">News from leading publications &mdash; tap any story to read the full article.</p></div></div></section>
-<section id="contact"><div class="wrap">
-<h2>Contact Us</h2>
-<p class="lead">Send an enquiry — it opens in WhatsApp, ready to send. No forms lost, no waiting.</p>
-<div class="contact-grid">
-<div class="info">
-<p><span class="lbl">Office</span><br>block-C, Plot-97, near Genpact, Gurugram, 122101</p>
-<p><span class="lbl">Phone</span><br>+91 88266 00421</p>
-<p><span class="lbl">Timings</span><br>Call for timings</p>
+<header>
+  <div class="head-in">
+    <a class="brand" href="#top"><span class="site-logo" role="img" aria-label="Rajbala Residency logo"></span></a>
+    <nav>
+      <a href="#top">Home</a>
+      <a href="#listings">Listings</a>
+      <a href="#areas">Areas</a>
+      <a href="#insights">Insights</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <span class="hdr-icons">
+      <a class="hdr-ic hdr-call" href="tel:+918826600421" aria-label="Phone"></a>
+      <a class="hdr-ic hdr-wa" href="https://wa.me/918826600421?text=Hello%20Rajbala%20Residency%2C%20I%20am%20looking%20for%20a%20property.%20Please%20help%20me%20with%20options." target="_blank" rel="noopener" aria-label="WhatsApp"></a>
+    </span>
+  </div>
+</header>
+
+<section class="hero" id="top" style="padding:0">
+  <img class="hero-bg" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Gurgaon_skyline.jpg/1280px-Gurgaon_skyline.jpg" alt="Gurgaon skyline" onerror="this.remove()">
+  <div class="hero-shade"></div>
+  <div class="hero-in">
+    <span class="pill">Gurgaon</span>
+    <h1>Find your home in Gurgaon</h1>
+    <p class="lede">Bungalows, floors and apartments in Gurgaon&rsquo;s best neighbourhoods &mdash; handpicked, visited and verified before we show them to you.</p>
+    <div class="search">
+      <div class="togs">
+        <button type="button" class="tog on" data-mode="sale" onclick="setMode('sale')">Buy</button>
+        <button type="button" class="tog" data-mode="rent" onclick="setMode('rent')">Rent</button>
+      </div>
+      <div class="srow">
+        <input id="q" type="text" placeholder="Search an area &mdash; Gurgaon&hellip;" oninput="applyFilter()">
+        <button type="button" class="btn" onclick="goSearch()">Search</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="trust">
+  <div class="trust-in">
+    <span><b>Gurgaon</b> specialist</span>
+    <span><b>1 area</b> served</span>
 </div>
-<form id="enquiryForm">
-<label for="fName">Your name</label>
-<input id="fName" name="name" type="text" required placeholder="Your full name">
-<label for="fPhone">Your phone</label>
-<input id="fPhone" name="phone" type="tel" required placeholder="Your mobile number">
-<label for="fType">I want to</label>
-<select id="fType" name="type"><option>Buy a property</option><option>Sell a property</option><option>Rent a property</option></select>
-<label for="fMsg">Your requirement</label>
-<textarea id="fMsg" name="message" rows="4" required placeholder="Budget, preferred area, timeline…"></textarea>
-<button type="submit">Send Enquiry on WhatsApp</button>
-</form>
 </div>
-</div></section>
-</main>
-<footer><div class="wrap">
-<p><strong>Rajbala Residency</strong> — Real Estate Agent in Gurgaon</p>
-<p>block-C, Plot-97, near Genpact, Gurugram, 122101</p>
-<p>Phone: +91 88266 00421</p>
-<p>&copy; 2026 Rajbala Residency. All rights reserved.</p>
-</div></footer>
+
+<div class="bsr"><a href="buy.html">Buy a Property</a><a href="sell.html">Sell Your Property</a><a href="rent.html">Rent &amp; Lease</a></div>
+
+<section id="listings">
+  <div class="wrap">
+    <h2>Featured Listings</h2>
+    <p class="sub">Demo listings shown to preview the design &mdash; your real properties will replace these after you share them.</p>
+    <div class="grid">
+      <article class="lcard" data-type="sale" data-area="Gurgaon" onclick="location.href='listings/l1.html'">
+        <a class="thumb" href="listings/l1.html"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Mid-century_modern_house_in_Palm_Springs.jpg/1280px-Mid-century_modern_house_in_Palm_Springs.jpg" alt="Sample photo: modern house exterior" loading="lazy" onerror="this.remove()"><span class="badge">For Sale</span><span class="badge demo">Demo</span></a>
+        <div class="lbody"><h3><a href="listings/l1.html">3 BHK Independent House — Gurgaon</a></h3><p class="specs">3 beds · 3 baths · 240 sq yd</p><p class="price">Price on request</p><a class="wa-btn" href="https://wa.me/918826600421?text=Hello%20Rajbala%20Residency%2C%20I%27m%20interested%20in%20the%203%20BHK%20Independent%20House%20in%20Gurgaon%20%28For%20Sale%29.%20Please%20share%20details." onclick="event.stopPropagation()" target="_blank" rel="noopener">Enquire on WhatsApp</a></div>
+      </article>
+      <article class="lcard" data-type="sale" data-area="Gurgaon" onclick="location.href='listings/l2.html'">
+        <a class="thumb" href="listings/l2.html"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/This_house_is_sold%21.jpg/1280px-This_house_is_sold%21.jpg" alt="Sample photo: house with sold sign" loading="lazy" onerror="this.remove()"><span class="badge">For Sale</span><span class="badge demo">Demo</span></a>
+        <div class="lbody"><h3><a href="listings/l2.html">4 BHK Bungalow — Gurgaon</a></h3><p class="specs">4 beds · 4 baths · 400 sq yd</p><p class="price">Price on request</p><a class="wa-btn" href="https://wa.me/918826600421?text=Hello%20Rajbala%20Residency%2C%20I%27m%20interested%20in%20the%204%20BHK%20Bungalow%20in%20Gurgaon%20%28For%20Sale%29.%20Please%20share%20details." onclick="event.stopPropagation()" target="_blank" rel="noopener">Enquire on WhatsApp</a></div>
+      </article>
+      <article class="lcard" data-type="rent" data-area="Gurgaon" onclick="location.href='listings/l3.html'">
+        <a class="thumb" href="listings/l3.html"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Abay_130_residential_complex_facade_at_Abay_Avenue_130k3_in_Almaty.jpg/1280px-Abay_130_residential_complex_facade_at_Abay_Avenue_130k3_in_Almaty.jpg" alt="Sample photo: residential complex facade" loading="lazy" onerror="this.remove()"><span class="badge rent">For Rent</span><span class="badge demo">Demo</span></a>
+        <div class="lbody"><h3><a href="listings/l3.html">2 BHK Apartment — Gurgaon</a></h3><p class="specs">2 beds · 2 baths · 1,450 sq ft</p><p class="price">Price on request</p><a class="wa-btn" href="https://wa.me/918826600421?text=Hello%20Rajbala%20Residency%2C%20I%27m%20interested%20in%20the%202%20BHK%20Apartment%20in%20Gurgaon%20%28For%20Rent%29.%20Please%20share%20details." onclick="event.stopPropagation()" target="_blank" rel="noopener">Enquire on WhatsApp</a></div>
+      </article>
+      <article class="lcard" data-type="sale" data-area="Gurgaon" onclick="location.href='listings/l4.html'">
+        <a class="thumb" href="listings/l4.html"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/House_facade_in_%C3%8Ele_d%27Orl%C3%A9ans%2C_Quebec_city%2C_Quebec%2C_Canada202204-23.jpg/1280px-House_facade_in_%C3%8Ele_d%27Orl%C3%A9ans%2C_Quebec_city%2C_Quebec%2C_Canada202204-23.jpg" alt="Sample photo: house facade" loading="lazy" onerror="this.remove()"><span class="badge">For Sale</span><span class="badge demo">Demo</span></a>
+        <div class="lbody"><h3><a href="listings/l4.html">3 BHK Independent Floor — Gurgaon</a></h3><p class="specs">3 beds · 3 baths · 210 sq yd</p><p class="price">Price on request</p><a class="wa-btn" href="https://wa.me/918826600421?text=Hello%20Rajbala%20Residency%2C%20I%27m%20interested%20in%20the%203%20BHK%20Independent%20Floor%20in%20Gurgaon%20%28For%20Sale%29.%20Please%20share%20details." onclick="event.stopPropagation()" target="_blank" rel="noopener">Enquire on WhatsApp</a></div>
+      </article>
+      <article class="lcard" data-type="rent" data-area="Gurgaon" onclick="location.href='listings/l5.html'">
+        <a class="thumb" href="listings/l5.html"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/New_Delhi_skyline_at_dusk.jpg/1280px-New_Delhi_skyline_at_dusk.jpg" alt="Sample photo: New Delhi skyline at dusk" loading="lazy" onerror="this.remove()"><span class="badge rent">For Rent</span><span class="badge demo">Demo</span></a>
+        <div class="lbody"><h3><a href="listings/l5.html">3 BHK Apartment — Gurgaon</a></h3><p class="specs">3 beds · 2 baths · 2,100 sq ft</p><p class="price">Price on request</p><a class="wa-btn" href="https://wa.me/918826600421?text=Hello%20Rajbala%20Residency%2C%20I%27m%20interested%20in%20the%203%20BHK%20Apartment%20in%20Gurgaon%20%28For%20Rent%29.%20Please%20share%20details." onclick="event.stopPropagation()" target="_blank" rel="noopener">Enquire on WhatsApp</a></div>
+      </article>
+      <article class="lcard" data-type="sale" data-area="Gurgaon" onclick="location.href='listings/l6.html'">
+        <a class="thumb" href="listings/l6.html"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Marine_House_Facade%2C_Fremantle%2C_May_2026_01.jpg/1280px-Marine_House_Facade%2C_Fremantle%2C_May_2026_01.jpg" alt="Sample photo: modern house facade" loading="lazy" onerror="this.remove()"><span class="badge">For Sale</span><span class="badge demo">Demo</span></a>
+        <div class="lbody"><h3><a href="listings/l6.html">4 BHK Builder Floor — Gurgaon</a></h3><p class="specs">4 beds · 3 baths · 350 sq yd</p><p class="price">Price on request</p><a class="wa-btn" href="https://wa.me/918826600421?text=Hello%20Rajbala%20Residency%2C%20I%27m%20interested%20in%20the%204%20BHK%20Builder%20Floor%20in%20Gurgaon%20%28For%20Sale%29.%20Please%20share%20details." onclick="event.stopPropagation()" target="_blank" rel="noopener">Enquire on WhatsApp</a></div>
+      </article>
+</div>
+    <p id="nores">No homes match that search yet &mdash; send an enquiry and we will find options for you.</p>
+  </div>
+</section>
+
+<section class="how">
+  <div class="wrap">
+    <div class="how-grid">
+      <div>
+        <h2>How it works</h2>
+        <p class="sub">Three simple steps from first message to keys in hand.</p>
+        <div class="step"><span class="num">1</span><div><h3>Share your requirement</h3><p>Budget, area, bedrooms &mdash; tell us on WhatsApp or through the form below.</p></div></div>
+        <div class="step"><span class="num">2</span><div><h3>Visit handpicked homes</h3><p>We shortlist only homes that match, and walk you through them ourselves.</p></div></div>
+        <div class="step"><span class="num">3</span><div><h3>Close with clear paperwork</h3><p>Sale deed, registration and payments &mdash; explained in plain words, nothing hidden.</p></div></div>
+      </div>
+      <figure class="how-img">
+        <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Legal_Contract_%26_Signature_-_Warm_Tones.jpg/1280px-Legal_Contract_%26_Signature_-_Warm_Tones.jpg" alt="Signing property documents" loading="lazy" onerror="this.remove()">
+        <figcaption>Clear paperwork, every time.</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section id="areas">
+  <div class="wrap">
+    <h2>Areas we cover</h2>
+    <p class="sub">Gurgaon&rsquo;s best neighbourhoods, street by street.</p>
+    <div class="chips">
+      <span class="chip"><b>Gurgaon</b></span>
+</div>
+  </div>
+</section>
+
+<section class="ins" id="insights">
+  <div class="wrap">
+    <h2>Insights &amp; guides</h2>
+    <p class="sub">Practical reading for buyers and sellers in Gurgaon.</p>
+    <div class="grid">
+      <a class="icard" href="blog/renting-vs-buying-delhi-ncr.html"><span class="cat">Buying Guide</span><h3>Renting vs Buying in Gurgaon NCR: How to Decide</h3><p>There is no universal right answer. Here is how to think about renting versus buying for your own situation.</p><span class="more">Read article &rarr;</span></a>
+      <a class="icard" href="blog/buying-first-home-area.html"><span class="cat">Buying Guide</span><h3>Buying Your First Home in Gurgaon: A Simple Guide</h3><p>A first home is a big decision. Here is a calm, step-by-step way to approach it — from budget to site visit to paperwork.</p><span class="more">Read article &rarr;</span></a>
+      <a class="icard" href="blog/selling-property-checklist.html"><span class="cat">Selling Guide</span><h3>Selling a Property in Gurgaon? A Practical Checklist</h3><p>Selling well is mostly preparation: the right price, clean papers, and a home that shows well. Here is the checklist.</p><span class="more">Read article &rarr;</span></a>
+</div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <h2>Get in touch</h2>
+    <p class="sub">Tell us what you are looking for and we will build your shortlist.</p>
+    <div class="contact-grid">
+      <form onsubmit="return sendEnquiry(event)">
+        <label for="fname">Your name</label>
+        <input id="fname" type="text" required placeholder="Full name">
+        <label for="fphone">Phone number</label>
+        <input id="fphone" type="tel" required placeholder="+91">
+        <label>Interested in</label>
+        <div class="ipills">
+          <button type="button" class="ipill on" data-v="Buying a home" onclick="setInt(this)">Buying a home</button>
+          <button type="button" class="ipill" data-v="Selling a property" onclick="setInt(this)">Selling a property</button>
+          <button type="button" class="ipill" data-v="Renting a home" onclick="setInt(this)">Renting a home</button>
+        </div>
+        <label for="fmsg">Message</label>
+        <textarea id="fmsg" rows="4" placeholder="Area, budget, bedrooms&hellip;"></textarea>
+        <button class="btn" type="submit">Send enquiry on WhatsApp</button>
+      </form>
+      <div class="cinfo">
+        <h3>Visit or reach us</h3>
+        <p><b>Office:</b> block-C, Plot-97, near Genpact, Gurugram, 122101</p>
+        <p><b>Phone:</b> +91 88266 00421</p>
+</div>
+    </div>
+  </div>
+</section>
+
+<footer><b>Rajbala Residency</b> &middot; Gurgaon &middot; +91 88266 00421</footer>
+
+<a class="fab" href="https://wa.me/918826600421?text=Hello%20Rajbala%20Residency%2C%20I%20am%20looking%20for%20a%20property.%20Please%20help%20me%20with%20options." target="_blank" rel="noopener" aria-label="Chat on WhatsApp"></a>
+
 <script>
-document.getElementById('enquiryForm').addEventListener('submit',function(e){
-e.preventDefault();
-var n=document.getElementById('fName').value.trim();
-var ph=document.getElementById('fPhone').value.trim();
-var t=document.getElementById('fType').value;
-var m=document.getElementById('fMsg').value.trim();
-var text='Hello Rajbala Residency, my name is '+n+'. I want to: '+t+'. My phone: '+ph+'. Requirement: '+m;
-window.open('https://wa.me/918826600421?text='+encodeURIComponent(text),'_blank');
-});
+var mode='sale', interest='Buying a home';
+function setMode(m){mode=m;document.querySelectorAll('.tog').forEach(function(b){b.classList.toggle('on',b.dataset.mode===m)});applyFilter();}
+function applyFilter(){var q=document.getElementById('q').value.toLowerCase().trim(),n=0;document.querySelectorAll('.lcard').forEach(function(c){var ok=c.dataset.type===mode&&(!q||c.dataset.area.toLowerCase().indexOf(q)>-1);c.style.display=ok?'':'none';if(ok)n++;});document.getElementById('nores').style.display=n?'none':'block';}
+function goSearch(){applyFilter();document.getElementById('listings').scrollIntoView({behavior:'smooth'});}
+function setInt(b){interest=b.dataset.v;document.querySelectorAll('.ipill').forEach(function(p){p.classList.toggle('on',p===b)});}
+function sendEnquiry(e){e.preventDefault();var t='Hello Rajbala Residency, I am '+document.getElementById('fname').value+' ('+document.getElementById('fphone').value+'). I am interested in '+interest+'. '+document.getElementById('fmsg').value;window.open('https://wa.me/918826600421?text='+encodeURIComponent(t),'_blank');return false;}
 </script>
 </body>
 </html>

@@ -1,221 +1,174 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Rockpro Consulting | Real Estate Agent in Gurgaon</title>
-<meta name="description" content="Rockpro Consulting — real estate agent in Gurgaon. Help with buying, selling and renting property.">
-<style>/* --- logo + header icons --- */
-.rlg-badge{display:inline-flex;align-items:center;justify-content:center;width:38px;height:38px;border-radius:10px;color:#fff;font-weight:800;font-size:15px;flex:0 0 auto}
-.brand{display:inline-flex;align-items:center;gap:10px;text-decoration:none;color:inherit}
-.rlg-word{display:flex;flex-direction:column;line-height:1.15}
-.rlg-name{font-weight:800;font-size:17px}
-.rlg-sub{font-size:12px;color:#6b7280}
-.hdr-icons{display:inline-flex;gap:8px;margin-left:auto}
-.hdr-ic{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:50%;color:#fff;text-decoration:none;flex:0 0 auto}
-.hdr-ic svg{width:15px;height:15px;display:block}
-.hdr-call{background:#2563eb}
-.hdr-wa{background:#25D366}
-header{display:flex;align-items:center;gap:10px;padding:12px 16px;border-bottom:1px solid #e5e7eb}
-:root{--p:#2563eb;--d:#1e40af}
-*{box-sizing:border-box}
-html,body{overflow-x:clip}
-body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;color:#1f2937;line-height:1.6;background:#fff}
-a{color:var(--p)}
-img{max-width:100%}
-.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
-nav{border-top:1px solid #f3f4f6}
-nav .wrap{display:flex;gap:4px;flex-wrap:wrap;padding-top:0;padding-bottom:0}
-nav a{display:inline-block;padding:9px 12px;text-decoration:none;color:#374151;font-size:14px;font-weight:600}
-nav a:hover{color:var(--p)}
-.hero{background:linear-gradient(135deg,var(--p) 0%,var(--d) 100%);color:#fff;padding:56px 0 48px}
-.hero h1{margin:0 0 10px;font-size:32px;line-height:1.2;overflow-wrap:anywhere}
-.hero p{margin:0;max-width:640px;font-size:17px;opacity:.95}
-.hero .pill{display:inline-block;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:4px 12px;font-size:13px;font-weight:700;margin-bottom:14px}
-section{padding:44px 0}
-section h2{margin:0 0 8px;font-size:24px;line-height:1.3}
-section .lead{color:#4b5563;max-width:720px;margin:0 0 20px}
-.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-.card{border:1px solid #e5e7eb;border-radius:14px;padding:20px;background:#fff}
-.card h3{margin:0 0 8px;font-size:18px}
-.card p{margin:0;color:#4b5563;font-size:15px}
-.tag{display:inline-block;background:#f3f4f6;color:#374151;font-size:11px;font-weight:700;letter-spacing:.06em;padding:4px 9px;border-radius:999px;margin-bottom:10px}
-.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
-.step{border:1px solid #e5e7eb;border-radius:14px;padding:20px;background:#f9fafb}
-.step .n{width:32px;height:32px;border-radius:50%;background:var(--p);color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center;margin-bottom:10px}
-.step h3{margin:0 0 6px;font-size:16px}
-.step p{margin:0;color:#4b5563;font-size:14px}
-.chips{display:flex;flex-wrap:wrap;gap:8px}
-.chip{border:1px solid #d1d5db;border-radius:999px;padding:7px 14px;font-size:14px;background:#fff}
-.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:start}
-.info p{margin:0 0 10px;overflow-wrap:anywhere}
-.info .lbl{font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#6b7280}
-form{border:1px solid #e5e7eb;border-radius:14px;padding:20px;background:#f9fafb}
-form label{display:block;font-size:14px;font-weight:600;margin:0 0 4px}
-form input,form textarea,form select{width:100%;border:1px solid #d1d5db;border-radius:8px;padding:10px 12px;font-size:15px;font-family:inherit;margin-bottom:14px;background:#fff}
-form button{width:100%;background:#25D366;color:#fff;border:0;border-radius:8px;padding:12px;font-size:16px;font-weight:700;cursor:pointer}
-form button:hover{filter:brightness(.95)}
-footer{background:#111827;color:#9ca3af;padding:28px 0;font-size:14px}
-footer p{margin:0 0 6px;overflow-wrap:anywhere}
-footer strong{color:#fff}
-@media(max-width:760px){
-  .grid3{grid-template-columns:1fr}
-  .steps{grid-template-columns:1fr 1fr}
-  .contact-grid{grid-template-columns:1fr}
-  .hero h1{font-size:26px}
-  .hero{padding:40px 0 36px}
-  section{padding:32px 0}
-}
-@media(max-width:420px){
-  .steps{grid-template-columns:1fr}
-  .rlg-name{font-size:15px}
-}
-
-.blog-sec{padding:56px 0}
-.blog-eyebrow{font-size:12px;letter-spacing:.14em;text-transform:uppercase;opacity:.6;font-weight:700}
-.blog-sec h2{font-size:30px;margin:8px 0 6px}
-.blog-sub{opacity:.75;margin:0 0 22px;max-width:640px}
-.blog-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-@media(max-width:760px){.blog-grid{grid-template-columns:1fr}}
-.blog-card{display:block;border:1px solid var(--line,#e5e7eb);border-radius:14px;overflow:hidden;text-decoration:none;color:inherit;background:var(--card,#fff)}
-.blog-thumb{position:relative;height:132px;overflow:hidden;background:linear-gradient(135deg,#2563eb 0%,#1a47a9 100%)}
-.blog-thumb img{width:100%;height:100%;object-fit:cover;display:block}
-.blog-chip{position:absolute;left:12px;bottom:12px;display:inline-block;background:rgba(255,255,255,.94);color:#111827;font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:5px 9px;border-radius:999px}
-.blog-body{padding:16px 16px 18px}
-.blog-body h3{font-size:17px;line-height:1.35;margin:0 0 8px}
-.blog-body p{font-size:14px;line-height:1.55;opacity:.78;margin:0 0 12px}
-.blog-meta{font-size:12px;opacity:.6}
-.blog-more{font-size:13px;font-weight:700;color:#2563eb}
-
-.news-block{margin-top:30px;border-top:1px solid var(--line,#e5e7eb);padding-top:22px}
-.news-head{font-size:15px;font-weight:800;margin:0 0 4px}
-.news-head span{font-weight:600;opacity:.55}
-.news-row{display:block;text-decoration:none;color:inherit;padding:12px 2px;border-bottom:1px solid var(--line,#e5e7eb)}
-.news-row:last-of-type{border-bottom:0}
-.news-title{display:block;font-size:15px;line-height:1.45;font-weight:600}
-.news-meta{display:block;font-size:12px;opacity:.6;margin-top:3px}
-.news-note{font-size:12px;opacity:.55;margin:10px 0 0}
-
-.card-link{display:block;text-decoration:none!important;color:inherit!important}
-.card-more{display:block;margin-top:10px;font-size:13px;font-weight:700;color:#2563eb}
-/* --- hero dark premium (variant A) --- */
-.hero.hero-a{position:relative;overflow:hidden;padding:64px 20px 132px;
- background:radial-gradient(560px 300px at 88% -10%,rgba(255,255,255,.20),transparent 60%),
- linear-gradient(160deg,#102c69 0%,#2563eb 58%,#2563eb 100%);color:#fff}
-.hero.hero-a .hero-sky{position:absolute;left:0;right:0;bottom:0;width:100%;height:96px}
-.hero.hero-a .hero-in{position:relative;max-width:680px;margin:0 auto;text-align:left}
-.hero.hero-a .hero-pill{display:inline-block;font-size:12px;font-weight:800;letter-spacing:.12em;
- text-transform:uppercase;color:#fff;background:rgba(255,255,255,.14);
- border:1px solid rgba(255,255,255,.35);padding:8px 14px;border-radius:999px;margin:0 0 18px}
-.hero.hero-a h1{color:#fff;font-size:clamp(32px,8.5vw,46px);line-height:1.08;margin:0 0 14px}
-.hero.hero-a .hero-lede{color:rgba(255,255,255,.88);font-size:17px;line-height:1.55;margin:0 0 22px;max-width:56ch}
-.hero.hero-a .hero-chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 22px}
-.hero.hero-a .hero-chips a{color:#fff;text-decoration:none;font-size:13.5px;font-weight:700;
- background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.35);
- padding:9px 14px;border-radius:999px}
-.hero.hero-a .hero-cta{display:inline-block;background:#fff;color:#2563eb;font-weight:800;
- font-size:15px;text-decoration:none;padding:13px 22px;border-radius:12px}
-@media(max-width:480px){.hero.hero-a{padding:48px 18px 118px}}
-/* --- named logo image --- */
-.rlg-logo-img{height:44px;width:auto;max-width:240px;object-fit:contain;display:block}
-@media(max-width:480px){.rlg-logo-img{height:38px;max-width:200px}}</style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rockpro Consulting — Homes in Gurgaon</title>
+<meta name="description" content="Rockpro Consulting, Gurgaon. Gurgaon homes — bungalows, floors and apartments.">
+<link rel="stylesheet" href="style.css">
 </head>
-<body id="top">
-<header><a class="brand" href="#top"><img class="rlg-logo-img" src="data:image/webp;base64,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" alt="Rockpro Consulting logo"></a><span class="hdr-icons"><a class="hdr-ic hdr-call" href="tel:+919871971896" aria-label="Call"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.02-.24 11.4 11.4 0 0 0 3.57.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1 11.4 11.4 0 0 0 .57 3.57 1 1 0 0 1-.25 1.02z"/></svg></a><a class="hdr-ic hdr-wa" href="https://wa.me/919871971896" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg></a></span></header>
-<nav><div class="wrap"><a href="#top">Home</a><a href="#about">About</a><a href="#services">Services</a><a href="#contact">Contact</a></div><a href="#insights">Insights</a></nav>
-<main>
-<section class="hero hero-a"><svg class="hero-sky" viewBox="0 0 1200 120" preserveAspectRatio="none" aria-hidden="true" fill="#ffffff" opacity="0.10"><rect x="0" y="73" width="54" height="47"/><rect x="64" y="83" width="37" height="37"/><rect x="118" y="80" width="68" height="40"/><rect x="195" y="85" width="71" height="35"/><rect x="284" y="65" width="66" height="55"/><rect x="354" y="37" width="39" height="83"/><rect x="403" y="62" width="38" height="58"/><rect x="446" y="38" width="69" height="82"/><rect x="519" y="77" width="70" height="43"/><rect x="596" y="85" width="71" height="35"/><rect x="680" y="42" width="71" height="78"/><rect x="755" y="87" width="48" height="33"/><rect x="815" y="55" width="42" height="65"/><rect x="867" y="77" width="43" height="43"/><rect x="923" y="69" width="53" height="51"/><rect x="981" y="68" width="71" height="52"/><rect x="1061" y="84" width="40" height="36"/><rect x="1114" y="66" width="37" height="54"/><rect x="1162" y="38" width="68" height="82"/></svg><div class="hero-in"><h1>Rockpro Consulting</h1><p class="hero-lede">Residential property guidance in Gurgaon — buy, sell or rent with clear advice and support at every step.</p><div class="hero-chips"><a href="#services">Buy a Property</a><a href="#services">Sell Your Property</a><a href="#services">Rent &amp; Lease</a></div><a class="hero-cta" href="#contact">Send an enquiry &rarr;</a></div></section>
-<section id="about"><div class="wrap">
-<h2>About Rockpro Consulting</h2>
-<p class="lead">Rockpro Consulting is a real estate agency based in Gurgaon. We work with buyers, sellers and tenants on residential property — helping with shortlisting, site visits and paperwork, from the first conversation to completion.</p>
-<p class="lead">Our office is at Adani Oyster Grande, Gurugram, 122006. Share your requirement and we will get back to you with options that fit.</p>
-</div></section>
-<section id="services" style="background:#f9fafb"><div class="wrap">
-<h2>Services</h2>
-<p class="lead">Three simple ways we can help — whether you are buying your first home, selling a property, or looking for a place on rent.</p>
-<div class="grid3">
-<a class="card-link" href="buy.html"><div class="card"><span class="tag">BUY</span><h3>Buy a Property</h3><p>Flats, builder floors, houses and plots in Gurgaon. We shortlist options that fit your budget and location, arrange visits and help with the paperwork.</p><span class="card-more">Learn more &rarr;</span></div></a>
-<a class="card-link" href="sell.html"><div class="card"><span class="tag">SELL</span><h3>Sell Your Property</h3><p>Present your property well, reach genuine buyers and close with support — from the first enquiry to the final paperwork.</p><span class="card-more">Learn more &rarr;</span></div></a>
-<a class="card-link" href="rent.html"><div class="card"><span class="tag">RENT</span><h3>Rent &amp; Lease</h3><p>Rental homes and commercial spaces in Gurgaon. We help tenants find the right place and owners find reliable tenants.</p><span class="card-more">Learn more &rarr;</span></div></a>
-</div>
-</div></section>
-<section id="areas"><div class="wrap">
-<h2>Areas Served</h2>
-<p class="lead">We work across the following areas:</p>
-<div class="chips"><span class="chip">Gurgaon</span></div>
-</div></section>
-<section id="process" style="background:#f9fafb"><div class="wrap">
-<h2>How It Works</h2>
-<p class="lead">A clear process, so you always know what happens next.</p>
-<div class="steps">
-<div class="step"><span class="n">1</span><h3>Share your requirement</h3><p>Tell us your budget, preferred area and timeline — by call, WhatsApp or the enquiry form.</p></div>
-<div class="step"><span class="n">2</span><h3>Get shortlisted options</h3><p>We share options that genuinely fit, not everything available.</p></div>
-<div class="step"><span class="n">3</span><h3>Visit and decide</h3><p>See shortlisted properties in person before you decide.</p></div>
-<div class="step"><span class="n">4</span><h3>Close with support</h3><p>We help with negotiation and paperwork until the deal is complete.</p></div>
-</div>
-</div></section>
+<body>
 
-<section class="blog-sec" id="insights"><div class="wrap">
-<div class="blog-eyebrow">Insights &amp; News</div>
-<h2>Insights &amp; News</h2>
-<p class="blog-sub">Practical guides and market updates from Rockpro Consulting — written for buyers and sellers in Gurgaon.</p>
-<div class="blog-grid">
-<a class="blog-card" href="blog/selling-property-checklist.html">
-<div class="blog-thumb"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/This_house_is_sold%21.jpg/1280px-This_house_is_sold%21.jpg" alt="A house with a sold sign in front" loading="lazy" onerror="this.remove()"><span class="blog-chip">Selling Guide</span></div>
-<div class="blog-body"><h3>Selling a Property in Gurgaon? A Practical Checklist</h3>
-<p>Selling well is mostly preparation: the right price, clean papers, and a home that shows well. Here is the checklist.</p>
-<div class="blog-meta">2 Dec 2026 &middot; 5 min read</div>
-<div class="blog-more">Read article &rarr;</div></div></a><a class="blog-card" href="blog/renting-vs-buying-delhi-ncr.html">
-<div class="blog-thumb"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Abay_130_residential_complex_facade_at_Abay_Avenue_130k3_in_Almaty.jpg/1280px-Abay_130_residential_complex_facade_at_Abay_Avenue_130k3_in_Almaty.jpg" alt="A modern residential apartment complex" loading="lazy" onerror="this.remove()"><span class="blog-chip">Buying Guide</span></div>
-<div class="blog-body"><h3>Renting vs Buying in Gurgaon NCR: How to Decide</h3>
-<p>There is no universal right answer. Here is how to think about renting versus buying for your own situation.</p>
-<div class="blog-meta">1 Dec 2026 &middot; 5 min read</div>
-<div class="blog-more">Read article &rarr;</div></div></a><a class="blog-card" href="blog/buying-first-home-area.html">
-<div class="blog-thumb"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Mid-century_modern_house_in_Palm_Springs.jpg/1280px-Mid-century_modern_house_in_Palm_Springs.jpg" alt="A modern house exterior" loading="lazy" onerror="this.remove()"><span class="blog-chip">Buying Guide</span></div>
-<div class="blog-body"><h3>Buying Your First Home in Gurgaon: A Simple Guide</h3>
-<p>A first home is a big decision. Here is a calm, step-by-step way to approach it — from budget to site visit to paperwork.</p>
-<div class="blog-meta">5 Dec 2026 &middot; 5 min read</div>
-<div class="blog-more">Read article &rarr;</div></div></a>
-</div><div class="news-block"><div class="news-head">Latest News <span>&middot; Real estate, Gurgaon</span></div><a class="news-row" href="https://news.google.com/rss/articles/CBMi2gFBVV95cUxNVzc5M2xldWR5Q3B5bTZYaG5uOU1jNThOTTF0dTFpa1YxTVBCRkx2XzJDYkFiSXhndXJuT0ZNRWRPSXp6Rmg0bll1ZUF0ZHI1eEI5anpyeExKbnNLQXZnNjlIZlF3WjJrWTlaTHBYRWw0dThuQVFSSjlnclpYdW9nTVdubmh0ZU9CWE8wWmNpRG84WEt4eWJuMEMxWUFyLVdqb29QZ05uY2hDVWw0Rm15WXROTWFoMzJFRXV3RV9ha0Rpb3Vpa2RmTDMzSUJrdXZvZ2o1cW5DVU5rUQ?oc=5" target="_blank" rel="noopener"><span class="news-title">Luxury Housing Takes Centre Stage as NCR Developers Focus on Premium and Luxury Residential Supply</span><span class="news-meta">indiagazette.com &middot; 25 Nov 2026</span></a><a class="news-row" href="https://news.google.com/rss/articles/CBMi2AFBVV95cUxOMTl4TzlqcWFDMXplZTlIRVJUMWY2OGxsYlMyai11Z2w3bnRNM0lUdVFTWFpzM2EweWdneUljajdkdGJydVFqdk4xaktaWTRab2puUFFqQ2oxLVJob3hHMG5XTmdlU0xTRzc5N3Q5ZU5wNExyUFhQMnE3MXFaUVBlZDVfMlRPbllseVQwOTRqRW00VUIydTZpRVd4N1dsenE5MWFSckE3Vk13S0dQQmpkTVlEdmUybzFRQ1dXNnJMcGpwZm9rUGlaVy1OQTNCWVcxMUpkQzh5UmnSAd4BQVVfeXFMT1hydVl0b0dBZURFcU5YelNGWmw2NFY0bjJaS01MWTAwa0tuQmRqQ2t1U2NRQ3FiRTc5VW1VWkdyU0xUNTBWc0pKRFZPVUcwTHY4QlBib213MVhrRUpzb0x6dTIxSWRYQXhuT21vUXgwWDBxVUxBZ1N5OWxUaGJYNWxpOGJEaUxOZDN0dFJiSF9xbU9USzZ1NkdpLThlVjE4RTdSUWVpcGtsOEtVTndGM2VfYmctREJHTEtaM05fUjIyLTVORTdxeTBWRTNYSVBKS28wZ0F5SU5YN3ZGS253?oc=5" target="_blank" rel="noopener"><span class="news-title">Signature Global secures development rights over 10.18-acre land in Sohna</span><span class="news-meta">ET Realty &middot; 20 Nov 2026</span></a><a class="news-row" href="https://news.google.com/rss/articles/CBMi1gFBVV95cUxNTWlQelVlVG9EaGZIZU9WcnFFLUpXdjktY3NOdDg4a1ZTZzdqVlcybERmZkI3QVpHOE1veWdJZ0hPalFTSk52dWFkLVg3Q1Azem9wTDN0TWU0cGZuSG1kQ05IOVhtN1hBVU9ZZ1NDdmoxcVNQSVRGaEhzYUhRaDd0eU1pOW1sdXN5NEpfX0MxclFRLUU3amZxbmw2VnFvZjJuM0FvTTJZTUJ2RzJBY1BnMTM3SzdMX2ttR2JqRGpGR3MzWGdwc0NXM09fLUo1VjNaVkppUGt3?oc=5" target="_blank" rel="noopener"><span class="news-title">Hines and Conscient to invest INR 1,000 crore in Gurugram housing project Elevate Vista</span><span class="news-meta">PropNewsTime &middot; 5 Dec 2026</span></a><p class="news-note">News from leading publications &mdash; tap any story to read the full article.</p></div></div></section>
-<section id="contact"><div class="wrap">
-<h2>Contact Us</h2>
-<p class="lead">Send an enquiry — it opens in WhatsApp, ready to send. No forms lost, no waiting.</p>
-<div class="contact-grid">
-<div class="info">
-<p><span class="lbl">Office</span><br>Adani Oyster Grande, Gurugram, 122006</p>
-<p><span class="lbl">Phone</span><br>+91 98719 71896</p>
-<p><span class="lbl">Timings</span><br>Call for timings</p>
+<header>
+  <div class="head-in">
+    <a class="brand" href="#top"><span class="site-logo" role="img" aria-label="Rockpro Consulting logo"></span></a>
+    <nav>
+      <a href="#top">Home</a>
+      <a href="#listings">Listings</a>
+      <a href="#areas">Areas</a>
+      <a href="#insights">Insights</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <span class="hdr-icons">
+      <a class="hdr-ic hdr-call" href="tel:+919871971896" aria-label="Phone"></a>
+      <a class="hdr-ic hdr-wa" href="https://wa.me/919871971896?text=Hello%20Rockpro%20Consulting%2C%20I%20am%20looking%20for%20a%20property.%20Please%20help%20me%20with%20options." target="_blank" rel="noopener" aria-label="WhatsApp"></a>
+    </span>
+  </div>
+</header>
+
+<section class="hero" id="top" style="padding:0">
+  <img class="hero-bg" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Gurgaon_skyline.jpg/1280px-Gurgaon_skyline.jpg" alt="Gurgaon skyline" onerror="this.remove()">
+  <div class="hero-shade"></div>
+  <div class="hero-in">
+    <span class="pill">Gurgaon</span>
+    <h1>Find your home in Gurgaon</h1>
+    <p class="lede">Bungalows, floors and apartments in Gurgaon&rsquo;s best neighbourhoods &mdash; handpicked, visited and verified before we show them to you.</p>
+    <div class="search">
+      <div class="togs">
+        <button type="button" class="tog on" data-mode="sale" onclick="setMode('sale')">Buy</button>
+        <button type="button" class="tog" data-mode="rent" onclick="setMode('rent')">Rent</button>
+      </div>
+      <div class="srow">
+        <input id="q" type="text" placeholder="Search an area &mdash; Gurgaon&hellip;" oninput="applyFilter()">
+        <button type="button" class="btn" onclick="goSearch()">Search</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="trust">
+  <div class="trust-in">
+    <span><b>Gurgaon</b> specialist</span>
+    <span><b>1 area</b> served</span>
 </div>
-<form id="enquiryForm">
-<label for="fName">Your name</label>
-<input id="fName" name="name" type="text" required placeholder="Your full name">
-<label for="fPhone">Your phone</label>
-<input id="fPhone" name="phone" type="tel" required placeholder="Your mobile number">
-<label for="fType">I want to</label>
-<select id="fType" name="type"><option>Buy a property</option><option>Sell a property</option><option>Rent a property</option></select>
-<label for="fMsg">Your requirement</label>
-<textarea id="fMsg" name="message" rows="4" required placeholder="Budget, preferred area, timeline…"></textarea>
-<button type="submit">Send Enquiry on WhatsApp</button>
-</form>
 </div>
-</div></section>
-</main>
-<footer><div class="wrap">
-<p><strong>Rockpro Consulting</strong> — Real Estate Agent in Gurgaon</p>
-<p>Adani Oyster Grande, Gurugram, 122006</p>
-<p>Phone: +91 98719 71896</p>
-<p>&copy; 2026 Rockpro Consulting. All rights reserved.</p>
-</div></footer>
+
+<div class="bsr"><a href="buy.html">Buy a Property</a><a href="sell.html">Sell Your Property</a><a href="rent.html">Rent &amp; Lease</a></div>
+
+<section id="listings">
+  <div class="wrap">
+    <h2>Featured Listings</h2>
+    <p class="sub">Demo listings shown to preview the design &mdash; your real properties will replace these after you share them.</p>
+    <div class="grid">
+      <article class="lcard" data-type="sale" data-area="Gurgaon" onclick="location.href='listings/l1.html'">
+        <a class="thumb" href="listings/l1.html"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Mid-century_modern_house_in_Palm_Springs.jpg/1280px-Mid-century_modern_house_in_Palm_Springs.jpg" alt="Sample photo: modern house exterior" loading="lazy" onerror="this.remove()"><span class="badge">For Sale</span><span class="badge demo">Demo</span></a>
+        <div class="lbody"><h3><a href="listings/l1.html">3 BHK Independent House — Gurgaon</a></h3><p class="specs">3 beds · 3 baths · 240 sq yd</p><p class="price">Price on request</p><a class="wa-btn" href="https://wa.me/919871971896?text=Hello%20Rockpro%20Consulting%2C%20I%27m%20interested%20in%20the%203%20BHK%20Independent%20House%20in%20Gurgaon%20%28For%20Sale%29.%20Please%20share%20details." onclick="event.stopPropagation()" target="_blank" rel="noopener">Enquire on WhatsApp</a></div>
+      </article>
+      <article class="lcard" data-type="sale" data-area="Gurgaon" onclick="location.href='listings/l2.html'">
+        <a class="thumb" href="listings/l2.html"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/This_house_is_sold%21.jpg/1280px-This_house_is_sold%21.jpg" alt="Sample photo: house with sold sign" loading="lazy" onerror="this.remove()"><span class="badge">For Sale</span><span class="badge demo">Demo</span></a>
+        <div class="lbody"><h3><a href="listings/l2.html">4 BHK Bungalow — Gurgaon</a></h3><p class="specs">4 beds · 4 baths · 400 sq yd</p><p class="price">Price on request</p><a class="wa-btn" href="https://wa.me/919871971896?text=Hello%20Rockpro%20Consulting%2C%20I%27m%20interested%20in%20the%204%20BHK%20Bungalow%20in%20Gurgaon%20%28For%20Sale%29.%20Please%20share%20details." onclick="event.stopPropagation()" target="_blank" rel="noopener">Enquire on WhatsApp</a></div>
+      </article>
+      <article class="lcard" data-type="rent" data-area="Gurgaon" onclick="location.href='listings/l3.html'">
+        <a class="thumb" href="listings/l3.html"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Abay_130_residential_complex_facade_at_Abay_Avenue_130k3_in_Almaty.jpg/1280px-Abay_130_residential_complex_facade_at_Abay_Avenue_130k3_in_Almaty.jpg" alt="Sample photo: residential complex facade" loading="lazy" onerror="this.remove()"><span class="badge rent">For Rent</span><span class="badge demo">Demo</span></a>
+        <div class="lbody"><h3><a href="listings/l3.html">2 BHK Apartment — Gurgaon</a></h3><p class="specs">2 beds · 2 baths · 1,450 sq ft</p><p class="price">Price on request</p><a class="wa-btn" href="https://wa.me/919871971896?text=Hello%20Rockpro%20Consulting%2C%20I%27m%20interested%20in%20the%202%20BHK%20Apartment%20in%20Gurgaon%20%28For%20Rent%29.%20Please%20share%20details." onclick="event.stopPropagation()" target="_blank" rel="noopener">Enquire on WhatsApp</a></div>
+      </article>
+      <article class="lcard" data-type="sale" data-area="Gurgaon" onclick="location.href='listings/l4.html'">
+        <a class="thumb" href="listings/l4.html"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/House_facade_in_%C3%8Ele_d%27Orl%C3%A9ans%2C_Quebec_city%2C_Quebec%2C_Canada202204-23.jpg/1280px-House_facade_in_%C3%8Ele_d%27Orl%C3%A9ans%2C_Quebec_city%2C_Quebec%2C_Canada202204-23.jpg" alt="Sample photo: house facade" loading="lazy" onerror="this.remove()"><span class="badge">For Sale</span><span class="badge demo">Demo</span></a>
+        <div class="lbody"><h3><a href="listings/l4.html">3 BHK Independent Floor — Gurgaon</a></h3><p class="specs">3 beds · 3 baths · 210 sq yd</p><p class="price">Price on request</p><a class="wa-btn" href="https://wa.me/919871971896?text=Hello%20Rockpro%20Consulting%2C%20I%27m%20interested%20in%20the%203%20BHK%20Independent%20Floor%20in%20Gurgaon%20%28For%20Sale%29.%20Please%20share%20details." onclick="event.stopPropagation()" target="_blank" rel="noopener">Enquire on WhatsApp</a></div>
+      </article>
+      <article class="lcard" data-type="rent" data-area="Gurgaon" onclick="location.href='listings/l5.html'">
+        <a class="thumb" href="listings/l5.html"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/New_Delhi_skyline_at_dusk.jpg/1280px-New_Delhi_skyline_at_dusk.jpg" alt="Sample photo: New Delhi skyline at dusk" loading="lazy" onerror="this.remove()"><span class="badge rent">For Rent</span><span class="badge demo">Demo</span></a>
+        <div class="lbody"><h3><a href="listings/l5.html">3 BHK Apartment — Gurgaon</a></h3><p class="specs">3 beds · 2 baths · 2,100 sq ft</p><p class="price">Price on request</p><a class="wa-btn" href="https://wa.me/919871971896?text=Hello%20Rockpro%20Consulting%2C%20I%27m%20interested%20in%20the%203%20BHK%20Apartment%20in%20Gurgaon%20%28For%20Rent%29.%20Please%20share%20details." onclick="event.stopPropagation()" target="_blank" rel="noopener">Enquire on WhatsApp</a></div>
+      </article>
+      <article class="lcard" data-type="sale" data-area="Gurgaon" onclick="location.href='listings/l6.html'">
+        <a class="thumb" href="listings/l6.html"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Marine_House_Facade%2C_Fremantle%2C_May_2026_01.jpg/1280px-Marine_House_Facade%2C_Fremantle%2C_May_2026_01.jpg" alt="Sample photo: modern house facade" loading="lazy" onerror="this.remove()"><span class="badge">For Sale</span><span class="badge demo">Demo</span></a>
+        <div class="lbody"><h3><a href="listings/l6.html">4 BHK Builder Floor — Gurgaon</a></h3><p class="specs">4 beds · 3 baths · 350 sq yd</p><p class="price">Price on request</p><a class="wa-btn" href="https://wa.me/919871971896?text=Hello%20Rockpro%20Consulting%2C%20I%27m%20interested%20in%20the%204%20BHK%20Builder%20Floor%20in%20Gurgaon%20%28For%20Sale%29.%20Please%20share%20details." onclick="event.stopPropagation()" target="_blank" rel="noopener">Enquire on WhatsApp</a></div>
+      </article>
+</div>
+    <p id="nores">No homes match that search yet &mdash; send an enquiry and we will find options for you.</p>
+  </div>
+</section>
+
+<section class="how">
+  <div class="wrap">
+    <div class="how-grid">
+      <div>
+        <h2>How it works</h2>
+        <p class="sub">Three simple steps from first message to keys in hand.</p>
+        <div class="step"><span class="num">1</span><div><h3>Share your requirement</h3><p>Budget, area, bedrooms &mdash; tell us on WhatsApp or through the form below.</p></div></div>
+        <div class="step"><span class="num">2</span><div><h3>Visit handpicked homes</h3><p>We shortlist only homes that match, and walk you through them ourselves.</p></div></div>
+        <div class="step"><span class="num">3</span><div><h3>Close with clear paperwork</h3><p>Sale deed, registration and payments &mdash; explained in plain words, nothing hidden.</p></div></div>
+      </div>
+      <figure class="how-img">
+        <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Legal_Contract_%26_Signature_-_Warm_Tones.jpg/1280px-Legal_Contract_%26_Signature_-_Warm_Tones.jpg" alt="Signing property documents" loading="lazy" onerror="this.remove()">
+        <figcaption>Clear paperwork, every time.</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section id="areas">
+  <div class="wrap">
+    <h2>Areas we cover</h2>
+    <p class="sub">Gurgaon&rsquo;s best neighbourhoods, street by street.</p>
+    <div class="chips">
+      <span class="chip"><b>Gurgaon</b></span>
+</div>
+  </div>
+</section>
+
+<section class="ins" id="insights">
+  <div class="wrap">
+    <h2>Insights &amp; guides</h2>
+    <p class="sub">Practical reading for buyers and sellers in Gurgaon.</p>
+    <div class="grid">
+      <a class="icard" href="blog/selling-property-checklist.html"><span class="cat">Selling Guide</span><h3>Selling a Property in Gurgaon? A Practical Checklist</h3><p>Selling well is mostly preparation: the right price, clean papers, and a home that shows well. Here is the checklist.</p><span class="more">Read article &rarr;</span></a>
+      <a class="icard" href="blog/renting-vs-buying-delhi-ncr.html"><span class="cat">Buying Guide</span><h3>Renting vs Buying in Gurgaon NCR: How to Decide</h3><p>There is no universal right answer. Here is how to think about renting versus buying for your own situation.</p><span class="more">Read article &rarr;</span></a>
+      <a class="icard" href="blog/buying-first-home-area.html"><span class="cat">Buying Guide</span><h3>Buying Your First Home in Gurgaon: A Simple Guide</h3><p>A first home is a big decision. Here is a calm, step-by-step way to approach it — from budget to site visit to paperwork.</p><span class="more">Read article &rarr;</span></a>
+</div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <h2>Get in touch</h2>
+    <p class="sub">Tell us what you are looking for and we will build your shortlist.</p>
+    <div class="contact-grid">
+      <form onsubmit="return sendEnquiry(event)">
+        <label for="fname">Your name</label>
+        <input id="fname" type="text" required placeholder="Full name">
+        <label for="fphone">Phone number</label>
+        <input id="fphone" type="tel" required placeholder="+91">
+        <label>Interested in</label>
+        <div class="ipills">
+          <button type="button" class="ipill on" data-v="Buying a home" onclick="setInt(this)">Buying a home</button>
+          <button type="button" class="ipill" data-v="Selling a property" onclick="setInt(this)">Selling a property</button>
+          <button type="button" class="ipill" data-v="Renting a home" onclick="setInt(this)">Renting a home</button>
+        </div>
+        <label for="fmsg">Message</label>
+        <textarea id="fmsg" rows="4" placeholder="Area, budget, bedrooms&hellip;"></textarea>
+        <button class="btn" type="submit">Send enquiry on WhatsApp</button>
+      </form>
+      <div class="cinfo">
+        <h3>Visit or reach us</h3>
+        <p><b>Office:</b> Adani Oyster Grande, Gurugram, 122006</p>
+        <p><b>Phone:</b> +91 98719 71896</p>
+</div>
+    </div>
+  </div>
+</section>
+
+<footer><b>Rockpro Consulting</b> &middot; Gurgaon &middot; +91 98719 71896</footer>
+
+<a class="fab" href="https://wa.me/919871971896?text=Hello%20Rockpro%20Consulting%2C%20I%20am%20looking%20for%20a%20property.%20Please%20help%20me%20with%20options." target="_blank" rel="noopener" aria-label="Chat on WhatsApp"></a>
+
 <script>
-document.getElementById('enquiryForm').addEventListener('submit',function(e){
-e.preventDefault();
-var n=document.getElementById('fName').value.trim();
-var ph=document.getElementById('fPhone').value.trim();
-var t=document.getElementById('fType').value;
-var m=document.getElementById('fMsg').value.trim();
-var text='Hello Rockpro Consulting, my name is '+n+'. I want to: '+t+'. My phone: '+ph+'. Requirement: '+m;
-window.open('https://wa.me/919871971896?text='+encodeURIComponent(text),'_blank');
-});
+var mode='sale', interest='Buying a home';
+function setMode(m){mode=m;document.querySelectorAll('.tog').forEach(function(b){b.classList.toggle('on',b.dataset.mode===m)});applyFilter();}
+function applyFilter(){var q=document.getElementById('q').value.toLowerCase().trim(),n=0;document.querySelectorAll('.lcard').forEach(function(c){var ok=c.dataset.type===mode&&(!q||c.dataset.area.toLowerCase().indexOf(q)>-1);c.style.display=ok?'':'none';if(ok)n++;});document.getElementById('nores').style.display=n?'none':'block';}
+function goSearch(){applyFilter();document.getElementById('listings').scrollIntoView({behavior:'smooth'});}
+function setInt(b){interest=b.dataset.v;document.querySelectorAll('.ipill').forEach(function(p){p.classList.toggle('on',p===b)});}
+function sendEnquiry(e){e.preventDefault();var t='Hello Rockpro Consulting, I am '+document.getElementById('fname').value+' ('+document.getElementById('fphone').value+'). I am interested in '+interest+'. '+document.getElementById('fmsg').value;window.open('https://wa.me/919871971896?text='+encodeURIComponent(t),'_blank');return false;}
 </script>
 </body>
 </html>
