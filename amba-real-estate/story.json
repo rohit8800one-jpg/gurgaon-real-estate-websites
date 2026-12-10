@@ -1,0 +1,76 @@
+{
+ "brand": {
+  "accent": "#D9A7A0",
+  "primary": "#101A35"
+ },
+ "cast": "north",
+ "chapters": [
+  {
+   "label": "01 · The Dream",
+   "line1": "Home Is Where",
+   "line2": "Amba Real Estate Takes You"
+  },
+  {
+   "label": "02 · The Decision",
+   "line1": "Coming",
+   "line2": "Home."
+  },
+  {
+   "label": "03 · The Home",
+   "line1": "Rooted",
+   "line2": "Again."
+  }
+ ],
+ "client_display_name": "Amba Real Estate",
+ "headline_variant": "H4",
+ "hero_weight_kb": 584,
+ "images_generated": 4,
+ "images_used": 3,
+ "images_wasted": 1,
+ "locked": true,
+ "method": "v2 mechanical backwards rebuild (S05 method): s6 anchor (shared group, named) kept as-is; s1 regenerated once, s2 generated once; s3-s5 copied from shared group S06-north-soft_morning_pastel-g1. PIL pasted the already-composited next scene scaled to exactly 50% into the exact centre (nested-rectangle smoothstep feather, 16px ramp); pixel-diff = 0 in the inner paste region for all 5 composites. No AI tool was asked to preserve pasted pixels. s1 portal substituted a laptop screen for the playbook phone screen per the worker brief.",
+ "phone": "+91 98111 96755",
+ "project_type": "mixed",
+ "scenes": [
+  {
+   "line": "A property video on the phone",
+   "n": 1,
+   "portal": "laptop screen",
+   "title": "Far From Home"
+  },
+  {
+   "line": "Sunrise over the city",
+   "n": 2,
+   "portal": "airplane window",
+   "title": "Descending Home"
+  },
+  {
+   "line": "The drive home",
+   "n": 3,
+   "portal": "car rear window",
+   "title": "Airport Hugs"
+  },
+  {
+   "line": "With the representative",
+   "n": 4,
+   "portal": "society gate",
+   "title": "Walking the Plot"
+  },
+  {
+   "line": "Paperwork, family approving",
+   "n": 5,
+   "portal": "keys on a desk",
+   "title": "Handshake Day"
+  },
+  {
+   "line": "With Amba Real Estate",
+   "n": 6,
+   "portal": null,
+   "title": "Rooted Again"
+  }
+ ],
+ "slug": "amba-real-estate",
+ "story": "S06",
+ "story_name": "The NRI Returns",
+ "style": "soft_morning_pastel"
+}

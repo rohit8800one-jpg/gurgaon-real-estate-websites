@@ -1,0 +1,76 @@
+{
+ "brand": {
+  "accent": "#D9A7A0",
+  "primary": "#101A35"
+ },
+ "cast": "north",
+ "chapters": [
+  {
+   "label": "01 · The Dream",
+   "line1": "Your Story Begins",
+   "line2": "with A V Real Eastate And Builders"
+  },
+  {
+   "label": "02 · The Decision",
+   "line1": "Leave the Noise",
+   "line2": "Behind."
+  },
+  {
+   "label": "03 · The Home",
+   "line1": "Land That Grows",
+   "line2": "With You."
+  }
+ ],
+ "client_display_name": "A V Real Eastate And Builders",
+ "headline_variant": "H2",
+ "hero_weight_kb": 660,
+ "images_generated": 4,
+ "images_used": 3,
+ "images_wasted": 1,
+ "locked": true,
+ "method": "v2 mechanical backwards rebuild (S05 method): s6 anchor (shared group, LEFT BLANK — see nameboard) kept as-is; s1 regenerated once, s2 generated once; s3-s5 copied from shared group S08-north-soft_morning_pastel-g1. PIL pasted the already-composited next scene scaled to exactly 50% into the exact centre (nested-rectangle smoothstep feather, 16px ramp); pixel-diff = 0 in the inner paste region for all 5 composites. No AI tool was asked to preserve pasted pixels.",
+ "phone": "+91 78387 51200",
+ "project_type": "mixed",
+ "scenes": [
+  {
+   "line": "Bored kids in the back seat",
+   "n": 1,
+   "portal": "door",
+   "title": "Stuck in Traffic"
+  },
+  {
+   "line": "Green fields ahead",
+   "n": 2,
+   "portal": "window",
+   "title": "The Highway Opens"
+  },
+  {
+   "line": "Soil in their hands",
+   "n": 3,
+   "portal": "wooden gate",
+   "title": "Our Plot"
+  },
+  {
+   "line": "Planted together",
+   "n": 4,
+   "portal": "sapling board",
+   "title": "First Sapling"
+  },
+  {
+   "line": "Bonfire and cots",
+   "n": 5,
+   "portal": "telescope",
+   "title": "Under the Stars"
+  },
+  {
+   "line": "With A V Real Eastate And Builders",
+   "n": 6,
+   "portal": null,
+   "title": "Land That Grows"
+  }
+ ],
+ "slug": "a-v-real-eastate-and-builders",
+ "story": "S08",
+ "story_name": "The Banyan Tree Flat",
+ "style": "soft_morning_pastel"
+}

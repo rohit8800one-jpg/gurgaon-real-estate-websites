@@ -1,0 +1,76 @@
+{
+ "brand": {
+  "accent": "#D98E32",
+  "primary": "#101A35"
+ },
+ "cast": "north",
+ "chapters": [
+  {
+   "label": "01 · The Dream",
+   "line1": "Find Your Dream Home",
+   "line2": "with Ananta Real Estate"
+  },
+  {
+   "label": "02 · The Decision",
+   "line1": "A Little One",
+   "line2": "Is Coming."
+  },
+  {
+   "label": "03 · The Home",
+   "line1": "Room to",
+   "line2": "Grow."
+  }
+ ],
+ "client_display_name": "Ananta Real Estate",
+ "headline_variant": "H1",
+ "hero_weight_kb": 559,
+ "images_generated": 5,
+ "images_used": 3,
+ "images_wasted": 2,
+ "locked": true,
+ "method": "v2 mechanical backwards rebuild (S05 method): s6 anchor (shared group, named) kept as-is; s1 and s2 each regenerated once; s3-s5 copied from shared group S10-north-festive_lights-g2. PIL pasted the already-composited next scene scaled to exactly 50% into the exact centre (nested-rectangle smoothstep feather, 16px ramp); pixel-diff = 0 in the inner paste region for all 5 composites. No AI tool was asked to preserve pasted pixels.",
+ "phone": "+91 99103 14028",
+ "project_type": "mixed",
+ "scenes": [
+  {
+   "line": "A little one is coming",
+   "n": 1,
+   "portal": "door",
+   "title": "Painting the Tiny Room"
+  },
+  {
+   "line": "No room to grow",
+   "n": 2,
+   "portal": "window",
+   "title": "The Squeezed Crib"
+  },
+  {
+   "line": "Hand on the belly",
+   "n": 3,
+   "portal": "balloon party",
+   "title": "The Sample Flat"
+  },
+  {
+   "line": "Balloons and sweets",
+   "n": 4,
+   "portal": "tablet",
+   "title": "Booking Day"
+  },
+  {
+   "line": "Her own room",
+   "n": 5,
+   "portal": "empty room door",
+   "title": "The Nursery"
+  },
+  {
+   "line": "With Ananta Real Estate",
+   "n": 6,
+   "portal": null,
+   "title": "First Steps"
+  }
+ ],
+ "slug": "ananta-real-estate-property-dealer-dwarka-expressway",
+ "story": "S10",
+ "story_name": "The Wedding Announcement",
+ "style": "festive_lights"
+}
