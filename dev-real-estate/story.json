@@ -1,0 +1,105 @@
+{
+ "slug": "dev-real-estate",
+ "client_display_name": "Dev Real Estate",
+ "city": "Gurgaon",
+ "state": "Haryana",
+ "phone": "+91 94680 60730",
+ "story": "S11",
+ "story_name": "First Salary, First Flat",
+ "cast": "north",
+ "style": "golden_hour_cinematic",
+ "headline_variant": "H3",
+ "locked": true,
+ "brand": {
+  "primary": "#101A35",
+  "accent": "#C9A35C"
+ },
+ "logo": "NEEDS_LOGO",
+ "group_id": "S11-north-golden_hour_cinematic-g1",
+ "chapters": [
+  {
+   "label": "01 \u00b7 The Dream",
+   "line1": "Every Dream Needs",
+   "line2": "a Home. Dev Real Estate",
+   "sub": "Scroll to begin your story."
+  },
+  {
+   "label": "02 \u00b7 The Decision",
+   "line1": "Own It",
+   "line2": "Early.",
+   "sub": "Own It Early."
+  },
+  {
+   "label": "03 \u00b7 The Home",
+   "line1": "Your Place.",
+   "line2": "Your Rules.",
+   "sub": "Your Place. Your Rules."
+  }
+ ],
+ "scenes": [
+  {
+   "n": 1,
+   "title": "First Salary",
+   "line": "The message arrives"
+  },
+  {
+   "n": 2,
+   "title": "The Shared PG",
+   "line": "Roommates and chaos"
+  },
+  {
+   "n": 3,
+   "title": "Imagining Home",
+   "line": "Where the furniture goes"
+  },
+  {
+   "n": 4,
+   "title": "Parents on Video",
+   "line": "A proud video call"
+  },
+  {
+   "n": 5,
+   "title": "Keys in Hand",
+   "line": "A selfie at your own door"
+  },
+  {
+   "n": 6,
+   "title": "Housewarming",
+   "line": "With Dev Real Estate"
+  }
+ ],
+ "hero_weight_kb": 506,
+ "scene_sizes_kb": {
+  "s1": 90,
+  "s2": 92,
+  "s3": 69,
+  "s4": 62,
+  "s5": 98,
+  "s6": 93
+ },
+ "images_generated": 3,
+ "images_used": 3,
+ "images_wasted": 0,
+ "method": "Shared-scenes mode (rollout decision 2026-12-10): s3-s6 from shared group S11-north-golden_hour_cinematic-g1 (done, pixel-diff 0); s1+s2 unique per client with per-client character sheet; nameboard composited with nameboard.py where possible; mechanical PIL backwards composite (pilot/composite.py), pixel-diff 0 all 5 pastes; ring via pilot/build_ring.py.",
+ "nameboard": {
+  "rect": [
+   120,
+   79,
+   210,
+   147
+  ],
+  "font_size": 43,
+  "lines": [
+   "Dev Real",
+   "Estate"
+  ],
+  "text": "light",
+  "board_luminance": 0.416
+ },
+ "nameboard_status": "named",
+ "defects": [
+  "s1: male friend's face half out of the right frame edge (outer edge, not paste) \u2014 minor",
+  "s2: tote bag and sticky notes carry illegible letter fragments, not readable words \u2014 accepted",
+  "comp2/comp3: nested comp3 protagonist's face partially clipped at the paste's left edge \u2014 accepted edge-crossing class"
+ ]
+}

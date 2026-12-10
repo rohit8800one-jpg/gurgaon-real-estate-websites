@@ -1,0 +1,107 @@
+{
+ "slug": "deerwood-chase-nirvana-country",
+ "client_display_name": "Deerwood Chase Nirvana Country",
+ "city": "Gurgaon",
+ "state": "Haryana",
+ "phone": "+91 92112 11100",
+ "story": "S04",
+ "story_name": "A Gift for Parents",
+ "cast": "north",
+ "style": "documentary_natural",
+ "headline_variant": "H1",
+ "locked": true,
+ "brand": {
+  "primary": "#101A35",
+  "accent": "#C9A35C"
+ },
+ "logo": "NEEDS_LOGO",
+ "group_id": "S04-north-documentary_natural-g2",
+ "chapters": [
+  {
+   "label": "01 \u00b7 The Dream",
+   "line1": "Find Your Dream Home",
+   "line2": "with Deerwood Chase Nirvana Country",
+   "sub": "Scroll to begin your story."
+  },
+  {
+   "label": "02 \u00b7 The Decision",
+   "line1": "A Promise",
+   "line2": "Kept.",
+   "sub": "A Promise Kept."
+  },
+  {
+   "label": "03 \u00b7 The Home",
+   "line1": "For Those Who Gave",
+   "line2": "Us Everything.",
+   "sub": "For Those Who Gave Us Everything."
+  }
+ ],
+ "scenes": [
+  {
+   "n": 1,
+   "title": "The Video Call",
+   "line": "A promise from the city"
+  },
+  {
+   "n": 2,
+   "title": "The Old House",
+   "line": "Mother at the window"
+  },
+  {
+   "n": 3,
+   "title": "Choosing for Them",
+   "line": "At the site office"
+  },
+  {
+   "n": 4,
+   "title": "The Surprise Drive",
+   "line": "Parents arrive at the new home"
+  },
+  {
+   "n": 5,
+   "title": "Stepping In",
+   "line": "Father touches the wall"
+  },
+  {
+   "n": 6,
+   "title": "Dinner Together",
+   "line": "With Deerwood Chase Nirvana Country"
+  }
+ ],
+ "hero_weight_kb": 557,
+ "scene_sizes_kb": {
+  "s1": 75,
+  "s2": 100,
+  "s3": 93,
+  "s4": 96,
+  "s5": 94,
+  "s6": 97
+ },
+ "images_generated": 5,
+ "images_used": 3,
+ "images_wasted": 2,
+ "method": "Shared-scenes mode (rollout decision 2026-12-10): s3-s6 from shared group S04-north-documentary_natural-g2 (done, pixel-diff 0); s1+s2 unique per client with per-client character sheet; nameboard composited with nameboard.py where possible; mechanical PIL backwards composite (pilot/composite.py), pixel-diff 0 all 5 pastes; ring via pilot/build_ring.py.",
+ "nameboard": {
+  "rect": [
+   304,
+   55,
+   292,
+   180
+  ],
+  "font_size": 31,
+  "lines": [
+   "Deerwood Chase",
+   "Nirvana Country"
+  ],
+  "text": "dark",
+  "board_luminance": 0.604
+ },
+ "nameboard_status": "named",
+ "defects": [
+  "FLAG \u2014 VERIFY BEFORE PITCHING: this business shares phone +91 92112 11100 with fully-furnished-apartments (deduped out of the build list), and its Google Maps listing says TEMPORARILY CLOSED. Site built exactly as assigned; do not pitch until verified.",
+  "sheet v1 wasted: returned LANDSCAPE 1920x1280, centre-crop cut daughter's and mother's faces; v2 square used",
+  "s1 v1 wasted: laptop screen showed the whole character sheet (daughter included) and daughter's face half out of frame; v2 used (screen shows parents only)",
+  "comp2: nested comp3 daughter's face partially clipped at the paste's left edge \u2014 accepted edge-crossing class",
+  "inherited: comp5 father's face right cheek slightly cut by paste edge (minor, group.json)"
+ ]
+}

@@ -1,0 +1,104 @@
+{
+ "slug": "chirag-estate",
+ "client_display_name": "Chirag Estate",
+ "city": "Gurgaon",
+ "state": "Haryana",
+ "phone": "+91 97170 09994",
+ "story": "S07",
+ "story_name": "Three Generations, One Roof",
+ "cast": "north",
+ "style": "golden_hour_cinematic",
+ "headline_variant": "H1",
+ "locked": true,
+ "brand": {
+  "primary": "#101A35",
+  "accent": "#C9A35C"
+ },
+ "logo": "NEEDS_LOGO",
+ "group_id": "S07-north-golden_hour_cinematic-g1",
+ "chapters": [
+  {
+   "label": "01 \u00b7 The Dream",
+   "line1": "Find Your Dream Home",
+   "line2": "with Chirag Estate",
+   "sub": "Scroll to begin your story."
+  },
+  {
+   "label": "02 \u00b7 The Decision",
+   "line1": "Room for",
+   "line2": "Everyone.",
+   "sub": "Room for Everyone."
+  },
+  {
+   "label": "03 \u00b7 The Home",
+   "line1": "Three Generations.",
+   "line2": "One Roof.",
+   "sub": "Three Generations. One Roof."
+  }
+ ],
+ "scenes": [
+  {
+   "n": 1,
+   "title": "The Old Home",
+   "line": "Grandparents and a drawing"
+  },
+  {
+   "n": 2,
+   "title": "Plans on the Table",
+   "line": "A family around plan sheets"
+  },
+  {
+   "n": 3,
+   "title": "Into the Garden",
+   "line": "Running through the gate"
+  },
+  {
+   "n": 4,
+   "title": "Moving Day",
+   "line": "The heirloom lamp"
+  },
+  {
+   "n": 5,
+   "title": "Dinner Together",
+   "line": "Three generations at one table"
+  },
+  {
+   "n": 6,
+   "title": "Terrace at Dusk",
+   "line": "With Chirag Estate"
+  }
+ ],
+ "hero_weight_kb": 807,
+ "scene_sizes_kb": {
+  "s1": 142,
+  "s2": 141,
+  "s3": 138,
+  "s4": 135,
+  "s5": 127,
+  "s6": 121
+ },
+ "images_generated": 3,
+ "images_used": 3,
+ "images_wasted": 0,
+ "method": "Shared-scenes mode (rollout decision 2026-12-10): s3-s6 from shared group S07-north-golden_hour_cinematic-g1 (done, pixel-diff 0); s1+s2 unique per client with per-client character sheet; nameboard composited with nameboard.py where possible; mechanical PIL backwards composite (pilot/composite.py), pixel-diff 0 all 5 pastes; ring via pilot/build_ring.py.",
+ "nameboard": {
+  "rect": [
+   132,
+   123,
+   391,
+   184
+  ],
+  "font_size": 70,
+  "lines": [
+   "Chirag",
+   "Estate"
+  ],
+  "text": "light",
+  "board_luminance": 0.478
+ },
+ "nameboard_status": "named",
+ "defects": [
+  "comp2: nested comp3 grandfather's face partially clipped at the paste's left edge \u2014 accepted edge-crossing class",
+  "inherited: comp3 paste background is s4's plain wall (abrupt gate-to-interior transition, accepted in group.json)"
+ ]
+}
