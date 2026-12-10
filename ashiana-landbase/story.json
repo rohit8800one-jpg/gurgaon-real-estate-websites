@@ -1,0 +1,76 @@
+{
+ "brand": {
+  "accent": "#D9A7A0",
+  "primary": "#101A35"
+ },
+ "cast": "north",
+ "chapters": [
+  {
+   "label": "01 · The Dream",
+   "line1": "Find Your Dream Home",
+   "line2": "with Ashiana Landbase"
+  },
+  {
+   "label": "02 · The Decision",
+   "line1": "Look Where the City",
+   "line2": "Is Growing."
+  },
+  {
+   "label": "03 · The Home",
+   "line1": "Decide With",
+   "line2": "Clarity."
+  }
+ ],
+ "client_display_name": "Ashiana Landbase",
+ "headline_variant": "H1",
+ "hero_weight_kb": 557,
+ "images_generated": 3,
+ "images_used": 3,
+ "images_wasted": 0,
+ "locked": true,
+ "method": "v2 mechanical backwards rebuild (S05 method): s6 anchor (shared group, named) kept as-is; s1 and s2 each generated once, 0 regens; s3-s5 copied from shared group S09-north-soft_morning_pastel-g1. PIL pasted the already-composited next scene scaled to exactly 50% into the exact centre (nested-rectangle smoothstep feather, 16px ramp); pixel-diff = 0 in the inner paste region for all 5 composites. No AI tool was asked to preserve pasted pixels.",
+ "phone": "+91 82228 88103",
+ "project_type": "mixed",
+ "scenes": [
+  {
+   "line": "Calculator and papers",
+   "n": 1,
+   "portal": "door",
+   "title": "Comparing Options"
+  },
+  {
+   "line": "Where the city is going",
+   "n": 2,
+   "portal": "window",
+   "title": "The Growth Map"
+  },
+  {
+   "line": "New roads, new infrastructure",
+   "n": 3,
+   "portal": "car",
+   "title": "The Site Visit"
+  },
+  {
+   "line": "Paperwork, checked twice",
+   "n": 4,
+   "portal": "photo frame",
+   "title": "Clear Title"
+  },
+  {
+   "line": "Roads and homes around it",
+   "n": 5,
+   "portal": "binoculars",
+   "title": "Years Later"
+  },
+  {
+   "line": "With Ashiana Landbase",
+   "n": 6,
+   "portal": null,
+   "title": "Decide With Clarity"
+  }
+ ],
+ "slug": "ashiana-landbase",
+ "story": "S09",
+ "story_name": "The House That Waited",
+ "style": "soft_morning_pastel"
+}
