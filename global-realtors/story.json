@@ -1,0 +1,76 @@
+{
+ "brand": {
+  "accent": "#D9A7A0",
+  "primary": "#101A35"
+ },
+ "cast": "north",
+ "chapters": [
+  {
+   "label": "01 · The Dream",
+   "line1": "Find Your Dream Home",
+   "line2": "with Global Realtors"
+  },
+  {
+   "label": "02 · The Decision",
+   "line1": "Leave the Noise",
+   "line2": "Behind."
+  },
+  {
+   "label": "03 · The Home",
+   "line1": "Land That Grows",
+   "line2": "With You."
+  }
+ ],
+ "client_display_name": "Global Realtors",
+ "headline_variant": "H1",
+ "hero_weight_kb": 690,
+ "images_generated": 0,
+ "images_used": 0,
+ "images_wasted": 0,
+ "locked": true,
+ "method": "Shared-scenes mode: s3-s6 copied from shared group S08-north-soft_morning_pastel-g1 (mechanical PIL backwards composite, pixel-diff 0); s1-s2 unique per client from per-client character sheet; nameboard composited with rollout/nameboard.py where a blank board was found.",
+ "phone": "+91 99115 75488",
+ "project_type": "mixed",
+ "scenes": [
+  {
+   "line": "Bored kids in the back seat",
+   "n": 1,
+   "portal": "car windshield",
+   "title": "Stuck in Traffic"
+  },
+  {
+   "line": "Green fields ahead",
+   "n": 2,
+   "portal": "side-view mirror",
+   "title": "The Highway Opens"
+  },
+  {
+   "line": "Soil in their hands",
+   "n": 3,
+   "portal": "wooden plot gate",
+   "title": "Our Plot"
+  },
+  {
+   "line": "Planted together",
+   "n": 4,
+   "portal": "plot marker board",
+   "title": "First Sapling"
+  },
+  {
+   "line": "Bonfire and cots",
+   "n": 5,
+   "portal": "telescope eyepiece",
+   "title": "Under the Stars"
+  },
+  {
+   "line": "With Global Realtors",
+   "n": 6,
+   "portal": null,
+   "title": "Land That Grows"
+  }
+ ],
+ "slug": "global-realtors",
+ "story": "S08",
+ "story_name": "The Weekend Escape",
+ "style": "soft_morning_pastel"
+}

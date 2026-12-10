@@ -1,0 +1,76 @@
+{
+ "brand": {
+  "accent": "#D9A7A0",
+  "primary": "#101A35"
+ },
+ "cast": "north",
+ "chapters": [
+  {
+   "label": "01 · The Dream",
+   "line1": "Find Your Dream Home",
+   "line2": "with Goel Associates"
+  },
+  {
+   "label": "02 · The Decision",
+   "line1": "Coming",
+   "line2": "Home."
+  },
+  {
+   "label": "03 · The Home",
+   "line1": "Rooted",
+   "line2": "Again."
+  }
+ ],
+ "client_display_name": "Goel Associates",
+ "headline_variant": "H1",
+ "hero_weight_kb": 536,
+ "images_generated": 0,
+ "images_used": 0,
+ "images_wasted": 0,
+ "locked": true,
+ "method": "Shared-scenes mode: s3-s6 copied from shared group S06-north-documentary_natural-g1 (mechanical PIL backwards composite, pixel-diff 0); s1-s2 unique per client from per-client character sheet; nameboard composited with rollout/nameboard.py where a blank board was found.",
+ "phone": "+91 86861 81890",
+ "project_type": "mixed",
+ "scenes": [
+  {
+   "line": "A property video on the phone",
+   "n": 1,
+   "portal": "laptop screen (phone substituted per task)",
+   "title": "Far From Home"
+  },
+  {
+   "line": "Sunrise over the city",
+   "n": 2,
+   "portal": "airplane window",
+   "title": "Descending Home"
+  },
+  {
+   "line": "The drive home",
+   "n": 3,
+   "portal": "car windshield",
+   "title": "Airport Hugs"
+  },
+  {
+   "line": "With the representative",
+   "n": 4,
+   "portal": "project gate",
+   "title": "Walking the Plot"
+  },
+  {
+   "line": "Paperwork, family approving",
+   "n": 5,
+   "portal": "laptop screen",
+   "title": "Handshake Day"
+  },
+  {
+   "line": "With Goel Associates",
+   "n": 6,
+   "portal": null,
+   "title": "Rooted Again"
+  }
+ ],
+ "slug": "goel-associates",
+ "story": "S06",
+ "story_name": "The NRI Returns",
+ "style": "documentary_natural"
+}

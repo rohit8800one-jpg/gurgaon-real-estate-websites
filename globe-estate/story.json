@@ -1,0 +1,76 @@
+{
+ "brand": {
+  "accent": "#D9A7A0",
+  "primary": "#101A35"
+ },
+ "cast": "north",
+ "chapters": [
+  {
+   "label": "01 · The Dream",
+   "line1": "Home Is Where",
+   "line2": "Globe Estate Takes You"
+  },
+  {
+   "label": "02 · The Decision",
+   "line1": "Plan. Choose.",
+   "line2": "Commit."
+  },
+  {
+   "label": "03 · The Home",
+   "line1": "Our First",
+   "line2": "Home."
+  }
+ ],
+ "client_display_name": "Globe Estate",
+ "headline_variant": "H4",
+ "hero_weight_kb": 433,
+ "images_generated": 0,
+ "images_used": 0,
+ "images_wasted": 0,
+ "locked": true,
+ "method": "Shared-scenes mode: s3-s6 copied from shared group S03-north-documentary_natural-g1 (mechanical PIL backwards composite, pixel-diff 0); s1-s2 unique per client from per-client character sheet; nameboard composited with rollout/nameboard.py where a blank board was found.",
+ "phone": "+91 98107 87781",
+ "project_type": "mixed",
+ "scenes": [
+  {
+   "line": "A layout on a notepad",
+   "n": 1,
+   "portal": "notepad sketch",
+   "title": "Sketching Dreams"
+  },
+  {
+   "line": "Holding hands, planning ahead",
+   "n": 2,
+   "portal": "tablet screen",
+   "title": "The Loan Desk"
+  },
+  {
+   "line": "One window, highlighted",
+   "n": 3,
+   "portal": "highlighted unit window on the board",
+   "title": "Choosing Our Unit"
+  },
+  {
+   "line": "A key tied with a ribbon",
+   "n": 4,
+   "portal": "front door",
+   "title": "The Ribbon Key"
+  },
+  {
+   "line": "Sweets and a lamp",
+   "n": 5,
+   "portal": "bedroom window",
+   "title": "Across the Threshold"
+  },
+  {
+   "line": "With Globe Estate",
+   "n": 6,
+   "portal": null,
+   "title": "Our First Home"
+  }
+ ],
+ "slug": "globe-estate",
+ "story": "S03",
+ "story_name": "Newlyweds' First Key",
+ "style": "documentary_natural"
+}

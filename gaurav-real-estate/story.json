@@ -1,0 +1,105 @@
+{
+ "slug": "gaurav-real-estate",
+ "client_display_name": "Gaurav Real Estate",
+ "city": "Gurgaon",
+ "state": "Haryana",
+ "phone": "+91 99103 26697",
+ "story": "S11",
+ "story_name": "First Salary, First Flat",
+ "cast": "north",
+ "style": "fresh_monsoon",
+ "headline_variant": "H1",
+ "locked": true,
+ "brand": {
+  "primary": "#101A35",
+  "accent": "#C9A35C"
+ },
+ "logo": "NEEDS_LOGO",
+ "group_id": "S11-north-fresh_monsoon-g1",
+ "chapters": [
+  {
+   "label": "01 \u00b7 The Dream",
+   "line1": "Find Your Dream Home",
+   "line2": "with Gaurav Real Estate",
+   "sub": "Scroll to begin your story."
+  },
+  {
+   "label": "02 \u00b7 The Decision",
+   "line1": "Own It",
+   "line2": "Early.",
+   "sub": "Own It Early."
+  },
+  {
+   "label": "03 \u00b7 The Home",
+   "line1": "Your Place.",
+   "line2": "Your Rules.",
+   "sub": "Your Place. Your Rules."
+  }
+ ],
+ "scenes": [
+  {
+   "n": 1,
+   "title": "First Salary",
+   "line": "The message arrives"
+  },
+  {
+   "n": 2,
+   "title": "The Shared PG",
+   "line": "Roommates and chaos"
+  },
+  {
+   "n": 3,
+   "title": "Imagining Home",
+   "line": "Where the furniture goes"
+  },
+  {
+   "n": 4,
+   "title": "Parents on Video",
+   "line": "A proud video call"
+  },
+  {
+   "n": 5,
+   "title": "Keys in Hand",
+   "line": "A selfie at your own door"
+  },
+  {
+   "n": 6,
+   "title": "Housewarming",
+   "line": "With Gaurav Real Estate"
+  }
+ ],
+ "hero_weight_kb": 614,
+ "scene_sizes_kb": {
+  "s1": 84,
+  "s2": 100,
+  "s3": 105,
+  "s4": 97,
+  "s5": 120,
+  "s6": 105
+ },
+ "images_generated": 4,
+ "images_used": 3,
+ "images_wasted": 1,
+ "method": "Shared-scenes mode (rollout decision 2026-12-10): s3-s6 from shared group S11-north-fresh_monsoon-g1 (done, pixel-diff 0); s1+s2 unique per client with per-client character sheet; nameboard composited with nameboard.py where possible; mechanical PIL backwards composite (pilot/composite.py), pixel-diff 0 all 5 pastes; ring via pilot/build_ring.py.",
+ "nameboard": {
+  "rect": [
+   152,
+   98,
+   236,
+   139
+  ],
+  "font_size": 38,
+  "lines": [
+   "Gaurav",
+   "Real Estate"
+  ],
+  "text": "dark",
+  "board_luminance": 0.685
+ },
+ "nameboard_status": "named",
+ "defects": [
+  "sheet v1: landscape return, centre-crop cut protagonist's and second friend's faces at the edges \u2014 v2 used",
+  "comp1/comp2: nested s2/s3 faces partially clipped at the paste's edges \u2014 accepted edge-crossing class",
+  "inherited: s6 shows three friends on a sofa, not the S11 trio (accepted in group.json); moving boxes carry illegible scribbles (shared s6)"
+ ]
+}
