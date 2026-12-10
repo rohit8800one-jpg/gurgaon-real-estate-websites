@@ -1,0 +1,104 @@
+{
+ "slug": "ehouzer",
+ "client_display_name": "eHouzer",
+ "city": "Gurgaon",
+ "state": "Haryana",
+ "phone": "+91 91170 01122",
+ "story": "S06",
+ "story_name": "The NRI Returns",
+ "cast": "north",
+ "style": "soft_morning_pastel",
+ "headline_variant": "H5",
+ "locked": true,
+ "brand": {
+  "primary": "#101A35",
+  "accent": "#C9A35C"
+ },
+ "logo": "NEEDS_LOGO",
+ "group_id": "S06-north-soft_morning_pastel-g1",
+ "chapters": [
+  {
+   "label": "01 \u00b7 The Dream",
+   "line1": "Step Into Your Future",
+   "line2": "with eHouzer",
+   "sub": "Scroll to begin your story."
+  },
+  {
+   "label": "02 \u00b7 The Decision",
+   "line1": "Coming",
+   "line2": "Home.",
+   "sub": "Coming Home."
+  },
+  {
+   "label": "03 \u00b7 The Home",
+   "line1": "Rooted",
+   "line2": "Again.",
+   "sub": "Rooted Again."
+  }
+ ],
+ "scenes": [
+  {
+   "n": 1,
+   "title": "Evenings Abroad",
+   "line": "A property video from far away"
+  },
+  {
+   "n": 2,
+   "title": "Descending Home",
+   "line": "Sunrise over the city"
+  },
+  {
+   "n": 3,
+   "title": "Airport Hugs",
+   "line": "The car ride home"
+  },
+  {
+   "n": 4,
+   "title": "Walking the Project",
+   "line": "With the representative"
+  },
+  {
+   "n": 5,
+   "title": "Handshake Day",
+   "line": "Paperwork, family approving"
+  },
+  {
+   "n": 6,
+   "title": "Rooted Again",
+   "line": "With eHouzer"
+  }
+ ],
+ "hero_weight_kb": 598,
+ "scene_sizes_kb": {
+  "s1": 70,
+  "s2": 81,
+  "s3": 117,
+  "s4": 146,
+  "s5": 87,
+  "s6": 94
+ },
+ "images_generated": 4,
+ "images_used": 3,
+ "images_wasted": 1,
+ "method": "Shared-scenes mode (rollout decision 2026-12-10): s3-s6 from shared group S06-north-soft_morning_pastel-g1 (done, pixel-diff 0); s1+s2 unique per client with per-client character sheet; nameboard composited with nameboard.py where possible; mechanical PIL backwards composite (pilot/composite.py), pixel-diff 0 all 5 pastes; ring via pilot/build_ring.py.",
+ "nameboard": {
+  "rect": [
+   126,
+   182,
+   163,
+   126
+  ],
+  "font_size": 36,
+  "lines": [
+   "Ehouzer"
+  ],
+  "text": "light",
+  "board_luminance": 0.474
+ },
+ "nameboard_status": "named",
+ "defects": [
+  "sheet v1: returned LANDSCAPE 1920x1280, centre-crop cut husband's and baby's faces at the edges \u2014 v2 square used",
+  "comp1/comp2: nested s2/s3 faces partially clipped at the paste's edges \u2014 accepted edge-crossing class",
+  "inherited: s6 shows a large joint family of six, not the S06 couple+baby (accepted in group.json)"
+ ]
+}

@@ -1,0 +1,104 @@
+{
+ "slug": "dzs-group",
+ "client_display_name": "DZS Group",
+ "city": "Gurgaon",
+ "state": "Haryana",
+ "phone": "+91 97117 18787",
+ "story": "S07",
+ "story_name": "Three Generations, One Roof",
+ "cast": "north",
+ "style": "festive_lights",
+ "headline_variant": "H1",
+ "locked": true,
+ "brand": {
+  "primary": "#101A35",
+  "accent": "#C9A35C"
+ },
+ "logo": "NEEDS_LOGO",
+ "group_id": "S07-north-festive_lights-g1",
+ "chapters": [
+  {
+   "label": "01 \u00b7 The Dream",
+   "line1": "Find Your Dream Home",
+   "line2": "with DZS Group",
+   "sub": "Scroll to begin your story."
+  },
+  {
+   "label": "02 \u00b7 The Decision",
+   "line1": "Room for",
+   "line2": "Everyone.",
+   "sub": "Room for Everyone."
+  },
+  {
+   "label": "03 \u00b7 The Home",
+   "line1": "Three Generations.",
+   "line2": "One Roof.",
+   "sub": "Three Generations. One Roof."
+  }
+ ],
+ "scenes": [
+  {
+   "n": 1,
+   "title": "The Old Home",
+   "line": "Grandparents and a drawing"
+  },
+  {
+   "n": 2,
+   "title": "Plans on the Table",
+   "line": "A family around plan sheets"
+  },
+  {
+   "n": 3,
+   "title": "Into the Garden",
+   "line": "Running through the gate"
+  },
+  {
+   "n": 4,
+   "title": "Moving Day",
+   "line": "The heirloom lamp"
+  },
+  {
+   "n": 5,
+   "title": "Dinner Together",
+   "line": "Three generations at one table"
+  },
+  {
+   "n": 6,
+   "title": "Terrace at Dusk",
+   "line": "With DZS Group"
+  }
+ ],
+ "hero_weight_kb": 803,
+ "scene_sizes_kb": {
+  "s1": 138,
+  "s2": 135,
+  "s3": 143,
+  "s4": 130,
+  "s5": 143,
+  "s6": 112
+ },
+ "images_generated": 3,
+ "images_used": 3,
+ "images_wasted": 0,
+ "method": "Shared-scenes mode (rollout decision 2026-12-10): s3-s6 from shared group S07-north-festive_lights-g1 (done, pixel-diff 0); s1+s2 unique per client with per-client character sheet; nameboard composited with nameboard.py where possible; mechanical PIL backwards composite (pilot/composite.py), pixel-diff 0 all 5 pastes; ring via pilot/build_ring.py.",
+ "nameboard": {
+  "rect": [
+   692,
+   287,
+   236,
+   176
+  ],
+  "font_size": 67,
+  "lines": [
+   "DZS",
+   "Group"
+  ],
+  "text": "light",
+  "board_luminance": 0.349
+ },
+ "nameboard_status": "named",
+ "defects": [
+  "comp1/comp2: nested s2/s3 faces partially clipped at the paste's edges \u2014 accepted edge-crossing class",
+  "inherited: s6 shows a large joint family of six, not the S07 parents/daughter trio (accepted in group.json)"
+ ]
+}
