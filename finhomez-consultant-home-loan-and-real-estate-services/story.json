@@ -1,0 +1,103 @@
+{
+ "slug": "finhomez-consultant-home-loan-and-real-estate-services",
+ "client_display_name": "Finhomez",
+ "city": "Gurgaon",
+ "state": "Haryana",
+ "phone": "+91 99969 86669",
+ "story": "S10",
+ "story_name": "The Growing Family",
+ "cast": "north",
+ "style": "fresh_monsoon",
+ "headline_variant": "H1",
+ "locked": true,
+ "brand": {
+  "primary": "#101A35",
+  "accent": "#C9A35C"
+ },
+ "logo": "NEEDS_LOGO",
+ "group_id": "S10-north-fresh_monsoon-g1",
+ "chapters": [
+  {
+   "label": "01 \u00b7 The Dream",
+   "line1": "Find Your Dream Home",
+   "line2": "with Finhomez",
+   "sub": "Scroll to begin your story."
+  },
+  {
+   "label": "02 \u00b7 The Decision",
+   "line1": "A Little One",
+   "line2": "Is Coming.",
+   "sub": "A Little One Is Coming."
+  },
+  {
+   "label": "03 \u00b7 The Home",
+   "line1": "Room to",
+   "line2": "Grow.",
+   "sub": "Room to Grow."
+  }
+ ],
+ "scenes": [
+  {
+   "n": 1,
+   "title": "Painting the Nursery",
+   "line": "A tiny room in a rented home"
+  },
+  {
+   "n": 2,
+   "title": "The Squeezed Crib",
+   "line": "A corner of a cramped bedroom"
+  },
+  {
+   "n": 3,
+   "title": "The Sample Flat",
+   "line": "Hand on the belly"
+  },
+  {
+   "n": 4,
+   "title": "Booking Day",
+   "line": "Balloons and sweets"
+  },
+  {
+   "n": 5,
+   "title": "The First Night",
+   "line": "The baby's own nursery"
+  },
+  {
+   "n": 6,
+   "title": "First Steps",
+   "line": "With Finhomez"
+  }
+ ],
+ "hero_weight_kb": 572,
+ "scene_sizes_kb": {
+  "s1": 90,
+  "s2": 88,
+  "s3": 102,
+  "s4": 102,
+  "s5": 87,
+  "s6": 101
+ },
+ "images_generated": 3,
+ "images_used": 3,
+ "images_wasted": 0,
+ "method": "Shared-scenes mode (rollout decision 2026-12-10): s3-s6 from shared group S10-north-fresh_monsoon-g1 (done, pixel-diff 0); s1+s2 unique per client with per-client character sheet; nameboard composited with nameboard.py where possible; mechanical PIL backwards composite (pilot/composite.py), pixel-diff 0 all 5 pastes; ring via pilot/build_ring.py.",
+ "nameboard": {
+  "rect": [
+   668,
+   149,
+   194,
+   147
+  ],
+  "font_size": 36,
+  "lines": [
+   "Finhomez"
+  ],
+  "text": "light",
+  "board_luminance": 0.497
+ },
+ "nameboard_status": "named",
+ "defects": [
+  "comp1/comp2: nested s2/s3 faces partially clipped at the paste's edges \u2014 accepted edge-crossing class",
+  "inherited: s6 shows a toddler's first steps, not the S10 couple+son ~5 (accepted in group.json)"
+ ]
+}

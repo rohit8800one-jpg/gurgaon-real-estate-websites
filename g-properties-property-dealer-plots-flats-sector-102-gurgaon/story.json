@@ -1,0 +1,103 @@
+{
+ "slug": "g-properties-property-dealer-plots-flats-sector-102-gurgaon",
+ "client_display_name": "G+Properties",
+ "city": "Gurgaon",
+ "state": "Haryana",
+ "phone": "+91 81680 77920",
+ "story": "S04",
+ "story_name": "A Gift for Parents",
+ "cast": "north",
+ "style": "golden_hour_cinematic",
+ "headline_variant": "H1",
+ "locked": true,
+ "brand": {
+  "primary": "#101A35",
+  "accent": "#C9A35C"
+ },
+ "logo": "NEEDS_LOGO",
+ "group_id": "S04-north-golden_hour_cinematic-g1",
+ "chapters": [
+  {
+   "label": "01 \u00b7 The Dream",
+   "line1": "Find Your Dream Home",
+   "line2": "with G+Properties",
+   "sub": "Scroll to begin your story."
+  },
+  {
+   "label": "02 \u00b7 The Decision",
+   "line1": "A Promise",
+   "line2": "Kept.",
+   "sub": "A Promise Kept."
+  },
+  {
+   "label": "03 \u00b7 The Home",
+   "line1": "For Those Who Gave",
+   "line2": "Us Everything.",
+   "sub": "For Those Who Gave Us Everything."
+  }
+ ],
+ "scenes": [
+  {
+   "n": 1,
+   "title": "The Video Call",
+   "line": "A promise from the city"
+  },
+  {
+   "n": 2,
+   "title": "The Old House",
+   "line": "Mother at the window"
+  },
+  {
+   "n": 3,
+   "title": "Choosing for Them",
+   "line": "At the site office"
+  },
+  {
+   "n": 4,
+   "title": "The Surprise Drive",
+   "line": "Parents arrive at the new home"
+  },
+  {
+   "n": 5,
+   "title": "Stepping In",
+   "line": "Father touches the wall"
+  },
+  {
+   "n": 6,
+   "title": "Dinner Together",
+   "line": "With G+Properties"
+  }
+ ],
+ "hero_weight_kb": 547,
+ "scene_sizes_kb": {
+  "s1": 83,
+  "s2": 106,
+  "s3": 90,
+  "s4": 96,
+  "s5": 85,
+  "s6": 85
+ },
+ "images_generated": 3,
+ "images_used": 3,
+ "images_wasted": 0,
+ "method": "Shared-scenes mode (rollout decision 2026-12-10): s3-s6 from shared group S04-north-golden_hour_cinematic-g1 (done, pixel-diff 0); s1+s2 unique per client with per-client character sheet; nameboard composited with nameboard.py where possible; mechanical PIL backwards composite (pilot/composite.py), pixel-diff 0 all 5 pastes; ring via pilot/build_ring.py.",
+ "nameboard": {
+  "rect": [
+   361,
+   90,
+   218,
+   160
+  ],
+  "font_size": 30,
+  "lines": [
+   "G+Properties"
+  ],
+  "text": "light",
+  "board_luminance": 0.45
+ },
+ "nameboard_status": "named",
+ "defects": [
+  "comp1/comp2: nested s2/s3 faces partially clipped at the paste's edges \u2014 accepted edge-crossing class",
+  "inherited: s6 shows three men at dinner, not the S04 family (accepted in group.json)"
+ ]
+}

@@ -1,0 +1,104 @@
+{
+ "slug": "finmart-realty-property-dealer-builder-floor-dlf-phase-2",
+ "client_display_name": "Finmart Realty",
+ "city": "Gurgaon",
+ "state": "Haryana",
+ "phone": "+91 93190 08440",
+ "story": "S09",
+ "story_name": "The Smart Investor",
+ "cast": "north",
+ "style": "soft_morning_pastel",
+ "headline_variant": "H3",
+ "locked": true,
+ "brand": {
+  "primary": "#101A35",
+  "accent": "#C9A35C"
+ },
+ "logo": "NEEDS_LOGO",
+ "group_id": "S09-north-soft_morning_pastel-g1",
+ "chapters": [
+  {
+   "label": "01 \u00b7 The Dream",
+   "line1": "Every Dream Needs",
+   "line2": "a Home. Finmart Realty",
+   "sub": "Scroll to begin your story."
+  },
+  {
+   "label": "02 \u00b7 The Decision",
+   "line1": "Look Where the City",
+   "line2": "Is Growing.",
+   "sub": "Look Where the City Is Growing."
+  },
+  {
+   "label": "03 \u00b7 The Home",
+   "line1": "Decide With",
+   "line2": "Clarity.",
+   "sub": "Decide With Clarity."
+  }
+ ],
+ "scenes": [
+  {
+   "n": 1,
+   "title": "Comparing Options",
+   "line": "Calculator and papers"
+  },
+  {
+   "n": 2,
+   "title": "The Growth Map",
+   "line": "Where the city is growing"
+  },
+  {
+   "n": 3,
+   "title": "The Site Visit",
+   "line": "New roads and infrastructure"
+  },
+  {
+   "n": 4,
+   "title": "Clear Titles",
+   "line": "Checking the paperwork"
+  },
+  {
+   "n": 5,
+   "title": "Years Later",
+   "line": "Roads and homes around it"
+  },
+  {
+   "n": 6,
+   "title": "Decide With Clarity",
+   "line": "With Finmart Realty"
+  }
+ ],
+ "hero_weight_kb": 597,
+ "scene_sizes_kb": {
+  "s1": 79,
+  "s2": 86,
+  "s3": 99,
+  "s4": 92,
+  "s5": 112,
+  "s6": 125
+ },
+ "images_generated": 3,
+ "images_used": 3,
+ "images_wasted": 0,
+ "method": "Shared-scenes mode (rollout decision 2026-12-10): s3-s6 from shared group S09-north-soft_morning_pastel-g1 (done, pixel-diff 0); s1+s2 unique per client with per-client character sheet; nameboard composited with nameboard.py where possible; mechanical PIL backwards composite (pilot/composite.py), pixel-diff 0 all 5 pastes; ring via pilot/build_ring.py.",
+ "nameboard": {
+  "rect": [
+   85,
+   45,
+   415,
+   100
+  ],
+  "font_size": 52,
+  "lines": [
+   "Finmart Realty"
+  ],
+  "text": "dark",
+  "board_luminance": 0.679
+ },
+ "nameboard_status": "named",
+ "defects": [
+  "nameboard: single-line layout used (rect raised to 85,45,415,100) so the text clears the father's head \u2014 52px, fully readable",
+  "comp1/comp2: nested s2/s3 faces partially clipped at the paste's edges \u2014 accepted edge-crossing class",
+  "inherited: s6 child's gender mismatch (boy appears; group sheet says girl ~7, accepted in group.json)"
+ ]
+}

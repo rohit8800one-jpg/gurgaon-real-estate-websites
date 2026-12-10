@@ -1,0 +1,106 @@
+{
+ "slug": "garg-associates",
+ "client_display_name": "Garg Associates",
+ "city": "Gurgaon",
+ "state": "Haryana",
+ "phone": "+91 78400 70083",
+ "story": "S10",
+ "story_name": "The Growing Family",
+ "cast": "north",
+ "style": "documentary_natural",
+ "headline_variant": "H2",
+ "locked": true,
+ "brand": {
+  "primary": "#101A35",
+  "accent": "#C9A35C"
+ },
+ "logo": "NEEDS_LOGO",
+ "group_id": "S10-north-documentary_natural-g1",
+ "chapters": [
+  {
+   "label": "01 \u00b7 The Dream",
+   "line1": "Your Story Begins",
+   "line2": "with Garg Associates",
+   "sub": "Scroll to begin your story."
+  },
+  {
+   "label": "02 \u00b7 The Decision",
+   "line1": "A Little One",
+   "line2": "Is Coming.",
+   "sub": "A Little One Is Coming."
+  },
+  {
+   "label": "03 \u00b7 The Home",
+   "line1": "Room to",
+   "line2": "Grow.",
+   "sub": "Room to Grow."
+  }
+ ],
+ "scenes": [
+  {
+   "n": 1,
+   "title": "Painting the Nursery",
+   "line": "A tiny room in a rented home"
+  },
+  {
+   "n": 2,
+   "title": "The Squeezed Crib",
+   "line": "A corner of a cramped bedroom"
+  },
+  {
+   "n": 3,
+   "title": "The Sample Flat",
+   "line": "Hand on the belly"
+  },
+  {
+   "n": 4,
+   "title": "Booking Day",
+   "line": "Balloons and sweets"
+  },
+  {
+   "n": 5,
+   "title": "The First Night",
+   "line": "The baby's own nursery"
+  },
+  {
+   "n": 6,
+   "title": "First Steps",
+   "line": "With Garg Associates"
+  }
+ ],
+ "hero_weight_kb": 493,
+ "scene_sizes_kb": {
+  "s1": 81,
+  "s2": 84,
+  "s3": 79,
+  "s4": 82,
+  "s5": 70,
+  "s6": 94
+ },
+ "images_generated": 5,
+ "images_used": 3,
+ "images_wasted": 2,
+ "method": "Shared-scenes mode (rollout decision 2026-12-10): s3-s6 from shared group S10-north-documentary_natural-g1 (done, pixel-diff 0); s1+s2 unique per client with per-client character sheet; nameboard composited with nameboard.py where possible; mechanical PIL backwards composite (pilot/composite.py), pixel-diff 0 all 5 pastes; ring via pilot/build_ring.py.",
+ "nameboard": {
+  "rect": [
+   715,
+   121,
+   155,
+   163
+  ],
+  "font_size": 25,
+  "lines": [
+   "Garg",
+   "Associates"
+  ],
+  "text": "dark",
+  "board_luminance": 0.517
+ },
+ "nameboard_status": "named",
+ "defects": [
+  "sheet v1: landscape return, centre-crop cut husband's and son's faces at the edges \u2014 v2 used",
+  "s1 v1: husband's paper carried readable printed text ('HOTONE') \u2014 v2 used, paper blank",
+  "comp1/comp2: nested s2/s3 faces partially clipped at the paste's edges \u2014 accepted edge-crossing class",
+  "inherited: s6 shows a toddler's first steps, not the S10 couple+son ~5 (accepted in group.json)"
+ ]
+}
