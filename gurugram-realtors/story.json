@@ -1,0 +1,76 @@
+{
+ "brand": {
+  "accent": "#D9A7A0",
+  "primary": "#101A35"
+ },
+ "cast": "north",
+ "chapters": [
+  {
+   "label": "01 · The Dream",
+   "line1": "Every Dream Needs",
+   "line2": "a Home. Gurugram Realtors"
+  },
+  {
+   "label": "02 · The Decision",
+   "line1": "Visit. Decide.",
+   "line2": "Book."
+  },
+  {
+   "label": "03 · The Home",
+   "line1": "Welcome",
+   "line2": "Home."
+  }
+ ],
+ "client_display_name": "Gurugram Realtors",
+ "headline_variant": "H3",
+ "hero_weight_kb": 452,
+ "images_generated": 0,
+ "images_used": 0,
+ "images_wasted": 0,
+ "locked": true,
+ "method": "Shared-scenes mode: s3-s6 copied from shared group S01-north-soft_morning_pastel-g1 (mechanical PIL backwards composite, pixel-diff 0); s1-s2 unique per client from per-client character sheet; nameboard composited with rollout/nameboard.py where a blank board was found.",
+ "phone": "+91 83680 19283",
+ "project_type": "mixed",
+ "scenes": [
+  {
+   "line": "Breakfast in a rented flat",
+   "n": 1,
+   "portal": "brochure cover",
+   "title": "Cramped Mornings"
+  },
+  {
+   "line": "A model of the dream",
+   "n": 2,
+   "portal": "model's miniature main gate",
+   "title": "The Site Visit"
+  },
+  {
+   "line": "Signing the papers",
+   "n": 3,
+   "portal": "laptop screen",
+   "title": "Booking Day"
+  },
+  {
+   "line": "An open door, finally",
+   "n": 4,
+   "portal": "open front door",
+   "title": "The Keys"
+  },
+  {
+   "line": "Sweets, a lamp, a new home",
+   "n": 5,
+   "portal": "living-room window with evening light",
+   "title": "First Entry"
+  },
+  {
+   "line": "With Gurugram Realtors",
+   "n": 6,
+   "portal": null,
+   "title": "Welcome Home"
+  }
+ ],
+ "slug": "gurugram-realtors",
+ "story": "S01",
+ "story_name": "The Happy Family",
+ "style": "soft_morning_pastel"
+}

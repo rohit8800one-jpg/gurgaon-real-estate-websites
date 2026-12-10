@@ -1,0 +1,76 @@
+{
+ "brand": {
+  "accent": "#D9A7A0",
+  "primary": "#101A35"
+ },
+ "cast": "north",
+ "chapters": [
+  {
+   "label": "01 · The Dream",
+   "line1": "Home Is Where",
+   "line2": "Gurgaon Investors Takes You"
+  },
+  {
+   "label": "02 · The Decision",
+   "line1": "Every Dream",
+   "line2": "Starts Small."
+  },
+  {
+   "label": "03 · The Home",
+   "line1": "Yours.",
+   "line2": "Finally."
+  }
+ ],
+ "client_display_name": "Gurgaon Investors",
+ "headline_variant": "H4",
+ "hero_weight_kb": 458,
+ "images_generated": 0,
+ "images_used": 0,
+ "images_wasted": 0,
+ "locked": true,
+ "method": "Shared-scenes mode: s3-s6 copied from shared group S02-north-soft_morning_pastel-g1 (mechanical PIL backwards composite, pixel-diff 0); s1-s2 unique per client from per-client character sheet; nameboard composited with rollout/nameboard.py where a blank board was found.",
+ "phone": "+91 98105 60862",
+ "project_type": "mixed",
+ "scenes": [
+  {
+   "line": "Studying under a single bulb",
+   "n": 1,
+   "portal": "room window with distant city lights",
+   "title": "One Small Bulb"
+  },
+  {
+   "line": "A message that changed everything",
+   "n": 2,
+   "portal": "laptop screen (phone substituted per task)",
+   "title": "First Result"
+  },
+  {
+   "line": "Saving, rupee by rupee",
+   "n": 3,
+   "portal": "laptop screen showing a savings milestone",
+   "title": "Night Shifts"
+  },
+  {
+   "line": "Parents beside him, proud",
+   "n": 4,
+   "portal": "project's main gate arch",
+   "title": "The Site"
+  },
+  {
+   "line": "Blessings and paperwork",
+   "n": 5,
+   "portal": "key in an open palm",
+   "title": "Signing Day"
+  },
+  {
+   "line": "With Gurgaon Investors",
+   "n": 6,
+   "portal": null,
+   "title": "Yours. Finally."
+  }
+ ],
+ "slug": "gurgaon-investors",
+ "story": "S02",
+ "story_name": "From Struggle to Dream",
+ "style": "soft_morning_pastel"
+}
