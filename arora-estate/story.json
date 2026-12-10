@@ -1,0 +1,76 @@
+{
+ "brand": {
+  "accent": "#D9A7A0",
+  "primary": "#101A35"
+ },
+ "cast": "north",
+ "chapters": [
+  {
+   "label": "01 · The Dream",
+   "line1": "Find Your Dream Home",
+   "line2": "with Arora Estate"
+  },
+  {
+   "label": "02 · The Decision",
+   "line1": "Visit. Decide.",
+   "line2": "Book."
+  },
+  {
+   "label": "03 · The Home",
+   "line1": "Welcome",
+   "line2": "Home."
+  }
+ ],
+ "client_display_name": "Arora Estate",
+ "headline_variant": "H1",
+ "hero_weight_kb": 399,
+ "images_generated": 3,
+ "images_used": 3,
+ "images_wasted": 0,
+ "locked": true,
+ "method": "v2 mechanical backwards rebuild (S05 method): s6 anchor (shared group, named) kept as-is; s1 and s2 each generated once, 0 regens; s3-s5 copied from shared group S01-north-soft_morning_pastel-g1. PIL pasted the already-composited next scene scaled to exactly 50% into the exact centre (nested-rectangle smoothstep feather, 16px ramp); pixel-diff = 0 in the inner paste region for all 5 composites. No AI tool was asked to preserve pasted pixels.",
+ "phone": "+91 88826 78088",
+ "project_type": "mixed",
+ "scenes": [
+  {
+   "line": "Breakfast in a rented flat",
+   "n": 1,
+   "portal": "door",
+   "title": "Cramped Mornings"
+  },
+  {
+   "line": "A model of the dream",
+   "n": 2,
+   "portal": "window",
+   "title": "The Site Visit"
+  },
+  {
+   "line": "Signing the papers",
+   "n": 3,
+   "portal": "laptop screen",
+   "title": "Booking Day"
+  },
+  {
+   "line": "An open door, finally",
+   "n": 4,
+   "portal": "door handover",
+   "title": "The Keys"
+  },
+  {
+   "line": "Sweets, a lamp, a new home",
+   "n": 5,
+   "portal": "window",
+   "title": "First Entry"
+  },
+  {
+   "line": "With Arora Estate",
+   "n": 6,
+   "portal": null,
+   "title": "Welcome Home"
+  }
+ ],
+ "slug": "arora-estate",
+ "story": "S01",
+ "story_name": "The New Flat on the Fourth Floor",
+ "style": "soft_morning_pastel"
+}

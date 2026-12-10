@@ -1,0 +1,76 @@
+{
+ "brand": {
+  "accent": "#4E7D7A",
+  "primary": "#101A35"
+ },
+ "cast": "north",
+ "chapters": [
+  {
+   "label": "01 · The Dream",
+   "line1": "Your Story Begins",
+   "line2": "with Ansh Realtors (Gurgaon)"
+  },
+  {
+   "label": "02 · The Decision",
+   "line1": "Leave the Noise",
+   "line2": "Behind."
+  },
+  {
+   "label": "03 · The Home",
+   "line1": "Land That Grows",
+   "line2": "With You."
+  }
+ ],
+ "client_display_name": "Ansh Realtors (Gurgaon)",
+ "headline_variant": "H2",
+ "hero_weight_kb": 759,
+ "images_generated": 3,
+ "images_used": 3,
+ "images_wasted": 0,
+ "locked": true,
+ "method": "v2 mechanical backwards rebuild (S05 method): s6 anchor (shared group, named) kept as-is; s1 and s2 each generated once, 0 regens; s3-s5 copied from shared group S08-north-fresh_monsoon-g1. PIL pasted the already-composited next scene scaled to exactly 50% into the exact centre (nested-rectangle smoothstep feather, 16px ramp); pixel-diff = 0 in the inner paste region for all 5 composites. No AI tool was asked to preserve pasted pixels.",
+ "phone": "+91 74289 20761",
+ "project_type": "mixed",
+ "scenes": [
+  {
+   "line": "Bored kids in the back seat",
+   "n": 1,
+   "portal": "door",
+   "title": "Stuck in Traffic"
+  },
+  {
+   "line": "Green fields ahead",
+   "n": 2,
+   "portal": "window",
+   "title": "The Highway Opens"
+  },
+  {
+   "line": "Soil in their hands",
+   "n": 3,
+   "portal": "wooden gate",
+   "title": "Our Plot"
+  },
+  {
+   "line": "Planted together",
+   "n": 4,
+   "portal": "sapling board",
+   "title": "First Sapling"
+  },
+  {
+   "line": "Bonfire and cots",
+   "n": 5,
+   "portal": "telescope",
+   "title": "Under the Stars"
+  },
+  {
+   "line": "With Ansh Realtors (Gurgaon)",
+   "n": 6,
+   "portal": null,
+   "title": "Land That Grows"
+  }
+ ],
+ "slug": "ansh-realtors-gurgaon",
+ "story": "S08",
+ "story_name": "The Banyan Tree Flat",
+ "style": "fresh_monsoon"
+}
