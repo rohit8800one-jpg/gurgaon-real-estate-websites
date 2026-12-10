@@ -1,0 +1,76 @@
+{
+ "brand": {
+  "accent": "#D9A7A0",
+  "primary": "#101A35"
+ },
+ "cast": "north",
+ "chapters": [
+  {
+   "label": "01 · The Dream",
+   "line1": "Every Dream Needs",
+   "line2": "a Home. Gurgaon Galaxy India Realtech"
+  },
+  {
+   "label": "02 · The Decision",
+   "line1": "A Little One",
+   "line2": "Is Coming."
+  },
+  {
+   "label": "03 · The Home",
+   "line1": "Room to",
+   "line2": "Grow."
+  }
+ ],
+ "client_display_name": "Gurgaon Galaxy India Realtech",
+ "headline_variant": "H3",
+ "hero_weight_kb": 452,
+ "images_generated": 0,
+ "images_used": 0,
+ "images_wasted": 0,
+ "locked": true,
+ "method": "Shared-scenes mode: s3-s6 copied from shared group S10-north-soft_morning_pastel-g1 (mechanical PIL backwards composite, pixel-diff 0); s1-s2 unique per client from per-client character sheet; nameboard composited with rollout/nameboard.py where a blank board was found.",
+ "phone": "+91 90903 85050",
+ "project_type": "mixed",
+ "scenes": [
+  {
+   "line": "A little one is coming",
+   "n": 1,
+   "portal": "ultrasound photo frame",
+   "title": "Painting the Tiny Room"
+  },
+  {
+   "line": "No room to grow",
+   "n": 2,
+   "portal": "window",
+   "title": "The Squeezed Crib"
+  },
+  {
+   "line": "Hand on the belly",
+   "n": 3,
+   "portal": "sample-flat door",
+   "title": "The Sample Flat"
+  },
+  {
+   "line": "Balloons and sweets",
+   "n": 4,
+   "portal": "tablet screen",
+   "title": "Booking Day"
+  },
+  {
+   "line": "Her own room",
+   "n": 5,
+   "portal": "nursery doorway",
+   "title": "The Nursery"
+  },
+  {
+   "line": "With Gurgaon Galaxy India Realtech",
+   "n": 6,
+   "portal": null,
+   "title": "First Steps"
+  }
+ ],
+ "slug": "gurgaon-galaxy-india-realtech",
+ "story": "S10",
+ "story_name": "The Growing Family",
+ "style": "soft_morning_pastel"
+}

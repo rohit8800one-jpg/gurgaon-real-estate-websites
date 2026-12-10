@@ -1,0 +1,76 @@
+{
+ "brand": {
+  "accent": "#D9A7A0",
+  "primary": "#101A35"
+ },
+ "cast": "north",
+ "chapters": [
+  {
+   "label": "01 · The Dream",
+   "line1": "Find Your Dream Home",
+   "line2": "with Gurgaon Developers"
+  },
+  {
+   "label": "02 · The Decision",
+   "line1": "Own It",
+   "line2": "Early."
+  },
+  {
+   "label": "03 · The Home",
+   "line1": "Your Place.",
+   "line2": "Your Rules."
+  }
+ ],
+ "client_display_name": "Gurgaon Developers",
+ "headline_variant": "H1",
+ "hero_weight_kb": 417,
+ "images_generated": 0,
+ "images_used": 0,
+ "images_wasted": 0,
+ "locked": true,
+ "method": "Shared-scenes mode: s3-s6 copied from shared group S11-north-documentary_natural-g1 (mechanical PIL backwards composite, pixel-diff 0); s1-s2 unique per client from per-client character sheet; nameboard composited with rollout/nameboard.py where a blank board was found.",
+ "phone": "+91 98108 19095",
+ "project_type": "mixed",
+ "scenes": [
+  {
+   "line": "The message that changed everything",
+   "n": 1,
+   "portal": "laptop screen (phone substituted per task)",
+   "title": "First Salary"
+  },
+  {
+   "line": "Roommates, chaos, no space",
+   "n": 2,
+   "portal": "window",
+   "title": "The Shared Room"
+  },
+  {
+   "line": "Imagining where it all goes",
+   "n": 3,
+   "portal": "mirror in the show flat",
+   "title": "The Show Flat"
+  },
+  {
+   "line": "Pride, live from home",
+   "n": 4,
+   "portal": "laptop screen",
+   "title": "Parents on the Call"
+  },
+  {
+   "line": "Keys in hand, finally",
+   "n": 5,
+   "portal": "front door",
+   "title": "My Own Door"
+  },
+  {
+   "line": "With Gurgaon Developers",
+   "n": 6,
+   "portal": null,
+   "title": "Your Place. Your Rules."
+  }
+ ],
+ "slug": "gurgaon-developers-property-dealer-sohna-road-gurgaon",
+ "story": "S11",
+ "story_name": "First Salary, First Flat",
+ "style": "documentary_natural"
+}
