@@ -1,0 +1,76 @@
+{
+ "brand": {
+  "accent": "#D9A7A0",
+  "primary": "#101A35"
+ },
+ "cast": "north",
+ "chapters": [
+  {
+   "label": "01 · The Dream",
+   "line1": "Find Your Dream Home",
+   "line2": "with Irish Trio Pvt. Ltd."
+  },
+  {
+   "label": "02 · The Decision",
+   "line1": "Visit. Decide.",
+   "line2": "Book."
+  },
+  {
+   "label": "03 · The Home",
+   "line1": "Welcome",
+   "line2": "Home."
+  }
+ ],
+ "client_display_name": "Irish Trio Pvt. Ltd.",
+ "headline_variant": "H1",
+ "hero_weight_kb": 521,
+ "images_generated": 0,
+ "images_used": 0,
+ "images_wasted": 0,
+ "locked": true,
+ "method": "Shared-scenes mode: s3-s6 copied from shared group S01-north-festive_lights-g1 (mechanical PIL backwards composite, pixel-diff 0); s1-s2 unique per client from per-client character sheet; nameboard composited with rollout/nameboard.py where a blank board was found.",
+ "phone": "+91 84474 08000",
+ "project_type": "mixed",
+ "scenes": [
+  {
+   "line": "Breakfast in a rented flat",
+   "n": 1,
+   "portal": "brochure cover",
+   "title": "Cramped Mornings"
+  },
+  {
+   "line": "A model of the dream",
+   "n": 2,
+   "portal": "model's miniature main gate",
+   "title": "The Site Visit"
+  },
+  {
+   "line": "Signing the papers",
+   "n": 3,
+   "portal": "laptop screen",
+   "title": "Booking Day"
+  },
+  {
+   "line": "An open door, finally",
+   "n": 4,
+   "portal": "open front door",
+   "title": "The Keys"
+  },
+  {
+   "line": "Sweets, a lamp, a new home",
+   "n": 5,
+   "portal": "living-room window with evening light",
+   "title": "First Entry"
+  },
+  {
+   "line": "With Irish Trio Pvt. Ltd.",
+   "n": 6,
+   "portal": null,
+   "title": "Welcome Home"
+  }
+ ],
+ "slug": "irish-trio-pvt-ltd",
+ "story": "S01",
+ "story_name": "The Happy Family",
+ "style": "festive_lights"
+}
