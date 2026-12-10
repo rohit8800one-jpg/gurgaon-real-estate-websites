@@ -1,0 +1,105 @@
+{
+ "slug": "dhara-buildtech-properties",
+ "client_display_name": "Dhara Buildtech Properties",
+ "city": "Gurgaon",
+ "state": "Haryana",
+ "phone": "+91 98185 26663",
+ "story": "S03",
+ "story_name": "Newlyweds' First Key",
+ "cast": "north",
+ "style": "soft_morning_pastel",
+ "headline_variant": "H1",
+ "locked": true,
+ "brand": {
+  "primary": "#101A35",
+  "accent": "#C9A35C"
+ },
+ "logo": "NEEDS_LOGO",
+ "group_id": "S03-north-soft_morning_pastel-g1",
+ "chapters": [
+  {
+   "label": "01 \u00b7 The Dream",
+   "line1": "Find Your Dream Home",
+   "line2": "with Dhara Buildtech Properties",
+   "sub": "Scroll to begin your story."
+  },
+  {
+   "label": "02 \u00b7 The Decision",
+   "line1": "Plan. Choose.",
+   "line2": "Commit.",
+   "sub": "Plan. Choose. Commit."
+  },
+  {
+   "label": "03 \u00b7 The Home",
+   "line1": "Our First",
+   "line2": "Home.",
+   "sub": "Our First Home."
+  }
+ ],
+ "scenes": [
+  {
+   "n": 1,
+   "title": "Sketching Dreams",
+   "line": "A layout on a notepad"
+  },
+  {
+   "n": 2,
+   "title": "The Loan Desk",
+   "line": "Holding hands, planning ahead"
+  },
+  {
+   "n": 3,
+   "title": "Choosing the Unit",
+   "line": "On the master-plan board"
+  },
+  {
+   "n": 4,
+   "title": "The First Key",
+   "line": "A ribbon-tied handover"
+  },
+  {
+   "n": 5,
+   "title": "Crossing the Threshold",
+   "line": "Sweets and a lamp"
+  },
+  {
+   "n": 6,
+   "title": "Our First Home",
+   "line": "With Dhara Buildtech Properties"
+  }
+ ],
+ "hero_weight_kb": 445,
+ "scene_sizes_kb": {
+  "s1": 87,
+  "s2": 75,
+  "s3": 70,
+  "s4": 77,
+  "s5": 71,
+  "s6": 62
+ },
+ "images_generated": 3,
+ "images_used": 3,
+ "images_wasted": 0,
+ "method": "Shared-scenes mode (rollout decision 2026-12-10): s3-s6 from shared group S03-north-soft_morning_pastel-g1 (done, pixel-diff 0); s1+s2 unique per client with per-client character sheet; nameboard composited with nameboard.py where possible; mechanical PIL backwards composite (pilot/composite.py), pixel-diff 0 all 5 pastes; ring via pilot/build_ring.py.",
+ "nameboard": {
+  "rect": [
+   718,
+   134,
+   184,
+   252
+  ],
+  "font_size": 32,
+  "lines": [
+   "Dhara",
+   "Buildtech",
+   "Properties"
+  ],
+  "text": "dark",
+  "board_luminance": 0.702
+ },
+ "nameboard_status": "named",
+ "defects": [
+  "comp1/comp2: nested s2/s3 faces partially clipped at the paste's left edge \u2014 accepted edge-crossing class",
+  "inherited: s6 shows a young couple, not the S03 parents/daughter (mismatch, accepted in group.json); comp4 doorway differs from comp5's doorway (frame-edge mismatch, accepted in group.json)"
+ ]
+}

@@ -1,0 +1,105 @@
+{
+ "slug": "devanshi-estate",
+ "client_display_name": "Devanshi Estate",
+ "city": "Gurgaon",
+ "state": "Haryana",
+ "phone": "+91 72918 96994",
+ "story": "S09",
+ "story_name": "The Smart Investor",
+ "cast": "north",
+ "style": "golden_hour_cinematic",
+ "headline_variant": "H2",
+ "locked": true,
+ "brand": {
+  "primary": "#101A35",
+  "accent": "#C9A35C"
+ },
+ "logo": "NEEDS_LOGO",
+ "group_id": "S09-north-golden_hour_cinematic-g1",
+ "chapters": [
+  {
+   "label": "01 \u00b7 The Dream",
+   "line1": "Your Story Begins",
+   "line2": "with Devanshi Estate",
+   "sub": "Scroll to begin your story."
+  },
+  {
+   "label": "02 \u00b7 The Decision",
+   "line1": "Look Where the City",
+   "line2": "Is Growing.",
+   "sub": "Look Where the City Is Growing."
+  },
+  {
+   "label": "03 \u00b7 The Home",
+   "line1": "Decide With",
+   "line2": "Clarity.",
+   "sub": "Decide With Clarity."
+  }
+ ],
+ "scenes": [
+  {
+   "n": 1,
+   "title": "Comparing Options",
+   "line": "Calculator and papers"
+  },
+  {
+   "n": 2,
+   "title": "The Growth Map",
+   "line": "Where the city is growing"
+  },
+  {
+   "n": 3,
+   "title": "The Site Visit",
+   "line": "New roads and infrastructure"
+  },
+  {
+   "n": 4,
+   "title": "Clear Titles",
+   "line": "Checking the paperwork"
+  },
+  {
+   "n": 5,
+   "title": "Years Later",
+   "line": "Roads and homes around it"
+  },
+  {
+   "n": 6,
+   "title": "Decide With Clarity",
+   "line": "With Devanshi Estate"
+  }
+ ],
+ "hero_weight_kb": 593,
+ "scene_sizes_kb": {
+  "s1": 95,
+  "s2": 95,
+  "s3": 94,
+  "s4": 91,
+  "s5": 116,
+  "s6": 99
+ },
+ "images_generated": 3,
+ "images_used": 3,
+ "images_wasted": 0,
+ "method": "Shared-scenes mode (rollout decision 2026-12-10): s3-s6 from shared group S09-north-golden_hour_cinematic-g1 (done, pixel-diff 0); s1+s2 unique per client with per-client character sheet; nameboard composited with nameboard.py where possible; mechanical PIL backwards composite (pilot/composite.py), pixel-diff 0 all 5 pastes; ring via pilot/build_ring.py.",
+ "nameboard": {
+  "rect": [
+   66,
+   60,
+   268,
+   160
+  ],
+  "font_size": 53,
+  "lines": [
+   "Devanshi",
+   "Estate"
+  ],
+  "text": "dark",
+  "board_luminance": 0.65
+ },
+ "nameboard_status": "named",
+ "defects": [
+  "nameboard first attempt: 'Estate' line hidden behind the father's head \u2014 rect moved up (66,60,268,160), re-composited, now fully readable",
+  "comp1/comp2: nested s3 faces partially clipped at the paste's left/right edges \u2014 accepted edge-crossing class",
+  "inherited: s6 child's gender mismatch (boy appears; group sheet says girl ~7, accepted in group.json); comp5 father cut off at image bottom (accepted in group.json)"
+ ]
+}

@@ -1,0 +1,104 @@
+{
+ "slug": "dwaar-estate",
+ "client_display_name": "Dwaar Estate",
+ "city": "Gurgaon",
+ "state": "Haryana",
+ "phone": "+91 98100 30398",
+ "story": "S04",
+ "story_name": "A Gift for Parents",
+ "cast": "north",
+ "style": "fresh_monsoon",
+ "headline_variant": "H1",
+ "locked": true,
+ "brand": {
+  "primary": "#101A35",
+  "accent": "#C9A35C"
+ },
+ "logo": "NEEDS_LOGO",
+ "group_id": "S04-north-fresh_monsoon-g1",
+ "chapters": [
+  {
+   "label": "01 \u00b7 The Dream",
+   "line1": "Find Your Dream Home",
+   "line2": "with Dwaar Estate",
+   "sub": "Scroll to begin your story."
+  },
+  {
+   "label": "02 \u00b7 The Decision",
+   "line1": "A Promise",
+   "line2": "Kept.",
+   "sub": "A Promise Kept."
+  },
+  {
+   "label": "03 \u00b7 The Home",
+   "line1": "For Those Who Gave",
+   "line2": "Us Everything.",
+   "sub": "For Those Who Gave Us Everything."
+  }
+ ],
+ "scenes": [
+  {
+   "n": 1,
+   "title": "The Video Call",
+   "line": "A promise from the city"
+  },
+  {
+   "n": 2,
+   "title": "The Old House",
+   "line": "Mother at the window"
+  },
+  {
+   "n": 3,
+   "title": "Choosing for Them",
+   "line": "At the site office"
+  },
+  {
+   "n": 4,
+   "title": "The Surprise Drive",
+   "line": "Parents arrive at the new home"
+  },
+  {
+   "n": 5,
+   "title": "Stepping In",
+   "line": "Father touches the wall"
+  },
+  {
+   "n": 6,
+   "title": "Dinner Together",
+   "line": "With Dwaar Estate"
+  }
+ ],
+ "hero_weight_kb": 697,
+ "scene_sizes_kb": {
+  "s1": 95,
+  "s2": 110,
+  "s3": 114,
+  "s4": 139,
+  "s5": 125,
+  "s6": 111
+ },
+ "images_generated": 3,
+ "images_used": 3,
+ "images_wasted": 0,
+ "method": "Shared-scenes mode (rollout decision 2026-12-10): s3-s6 from shared group S04-north-fresh_monsoon-g1 (done, pixel-diff 0); s1+s2 unique per client with per-client character sheet; nameboard composited with nameboard.py where possible; mechanical PIL backwards composite (pilot/composite.py), pixel-diff 0 all 5 pastes; ring via pilot/build_ring.py.",
+ "nameboard": {
+  "rect": [
+   709,
+   109,
+   202,
+   142
+  ],
+  "font_size": 54,
+  "lines": [
+   "Dwaar",
+   "Estate"
+  ],
+  "text": "light",
+  "board_luminance": 0.487
+ },
+ "nameboard_status": "named",
+ "defects": [
+  "comp1/comp2: nested s2/s3 faces partially clipped at the paste's edges \u2014 accepted edge-crossing class",
+  "inherited: s6 family is younger than the S04 group sheet (daughter ~25, parents ~55, accepted in group.json)"
+ ]
+}

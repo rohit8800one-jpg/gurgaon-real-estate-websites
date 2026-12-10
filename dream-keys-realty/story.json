@@ -1,0 +1,106 @@
+{
+ "slug": "dream-keys-realty",
+ "client_display_name": "Dream Keys Realty",
+ "city": "Gurgaon",
+ "state": "Haryana",
+ "phone": "+91 98997 09400",
+ "story": "S08",
+ "story_name": "The Weekend Escape",
+ "cast": "north",
+ "style": "golden_hour_cinematic",
+ "headline_variant": "H1",
+ "locked": true,
+ "brand": {
+  "primary": "#101A35",
+  "accent": "#C9A35C"
+ },
+ "logo": "NEEDS_LOGO",
+ "group_id": "S08-north-golden_hour_cinematic-g1",
+ "chapters": [
+  {
+   "label": "01 \u00b7 The Dream",
+   "line1": "Find Your Dream Home",
+   "line2": "with Dream Keys Realty",
+   "sub": "Scroll to begin your story."
+  },
+  {
+   "label": "02 \u00b7 The Decision",
+   "line1": "Leave the Noise",
+   "line2": "Behind.",
+   "sub": "Leave the Noise Behind."
+  },
+  {
+   "label": "03 \u00b7 The Home",
+   "line1": "Land That Grows",
+   "line2": "With You.",
+   "sub": "Land That Grows With You."
+  }
+ ],
+ "scenes": [
+  {
+   "n": 1,
+   "title": "Stuck in Traffic",
+   "line": "A burnt-out city family"
+  },
+  {
+   "n": 2,
+   "title": "The Open Highway",
+   "line": "Green fields ahead"
+  },
+  {
+   "n": 3,
+   "title": "Onto the Plot",
+   "line": "Soil in hand, kids running"
+  },
+  {
+   "n": 4,
+   "title": "The First Sapling",
+   "line": "Planted by the marker"
+  },
+  {
+   "n": 5,
+   "title": "Under the Stars",
+   "line": "Bonfire and cots"
+  },
+  {
+   "n": 6,
+   "title": "Under the Tree",
+   "line": "With Dream Keys Realty"
+  }
+ ],
+ "hero_weight_kb": 687,
+ "scene_sizes_kb": {
+  "s1": 112,
+  "s2": 89,
+  "s3": 132,
+  "s4": 124,
+  "s5": 104,
+  "s6": 123
+ },
+ "images_generated": 3,
+ "images_used": 3,
+ "images_wasted": 0,
+ "method": "Shared-scenes mode (rollout decision 2026-12-10): s3-s6 from shared group S08-north-golden_hour_cinematic-g1 (done, pixel-diff 0); s1+s2 unique per client with per-client character sheet; nameboard composited with nameboard.py where possible; mechanical PIL backwards composite (pilot/composite.py), pixel-diff 0 all 5 pastes; ring via pilot/build_ring.py.",
+ "nameboard": {
+  "rect": [
+   887,
+   330,
+   121,
+   110
+  ],
+  "font_size": 28,
+  "lines": [
+   "Dream",
+   "Keys",
+   "Realty"
+  ],
+  "text": "light",
+  "board_luminance": 0.455
+ },
+ "nameboard_status": "named",
+ "defects": [
+  "s2: husband's face half out of the right frame edge (outer edge, not paste) \u2014 minor",
+  "comp1/comp2: nested s2/s3 faces partially clipped at the paste's edges \u2014 accepted edge-crossing class",
+  "inherited: s6 shows a family of four with two children (sheet says one boy ~4, accepted in group.json)"
+ ]
+}
