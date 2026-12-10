@@ -1,0 +1,104 @@
+{
+ "slug": "chandra-realty",
+ "client_display_name": "Chandra Realty",
+ "city": "Gurgaon",
+ "state": "Haryana",
+ "phone": "+91 98915 57999",
+ "story": "S07",
+ "story_name": "Three Generations, One Roof",
+ "cast": "north",
+ "style": "documentary_natural",
+ "headline_variant": "H1",
+ "locked": true,
+ "brand": {
+  "primary": "#101A35",
+  "accent": "#C9A35C"
+ },
+ "logo": "NEEDS_LOGO",
+ "group_id": "S07-north-documentary_natural-g1",
+ "chapters": [
+  {
+   "label": "01 \u00b7 The Dream",
+   "line1": "Find Your Dream Home",
+   "line2": "with Chandra Realty",
+   "sub": "Scroll to begin your story."
+  },
+  {
+   "label": "02 \u00b7 The Decision",
+   "line1": "Room for",
+   "line2": "Everyone.",
+   "sub": "Room for Everyone."
+  },
+  {
+   "label": "03 \u00b7 The Home",
+   "line1": "Three Generations.",
+   "line2": "One Roof.",
+   "sub": "Three Generations. One Roof."
+  }
+ ],
+ "scenes": [
+  {
+   "n": 1,
+   "title": "The Old Home",
+   "line": "Grandparents and a drawing"
+  },
+  {
+   "n": 2,
+   "title": "Plans on the Table",
+   "line": "A family around plan sheets"
+  },
+  {
+   "n": 3,
+   "title": "Into the Garden",
+   "line": "Running through the gate"
+  },
+  {
+   "n": 4,
+   "title": "Moving Day",
+   "line": "The heirloom lamp"
+  },
+  {
+   "n": 5,
+   "title": "Dinner Together",
+   "line": "Three generations at one table"
+  },
+  {
+   "n": 6,
+   "title": "Terrace at Dusk",
+   "line": "With Chandra Realty"
+  }
+ ],
+ "hero_weight_kb": 747,
+ "scene_sizes_kb": {
+  "s1": 129,
+  "s2": 125,
+  "s3": 146,
+  "s4": 112,
+  "s5": 129,
+  "s6": 103
+ },
+ "images_generated": 4,
+ "images_used": 3,
+ "images_wasted": 1,
+ "method": "Shared-scenes mode (rollout decision 2026-12-10): s3-s6 from shared group S07-north-documentary_natural-g1 (done, pixel-diff 0); s1+s2 unique per client with per-client character sheet; nameboard composited with nameboard.py (rect 148,66,429,203, 77px, light text); mechanical PIL backwards composite (pilot/composite.py), pixel-diff 0 all 5 pastes; ring via pilot/build_ring.py.",
+ "nameboard": {
+  "rect": [
+   148,
+   66,
+   429,
+   203
+  ],
+  "font_size": 77,
+  "lines": [
+   "Chandra",
+   "Realty"
+  ],
+  "text": "light",
+  "board_luminance": 0.396
+ },
+ "defects": [
+  "s1 v1 wasted: drawing lay flat on floor, portal not centred; regen v2 (drawing held up, fills central 50%) used.",
+  "s2: pointing fingertips enter the central 50% and are covered by the paste (same class as shared-group defects, accepted); all faces clear.",
+  "Inherited shared-group defects: comp5 sky-tone seam at paste top edge; comp4 lamp slightly floating in doorway (both logged in group.json, accepted)."
+ ]
+}

@@ -1,0 +1,105 @@
+{
+ "slug": "chetak-estate",
+ "client_display_name": "Chetak Estate",
+ "city": "Gurgaon",
+ "state": "Haryana",
+ "phone": "+91 99109 08000",
+ "story": "S02",
+ "story_name": "From Struggle to Dream",
+ "cast": "north",
+ "style": "festive_lights",
+ "headline_variant": "H5",
+ "locked": true,
+ "brand": {
+  "primary": "#101A35",
+  "accent": "#C9A35C"
+ },
+ "logo": "NEEDS_LOGO",
+ "group_id": "S02-north-festive_lights-g1",
+ "chapters": [
+  {
+   "label": "01 \u00b7 The Dream",
+   "line1": "Step Into Your Future",
+   "line2": "with Chetak Estate",
+   "sub": "Scroll to begin your story."
+  },
+  {
+   "label": "02 \u00b7 The Decision",
+   "line1": "Every Dream",
+   "line2": "Starts Small.",
+   "sub": "Every Dream Starts Small."
+  },
+  {
+   "label": "03 \u00b7 The Home",
+   "line1": "Yours.",
+   "line2": "Finally.",
+   "sub": "Yours. Finally."
+  }
+ ],
+ "scenes": [
+  {
+   "n": 1,
+   "title": "One Small Bulb",
+   "line": "Studying under a single light"
+  },
+  {
+   "n": 2,
+   "title": "The First Result",
+   "line": "A message that changed everything"
+  },
+  {
+   "n": 3,
+   "title": "Night Shift Savings",
+   "line": "A jar, a passbook, a dream"
+  },
+  {
+   "n": 4,
+   "title": "The Site Visit",
+   "line": "Proud parents at the gate"
+  },
+  {
+   "n": 5,
+   "title": "Signing Day",
+   "line": "Blessed by parents"
+  },
+  {
+   "n": 6,
+   "title": "Home at Last",
+   "line": "With Chetak Estate"
+  }
+ ],
+ "hero_weight_kb": 585,
+ "scene_sizes_kb": {
+  "s1": 123,
+  "s2": 85,
+  "s3": 94,
+  "s4": 142,
+  "s5": 69,
+  "s6": 69
+ },
+ "images_generated": 4,
+ "images_used": 3,
+ "images_wasted": 1,
+ "method": "Shared-scenes mode (rollout decision 2026-12-10): s3-s6 from shared group S02-north-festive_lights-g1 (done, pixel-diff 0); s1+s2 unique per client with per-client character sheet; nameboard composited with nameboard.py where possible; mechanical PIL backwards composite (pilot/composite.py), pixel-diff 0 all 5 pastes; ring via pilot/build_ring.py.",
+ "nameboard": {
+  "rect": [
+   888,
+   232,
+   100,
+   170
+  ],
+  "font_size": 26,
+  "lines": [
+   "Chetak",
+   "Estate"
+  ],
+  "text": "light",
+  "board_luminance": 0.337
+ },
+ "nameboard_status": "named",
+ "defects": [
+  "s2 v1 wasted: teen rendered as adult ~28 and his face straddled the paste right edge; v2 used (teen reads 16, faces clear)",
+  "comp1/comp2: nested s2/s3 faces at the paste's left/right edges are partially clipped by the feather (father in comp1, teen+mother in comp2) \u2014 accepted edge-crossing class, same as shared-group defects",
+  "comp5: parents' faces at the paste's right edge partially clipped \u2014 accepted edge-crossing class"
+ ]
+}
