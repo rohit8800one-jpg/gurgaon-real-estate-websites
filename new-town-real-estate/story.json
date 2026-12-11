@@ -1,0 +1,91 @@
+{
+ "slug": "new-town-real-estate",
+ "client_display_name": "NEW TOWN REAL ESTATE",
+ "city": "Ahmedabad",
+ "state": "Gujarat",
+ "phone": "+91 96677 45466",
+ "story": "S08",
+ "story_name": "The Weekend Escape",
+ "cast": "west",
+ "style": "soft_morning_pastel",
+ "headline_variant": "H1",
+ "locked": true,
+ "brand": {
+  "primary": "#101A35",
+  "accent": "#D9A7A0"
+ },
+ "logo": "NEEDS_LOGO",
+ "group_id": "S08-west-soft_morning_pastel-g1",
+ "chapters": [
+  {
+   "label": "01 \u00b7 The Dream",
+   "line1": "Find Your Dream Home",
+   "line2": "with NEW TOWN REAL ESTATE",
+   "sub": "Scroll to begin your story."
+  },
+  {
+   "label": "02 \u00b7 The Decision",
+   "line1": "Leave the Noise",
+   "line2": "Behind.",
+   "sub": "Leave the Noise Behind."
+  },
+  {
+   "label": "03 \u00b7 The Home",
+   "line1": "Land That Grows",
+   "line2": "With You.",
+   "sub": "Land That Grows With You."
+  }
+ ],
+ "scenes": [
+  {
+   "n": 1,
+   "title": "Stuck in Traffic",
+   "line": "Bored kids in the back seat"
+  },
+  {
+   "n": 2,
+   "title": "The Highway Opens",
+   "line": "Green fields ahead"
+  },
+  {
+   "n": 3,
+   "title": "Our Plot",
+   "line": "Soil in their hands"
+  },
+  {
+   "n": 4,
+   "title": "First Sapling",
+   "line": "Planted together"
+  },
+  {
+   "n": 5,
+   "title": "Under the Stars",
+   "line": "Bonfire and cots"
+  },
+  {
+   "n": 6,
+   "title": "Land That Grows",
+   "line": "With NEW TOWN REAL ESTATE"
+  }
+ ],
+ "hero_weight_kb": 644,
+ "scene_sizes_kb": {
+  "s1": 80,
+  "s2": 87,
+  "s3": 117,
+  "s4": 118,
+  "s5": 114,
+  "s6": 126
+ },
+ "images_generated": 4,
+ "images_used": 3,
+ "images_wasted": 1,
+ "method": "Gurgaon deep-crawl reuse build: donor scenes recomposited, nameboard with new client name.",
+ "nameboard": "blank (no rect known)",
+ "nameboard_status": "blank",
+ "defects": [
+  "s1-v1 kept: windshield top-right, paste appears inside a mirror shape at centre-left at 1->2 (reads as a portal, slight oddity); no face in paste zone, no regen spent",
+  "s2-v2 kept: mirror large and centred, no face in paste zone; v1 worse (mirror bottom-left, mother's face in zone); comp2 paste sits inside the mirror, reads clean",
+  "pre-existing shared-group defects: comp3 paste edge grazes the s4 boy's face and the s4 mother's cheek at the paste boundary; s4 marker-board top sticks out above the comp5 paste"
+ ]
+}
