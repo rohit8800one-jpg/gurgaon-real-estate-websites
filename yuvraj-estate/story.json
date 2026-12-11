@@ -1,0 +1,91 @@
+{
+ "slug": "yuvraj-estate",
+ "client_display_name": "YUVRAJ ESTATE",
+ "city": "Ahmedabad",
+ "state": "Gujarat",
+ "phone": "+91 99110 02255",
+ "story": "S11",
+ "story_name": "First Salary, First Flat",
+ "cast": "west",
+ "style": "soft_morning_pastel",
+ "headline_variant": "H1",
+ "locked": true,
+ "brand": {
+  "primary": "#101A35",
+  "accent": "#D9A7A0"
+ },
+ "logo": "NEEDS_LOGO",
+ "group_id": "S11-west-soft_morning_pastel-g1",
+ "chapters": [
+  {
+   "label": "01 \u00b7 The Dream",
+   "line1": "Find Your Dream Home",
+   "line2": "with YUVRAJ ESTATE",
+   "sub": "Scroll to begin your story."
+  },
+  {
+   "label": "02 \u00b7 The Decision",
+   "line1": "Own It",
+   "line2": "Early.",
+   "sub": "Own It Early."
+  },
+  {
+   "label": "03 \u00b7 The Home",
+   "line1": "Your Place.",
+   "line2": "Your Rules.",
+   "sub": "Your Place. Your Rules."
+  }
+ ],
+ "scenes": [
+  {
+   "n": 1,
+   "title": "First Salary",
+   "line": "The salary message"
+  },
+  {
+   "n": 2,
+   "title": "The Shared Room",
+   "line": "Roommates and chaos"
+  },
+  {
+   "n": 3,
+   "title": "Imagining Home",
+   "line": "Where the furniture goes"
+  },
+  {
+   "n": 4,
+   "title": "Parents on the Call",
+   "line": "Proud parents, far away"
+  },
+  {
+   "n": 5,
+   "title": "Own Keys",
+   "line": "Own door, own keys"
+  },
+  {
+   "n": 6,
+   "title": "Housewarming",
+   "line": "With YUVRAJ ESTATE"
+  }
+ ],
+ "hero_weight_kb": 495,
+ "scene_sizes_kb": {
+  "s1": 72,
+  "s2": 90,
+  "s3": 87,
+  "s4": 60,
+  "s5": 92,
+  "s6": 92
+ },
+ "images_generated": 4,
+ "images_used": 3,
+ "images_wasted": 1,
+ "method": "Gurgaon deep-crawl reuse build: donor scenes recomposited, nameboard with new client name.",
+ "nameboard": "composited",
+ "nameboard_status": "named",
+ "defects": [
+  "s1-v2 kept: laptop large centre-left, no face in paste zone; v1 worse (laptop centre-right, protagonist's face in zone); comp1 paste sits inside the laptop screen, reads clean",
+  "s2-v1 kept: window large centre-left, friends' faces graze paste bottom edge only; comp2 paste sits inside the window, reads clean",
+  "pre-existing shared-group defects: comp6 minor tiny illegible shipping-label text on moving boxes; comp5 minor keys not clearly visible; comp4 minor portal reads as picture above laptop, not screen"
+ ]
+}
