@@ -1,0 +1,92 @@
+{
+ "slug": "arthamatra",
+ "client_display_name": "Arthamatra",
+ "city": "Ahmedabad",
+ "state": "Gujarat",
+ "phone": "+91 88104 22471",
+ "story": "S09",
+ "story_name": "The Smart Investor",
+ "cast": "west",
+ "style": "soft_morning_pastel",
+ "headline_variant": "H3",
+ "locked": true,
+ "brand": {
+  "primary": "#101A35",
+  "accent": "#D9A7A0"
+ },
+ "logo": "NEEDS_LOGO",
+ "group_id": "S09-west-soft_morning_pastel-g1",
+ "chapters": [
+  {
+   "label": "01 \u00b7 The Dream",
+   "line1": "Every Dream Needs",
+   "line2": "a Home. Arthamatra",
+   "sub": "Scroll to begin your story."
+  },
+  {
+   "label": "02 \u00b7 The Decision",
+   "line1": "Look Where the City",
+   "line2": "Is Growing.",
+   "sub": "Look Where the City Is Growing."
+  },
+  {
+   "label": "03 \u00b7 The Home",
+   "line1": "Decide With",
+   "line2": "Clarity.",
+   "sub": "Decide With Clarity."
+  }
+ ],
+ "scenes": [
+  {
+   "n": 1,
+   "title": "Comparing Options",
+   "line": "Calculator and papers"
+  },
+  {
+   "n": 2,
+   "title": "The Growth Map",
+   "line": "Where the city is going"
+  },
+  {
+   "n": 3,
+   "title": "The Site Visit",
+   "line": "New roads, new infrastructure"
+  },
+  {
+   "n": 4,
+   "title": "Clear Title",
+   "line": "Paperwork, checked twice"
+  },
+  {
+   "n": 5,
+   "title": "Years Later",
+   "line": "Roads and homes around it"
+  },
+  {
+   "n": 6,
+   "title": "Decide With Clarity",
+   "line": "With Arthamatra"
+  }
+ ],
+ "hero_weight_kb": 526,
+ "scene_sizes_kb": {
+  "s1": 60,
+  "s2": 66,
+  "s3": 87,
+  "s4": 92,
+  "s5": 122,
+  "s6": 96
+ },
+ "images_generated": 5,
+ "images_used": 3,
+ "images_wasted": 2,
+ "method": "Gurgaon deep-crawl reuse build: donor scenes recomposited, nameboard with new client name.",
+ "nameboard": "composited",
+ "nameboard_status": "named",
+ "defects": [
+  "character-sheet is a 4-panel grid matching the pilot family (father light-blue shirt, mother peach kurta bun, daughter pigtails pink ties light-blue dress, son sage-green polo) - reference only, acceptable",
+  "s1-v2 kept: laptop huge centre-left, mother's + son's faces graze paste zone; v1 also had 2 faces in zone (father + daughter); comp1 paste sits inside the laptop screen, reads clean",
+  "s2-v2 kept: tablet huge centre-right, father's face grazes paste zone; v1 worse (tablet bottom-left, mother's face in zone); comp2 paste sits inside the tablet, reads clean",
+  "pilot-reuse client: s3-s6 from pilot jaipur-real-estate-jda-property raw dir; no group.json for this pilot group, no shared-group defects on record"
+ ]
+}
