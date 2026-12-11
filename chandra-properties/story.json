@@ -1,0 +1,91 @@
+{
+ "slug": "chandra-properties",
+ "client_display_name": "CHANDRA Properties",
+ "city": "Ahmedabad",
+ "state": "Gujarat",
+ "phone": "+91 98112 24905",
+ "story": "S06",
+ "story_name": "The NRI Returns",
+ "cast": "west",
+ "style": "golden_hour_cinematic",
+ "headline_variant": "H1",
+ "locked": true,
+ "brand": {
+  "primary": "#101A35",
+  "accent": "#C9A35C"
+ },
+ "logo": "NEEDS_LOGO",
+ "group_id": "S06-west-golden_hour_cinematic-g1",
+ "chapters": [
+  {
+   "label": "01 \u00b7 The Dream",
+   "line1": "Find Your Dream Home",
+   "line2": "with CHANDRA Properties",
+   "sub": "Scroll to begin your story."
+  },
+  {
+   "label": "02 \u00b7 The Decision",
+   "line1": "Coming",
+   "line2": "Home.",
+   "sub": "Coming Home."
+  },
+  {
+   "label": "03 \u00b7 The Home",
+   "line1": "Rooted",
+   "line2": "Again.",
+   "sub": "Rooted Again."
+  }
+ ],
+ "scenes": [
+  {
+   "n": 1,
+   "title": "Far From Home",
+   "line": "A property video on the phone"
+  },
+  {
+   "n": 2,
+   "title": "Descending Home",
+   "line": "Sunrise over the city"
+  },
+  {
+   "n": 3,
+   "title": "Airport Hugs",
+   "line": "The drive home"
+  },
+  {
+   "n": 4,
+   "title": "Walking the Plot",
+   "line": "With the representative"
+  },
+  {
+   "n": 5,
+   "title": "Handshake Day",
+   "line": "Paperwork, family approving"
+  },
+  {
+   "n": 6,
+   "title": "Rooted Again",
+   "line": "With CHANDRA Properties"
+  }
+ ],
+ "hero_weight_kb": 538,
+ "scene_sizes_kb": {
+  "s1": 102,
+  "s2": 88,
+  "s3": 76,
+  "s4": 107,
+  "s5": 66,
+  "s6": 96
+ },
+ "images_generated": 5,
+ "images_used": 3,
+ "images_wasted": 2,
+ "method": "Gurgaon deep-crawl reuse build: donor scenes recomposited, nameboard with new client name.",
+ "nameboard": "nameboard refused: ",
+ "nameboard_status": "named-truncated",
+ "defects": [
+  "s1-v1 kept: tablet huge centre-right, grandparents' faces graze paste zone; v2 worse (tablet centre-left, mother + children faces in zone); comp1 paste sits inside the tablet, reads clean",
+  "s2-v2 kept: airplane window huge centre-right, grandparents' faces graze paste left edge; v1 worse (window centre-left, children's faces in zone); comp2 paste sits inside the airplane window, reads clean",
+  "pre-existing shared-group defects: comp4 minor inherited slice on nested father's face at paste right edge; s5 grandfather shakes representative's hand; father stands on the right with family - narrative swap, visually fine"
+ ]
+}
