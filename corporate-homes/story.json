@@ -1,0 +1,91 @@
+{
+ "slug": "corporate-homes",
+ "client_display_name": "Corporate Homes",
+ "city": "Ahmedabad",
+ "state": "Gujarat",
+ "phone": "+91 99534 71986",
+ "story": "S05",
+ "story_name": "The Daughter's Promise",
+ "cast": "west",
+ "style": "golden_hour_cinematic",
+ "headline_variant": "H1",
+ "locked": true,
+ "brand": {
+  "primary": "#101A35",
+  "accent": "#C9A35C"
+ },
+ "logo": "NEEDS_LOGO",
+ "group_id": "S05-west-golden_hour_cinematic-g1",
+ "chapters": [
+  {
+   "label": "01 \u00b7 The Dream",
+   "line1": "Find Your Dream Home",
+   "line2": "with Corporate Homes",
+   "sub": "Scroll to begin your story."
+  },
+  {
+   "label": "02 \u00b7 The Decision",
+   "line1": "She Made",
+   "line2": "a Promise.",
+   "sub": "She Made a Promise."
+  },
+  {
+   "label": "03 \u00b7 The Home",
+   "line1": "A Home in Her",
+   "line2": "Mother's Name.",
+   "sub": "A Home in Her Mother's Name."
+  }
+ ],
+ "scenes": [
+  {
+   "n": 1,
+   "title": "Late Nights",
+   "line": "Her mother's photo by the monitor"
+  },
+  {
+   "n": 2,
+   "title": "The Sewing Machine",
+   "line": "A flashback in lamplight"
+  },
+  {
+   "n": 3,
+   "title": "Signing Alone",
+   "line": "Her name on the papers"
+  },
+  {
+   "n": 4,
+   "title": "The Key Box",
+   "line": "A small box, a big promise"
+  },
+  {
+   "n": 5,
+   "title": "Mother Walks In",
+   "line": "Hand in hand"
+  },
+  {
+   "n": 6,
+   "title": "Her Mother's Kitchen",
+   "line": "With Corporate Homes"
+  }
+ ],
+ "hero_weight_kb": 503,
+ "scene_sizes_kb": {
+  "s1": 66,
+  "s2": 61,
+  "s3": 75,
+  "s4": 100,
+  "s5": 98,
+  "s6": 100
+ },
+ "images_generated": 4,
+ "images_used": 3,
+ "images_wasted": 1,
+ "method": "Gurgaon deep-crawl reuse build: donor scenes recomposited, nameboard with new client name.",
+ "nameboard": "nameboard refused: ",
+ "nameboard_status": "named-truncated",
+ "defects": [
+  "s1-v2 kept: frame huge centre-left, no face in paste zone; v1 worse (frame centre-right, daughter's face in zone); comp1 paste sits inside the frame, reads clean",
+  "s2-v1 kept: window large centre-left, daughter's face grazes paste top edge only; comp2 paste sits inside the window, reads clean",
+  "pre-existing shared-group defects: s5 minor back of daughter's head touches paste left edge; her coral dress hangs below paste bottom edge; clasped hands below paste bottom; s6 minor sewing machine carries a tiny gold brand plate (real-object label, illegible at site size); s3 minor paste centred in laptop screen, left half of screen blank dark; reads as screen content"
+ ]
+}
