@@ -1,0 +1,91 @@
+{
+ "slug": "vs-realty",
+ "client_display_name": "VS Realty",
+ "city": "Ahmedabad",
+ "state": "Gujarat",
+ "phone": "+91 98100 45670",
+ "story": "S06",
+ "story_name": "The NRI Returns",
+ "cast": "west",
+ "style": "festive_lights",
+ "headline_variant": "H1",
+ "locked": true,
+ "brand": {
+  "primary": "#101A35",
+  "accent": "#D98E32"
+ },
+ "logo": "NEEDS_LOGO",
+ "group_id": "S06-west-festive_lights-g1",
+ "chapters": [
+  {
+   "label": "01 \u00b7 The Dream",
+   "line1": "Find Your Dream Home",
+   "line2": "with VS Realty",
+   "sub": "Scroll to begin your story."
+  },
+  {
+   "label": "02 \u00b7 The Decision",
+   "line1": "Coming",
+   "line2": "Home.",
+   "sub": "Coming Home."
+  },
+  {
+   "label": "03 \u00b7 The Home",
+   "line1": "Rooted",
+   "line2": "Again.",
+   "sub": "Rooted Again."
+  }
+ ],
+ "scenes": [
+  {
+   "n": 1,
+   "title": "Far From Home",
+   "line": "A property video on the phone"
+  },
+  {
+   "n": 2,
+   "title": "Descending Home",
+   "line": "Sunrise over the city"
+  },
+  {
+   "n": 3,
+   "title": "Airport Hugs",
+   "line": "The drive home"
+  },
+  {
+   "n": 4,
+   "title": "Walking the Plot",
+   "line": "With the representative"
+  },
+  {
+   "n": 5,
+   "title": "Handshake Day",
+   "line": "Paperwork, family approving"
+  },
+  {
+   "n": 6,
+   "title": "Rooted Again",
+   "line": "With VS Realty"
+  }
+ ],
+ "hero_weight_kb": 662,
+ "scene_sizes_kb": {
+  "s1": 112,
+  "s2": 107,
+  "s3": 92,
+  "s4": 145,
+  "s5": 96,
+  "s6": 108
+ },
+ "images_generated": 5,
+ "images_used": 3,
+ "images_wasted": 2,
+ "method": "Gurgaon deep-crawl reuse build: donor scenes recomposited, nameboard with new client name.",
+ "nameboard": "composited",
+ "nameboard_status": "named",
+ "defects": [
+  "s1-v2 kept: tablet large centre-left, children's faces graze paste zone; v1 worse (tablet small right, grandparents' faces in zone); comp1 paste sits inside the tablet, reads clean",
+  "s2-v2 kept: airplane window large centre-right, grandparents' faces graze paste left edge; v1 worse (window bottom-left, parents' faces in zone); comp2 paste sits inside the airplane window, reads clean",
+  "pre-existing shared-group defects: comp5 grandmother's left cheek sliced ~25% by paste right edge; s5 representative is a Western-looking man in grey suit (acceptable as representative); comp4/comp3 inherited comp5 grandmother slice visible inside nested scenes at small scale"
+ ]
+}
