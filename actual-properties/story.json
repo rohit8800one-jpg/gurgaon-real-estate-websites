@@ -1,0 +1,91 @@
+{
+ "slug": "actual-properties",
+ "client_display_name": "Actual Properties",
+ "city": "Ahmedabad",
+ "state": "Gujarat",
+ "phone": "+91 95604 95292",
+ "story": "S01",
+ "story_name": "The Happy Family",
+ "cast": "west",
+ "style": "festive_lights",
+ "headline_variant": "H1",
+ "locked": true,
+ "brand": {
+  "primary": "#101A35",
+  "accent": "#D98E32"
+ },
+ "logo": "NEEDS_LOGO",
+ "group_id": "S01-west-festive_lights-g1",
+ "chapters": [
+  {
+   "label": "01 \u00b7 The Dream",
+   "line1": "Find Your Dream Home",
+   "line2": "with Actual Properties",
+   "sub": "Scroll to begin your story."
+  },
+  {
+   "label": "02 \u00b7 The Decision",
+   "line1": "Visit. Decide.",
+   "line2": "Book.",
+   "sub": "Visit. Decide. Book."
+  },
+  {
+   "label": "03 \u00b7 The Home",
+   "line1": "Welcome",
+   "line2": "Home.",
+   "sub": "Welcome Home."
+  }
+ ],
+ "scenes": [
+  {
+   "n": 1,
+   "title": "Cramped Mornings",
+   "line": "Breakfast in a rented flat"
+  },
+  {
+   "n": 2,
+   "title": "The Site Visit",
+   "line": "A model of the dream"
+  },
+  {
+   "n": 3,
+   "title": "Booking Day",
+   "line": "Signing the papers"
+  },
+  {
+   "n": 4,
+   "title": "The Keys",
+   "line": "An open door, finally"
+  },
+  {
+   "n": 5,
+   "title": "First Entry",
+   "line": "Sweets, a lamp, a new home"
+  },
+  {
+   "n": 6,
+   "title": "Welcome Home",
+   "line": "With Actual Properties"
+  }
+ ],
+ "hero_weight_kb": 709,
+ "scene_sizes_kb": {
+  "s1": 116,
+  "s2": 108,
+  "s3": 114,
+  "s4": 119,
+  "s5": 120,
+  "s6": 129
+ },
+ "images_generated": 5,
+ "images_used": 3,
+ "images_wasted": 2,
+ "method": "Gurgaon deep-crawl reuse build: donor scenes recomposited, nameboard with new client name.",
+ "nameboard": "composited",
+ "nameboard_status": "named",
+ "defects": [
+  "s1-v1 kept: brochure large centre-right, parents' faces graze paste zone; v2 worse (brochure centre-left, children + father faces in zone); comp1 paste sits inside the brochure, reads clean",
+  "s2-v2 kept: model gate huge centre-right, parents' faces graze paste zone; v1 worse (gate bottom-left, children's faces in zone); comp2 paste sits inside the model gate, reads clean",
+  "pre-existing shared-group defects: s3 mother's cheek grazes the central 50% left edge by ~1% (paste feather only); negligible, kept; s4 regen mother's saree edge slightly enters the central 50% left strip (y 55-75%); thin fabric sliver covered by comp5 paste, no face/hand affected (minor, kept)"
+ ]
+}
