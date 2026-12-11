@@ -1,0 +1,80 @@
+{
+ "brand": {
+  "accent": "#C9A35C",
+  "primary": "#101A35"
+ },
+ "cast": "hindi_belt",
+ "chapters": [
+  {
+   "label": "01 \u00b7 The Dream",
+   "line1": "Find Your Dream Home",
+   "line2": "with Ps Properties"
+  },
+  {
+   "label": "02 \u00b7 The Decision",
+   "line1": "A Promise",
+   "line2": "Kept."
+  },
+  {
+   "label": "03 \u00b7 The Home",
+   "line1": "For Those Who",
+   "line2": "Gave Us Everything."
+  }
+ ],
+ "client_display_name": "Ps Properties",
+ "headline_variant": "H1",
+ "hero_weight_kb": 561,
+ "images_generated": 3,
+ "images_used": 3,
+ "images_wasted": 0,
+ "locked": true,
+ "method": "Gurgaon deep-crawl reuse build: donor scenes recomposited, nameboard with new client name.",
+ "phone": "+91 99716 07855",
+ "project_type": "mixed",
+ "scenes": [
+  {
+   "line": "Miles apart, close at heart",
+   "n": 1,
+   "portal": "laptop screen (phone substituted per task)",
+   "title": "The Video Call"
+  },
+  {
+   "line": "Mother at the window",
+   "n": 2,
+   "portal": "window",
+   "title": "The Old House"
+  },
+  {
+   "line": "A home for his parents",
+   "n": 3,
+   "portal": "project model gate",
+   "title": "Choosing for Them"
+  },
+  {
+   "line": "Parents arrive",
+   "n": 4,
+   "portal": "car windshield",
+   "title": "The Surprise Drive"
+  },
+  {
+   "line": "Father touches the wall",
+   "n": 5,
+   "portal": "puja/prayer-corner door",
+   "title": "Stepping In"
+  },
+  {
+   "line": "With Ps Properties",
+   "n": 6,
+   "portal": null,
+   "title": "Dinner Together"
+  }
+ ],
+ "slug": "ps-properties",
+ "story": "S04",
+ "story_name": "A Gift for Parents",
+ "style": "golden_hour_cinematic",
+ "group_id": "S04-hindi_belt-golden_hour_cinematic-g1",
+ "city": "Noida",
+ "state": "Uttar Pradesh",
+ "nameboard": "composited"
+}
